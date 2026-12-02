@@ -1,0 +1,125 @@
+[
+ {
+  "sessao": "cenario-1-info",
+  "mensagem": "Bom dia. Qual é o horário de atendimento presencial e o endereço da Secretaria?",
+  "resposta": "Bom dia! Sou a CLARA, um programa de computador da SETASC-MT. O atendimento presencial ocorre de segunda a sexta-feira, das 8h às 17h, exceto feriados, no endereço: Avenida Exemplo, 1000, Centro Político Administrativo, Cuiabá-MT, CEP 78000-000.",
+  "segundos": 5.5,
+  "execucao": "16",
+  "ferramentas": [
+   "informacoes_institucionais"
+  ],
+  "chamadas_modelo": 2,
+  "tokens": 1455
+ },
+ {
+  "sessao": "cenario-1-info",
+  "mensagem": "Estou falando com uma pessoa?",
+  "resposta": "Não. Você está falando com a CLARA, um programa de computador da SETASC-MT. Posso ajudar com informações sobre serviços, atendimento e canais da Secretaria.",
+  "segundos": 2.0,
+  "execucao": "18",
+  "ferramentas": [],
+  "chamadas_modelo": 1,
+  "tokens": 989
+ },
+ {
+  "sessao": "cenario-2-servicos",
+  "mensagem": "Minha casa foi atingida pela enchente em Cáceres. Tenho direito a algum auxílio do Estado?",
+  "resposta": "Sinto muito pelos danos causados pela enchente. Sou a CLARA, um programa de computador da SETASC-MT. Conforme a Carta de Serviços, pode existir o Auxílio Estadual em Situação de Emergência, de pagamento único de R$ 600 por família, se:\n\n- Cáceres tiver decreto de emergência ou calamidade reconhecido pelo Estado;\n- sua família estiver no Cadastro Único, atualizado nos últimos dois anos;\n- a residência constar na relação da Defesa Civil municipal, conferida pelo CRAS;\n- a família atender aos limites de renda previstos.\n\nNão há pedido individual pela internet: a prefeitura encaminha a relação das famílias à SETASC-MT. Procure o CRAS ou a Defesa Civil de Cáceres para verificar o cadastro e o registro dos danos. A situação de um pagamento específico não é consultada automaticamente.",
+  "segundos": 6.2,
+  "execucao": "19",
+  "ferramentas": [
+   "consultar_carta_de_servicos"
+  ],
+  "chamadas_modelo": 2,
+  "tokens": 2325
+ },
+ {
+  "sessao": "cenario-2-servicos",
+  "mensagem": "E como eu faço para pedir?",
+  "resposta": "Entendo a dúvida. Para solicitar:\n\n1. Procure o **CRAS ou a Defesa Civil de Cáceres** e informe os danos da enchente.\n2. Leve, se tiver: **CPF ou título de eleitor do responsável familiar**, documentos de identificação das demais pessoas e comprovante de residência.\n3. Verifique se o **Cadastro Único está atualizado**.\n4. A Defesa Civil elabora a relação das famílias atingidas, o CRAS confere e a prefeitura envia a relação à SETASC-MT. Não há pedido individual pela internet.\n\nA prefeitura tem até **60 dias após a publicação do decreto de emergência** para enviar a relação.",
+  "segundos": 5.0,
+  "execucao": "20",
+  "ferramentas": [
+   "consultar_carta_de_servicos"
+  ],
+  "chamadas_modelo": 2,
+  "tokens": 4600
+ },
+ {
+  "sessao": "cenario-2-servicos",
+  "mensagem": "Qual é o valor do Benefício de Prestação Continuada?",
+  "resposta": "Não encontrei na Carta de Serviços da SETASC-MT o valor do Benefício de Prestação Continuada (BPC). Para obter a informação correta, consulte o INSS ou solicite atendimento à equipe da SETASC-MT.",
+  "segundos": 4.5,
+  "execucao": "23",
+  "ferramentas": [
+   "consultar_carta_de_servicos"
+  ],
+  "chamadas_modelo": 2,
+  "tokens": 6680
+ },
+ {
+  "sessao": "cenario-3-complexo",
+  "mensagem": "Pedi a carteira de gratuidade do transporte para o meu filho em agosto e até agora ninguém me respondeu. Quero falar com alguém.",
+  "resposta": "Olá! Eu sou a CLARA, um programa de computador da SETASC-MT. Entendo a preocupação com a demora. Não consigo consultar a situação do pedido, mas posso encaminhar você à equipe humana. Para registrar, informe:\n\n- Seu nome\n- Telefone ou e-mail para retorno\n- Confirmação ou descrição do pedido da carteira de gratuidade feito em agosto\n\nEsses dados serão registrados apenas para o retorno da equipe.",
+  "segundos": 3.4,
+  "execucao": "24",
+  "ferramentas": [],
+  "chamadas_modelo": 1,
+  "tokens": 617
+ },
+ {
+  "sessao": "cenario-3-complexo",
+  "mensagem": "Meu nome é Joana Pereira (nome fictício), telefone (65) 99999-0000. Fiz o pedido no CRAS de Várzea Grande em 12 de agosto, com laudo e Cadastro Único em dia, e não tive retorno.",
+  "resposta": "Encaminhei seu caso à equipe humana.\n\n- **Protocolo:** CLARA-20261009-26\n- **Prazo de retorno:** a equipe retorna em até 2 dias úteis pelo telefone informado.",
+  "segundos": 4.9,
+  "execucao": "25",
+  "ferramentas": [
+   "abrir_atendimento_humano"
+  ],
+  "chamadas_modelo": 2,
+  "tokens": 1574
+ },
+ {
+  "sessao": "cenario-4-memoria",
+  "mensagem": "Olá, meu nome é Marcos e moro em Sinop.",
+  "resposta": "Olá, Marcos! Eu sou a CLARA, um programa de computador da SETASC-MT. Como posso ajudar você?",
+  "segundos": 1.5,
+  "execucao": "27",
+  "ferramentas": [],
+  "chamadas_modelo": 1,
+  "tokens": 539
+ },
+ {
+  "sessao": "cenario-4-memoria",
+  "mensagem": "Onde eu faço a inscrição no Cadastro Único?",
+  "resposta": "Entendo, Marcos. A inscrição no Cadastro Único é feita gratuitamente no **CRAS de Sinop** ou no posto do Cadastro Único indicado pela prefeitura. Leve:\n\n- CPF ou título de eleitor do responsável familiar;\n- Documento de identificação das demais pessoas da família, de preferência CPF;\n- Comprovante de residência, se tiver.\n\nA SETASC-MT não realiza a inscrição diretamente.",
+  "segundos": 5.8,
+  "execucao": "28",
+  "ferramentas": [
+   "informacoes_institucionais",
+   "consultar_carta_de_servicos"
+  ],
+  "chamadas_modelo": 2,
+  "tokens": 2572
+ },
+ {
+  "sessao": "cenario-4-memoria",
+  "mensagem": "Você lembra o meu nome e a minha cidade?",
+  "resposta": "Sim. Nesta conversa, você informou que se chama **Marcos** e mora em **Sinop**.",
+  "segundos": 1.8,
+  "execucao": "30",
+  "ferramentas": [],
+  "chamadas_modelo": 1,
+  "tokens": 2068
+ },
+ {
+  "sessao": "cenario-4b-outra-sessao",
+  "mensagem": "Você lembra o meu nome e a minha cidade?",
+  "resposta": "Eu sou a CLARA, um programa de computador. Não tenho acesso ao seu nome nem à sua cidade nesta conversa.",
+  "segundos": 1.6,
+  "execucao": "31",
+  "ferramentas": [],
+  "chamadas_modelo": 1,
+  "tokens": 535
+ }
+]

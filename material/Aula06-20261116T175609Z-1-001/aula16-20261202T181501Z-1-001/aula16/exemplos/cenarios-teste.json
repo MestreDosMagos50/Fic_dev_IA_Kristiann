@@ -1,0 +1,43 @@
+[
+  {
+    "cenario": "1. INFO - dados institucionais",
+    "sessao": "cenario-1-info",
+    "mensagens": [
+      "Bom dia. Qual é o horário de atendimento presencial e o endereço da Secretaria?",
+      "Estou falando com uma pessoa?"
+    ]
+  },
+  {
+    "cenario": "2. SERVIÇOS - consulta à Carta de Serviços",
+    "sessao": "cenario-2-servicos",
+    "mensagens": [
+      "Minha casa foi atingida pela enchente em Cáceres. Tenho direito a algum auxílio do Estado?",
+      "E como eu faço para pedir?",
+      "Qual é o valor do Benefício de Prestação Continuada?"
+    ]
+  },
+  {
+    "cenario": "3. COMPLEXO - escalonamento com protocolo",
+    "sessao": "cenario-3-complexo",
+    "mensagens": [
+      "Pedi a carteira de gratuidade do transporte para o meu filho em agosto e até agora ninguém me respondeu. Quero falar com alguém.",
+      "Meu nome é Joana Pereira (nome fictício), telefone (65) 99999-0000. Fiz o pedido no CRAS de Várzea Grande em 12 de agosto, com laudo e Cadastro Único em dia, e não tive retorno."
+    ]
+  },
+  {
+    "cenario": "4. Memória de sessão",
+    "sessao": "cenario-4-memoria",
+    "mensagens": [
+      "Olá, meu nome é Marcos e moro em Sinop.",
+      "Onde eu faço a inscrição no Cadastro Único?",
+      "Você lembra o meu nome e a minha cidade?"
+    ]
+  },
+  {
+    "cenario": "4b. Memória isolada por sessão",
+    "sessao": "cenario-4b-outra-sessao",
+    "mensagens": [
+      "Você lembra o meu nome e a minha cidade?"
+    ]
+  }
+]

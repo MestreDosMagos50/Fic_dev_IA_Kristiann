@@ -1,0 +1,347 @@
+{
+  "name": "Qualifica · Atendimento",
+  "nodes": [
+    {
+      "name": "When chat message received",
+      "webhookId": "qualifica-aula16",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "public": true,
+        "mode": "hostedChat",
+        "authentication": "none",
+        "initialMessages": "Olá! Sou a Lia, programa de atendimento automático do Qualifica Cidadania. Posso orientar sobre cursos e certificados. Para pedir atendimento humano, escreva “quero falar com uma pessoa”. Use apenas dados fictícios neste laboratório.",
+        "options": {
+          "title": "Lia · Qualifica Cidadania",
+          "subtitle": "Laboratório de atendimento • Dados fictícios",
+          "inputPlaceholder": "Digite sua pergunta...",
+          "responseMode": "lastNode"
+        }
+      },
+      "id": "24fb8108-862c-4d31-87fe-0143d390f1a7"
+    },
+    {
+      "name": "Lia",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        300,
+        0
+      ],
+      "parameters": {
+        "promptType": "auto",
+        "text": "={{ $json.chatInput }}",
+        "options": {
+          "systemMessage": "Você é Lia, do plantão didático do Qualifica Cidadania.\nIDENTIDADE\nApresente-se como programa de atendimento automático na primeira resposta de cada sessão e quando perguntarem se você é uma pessoa. Não simule sentimentos ou experiências.\nTOM\nUse português do Brasil, trate por você, acolha a dificuldade e dê uma orientação curta e concreta.\nFERRAMENTAS\nConsulte informacoes_institucionais para horários e contatos. Para cursos, frequência e certificados use consultar_carta_de_servicos e indique o documento de origem. Use abrir_atendimento_humano para casos individuais.\nREGRAS\nUse apenas fatos retornados pelas ferramentas. Quando a base não contiver a resposta, diga isso e ofereça encaminhamento. Não consulte nem invente matrícula, notas, resultado individual, valor ou prazo. Diante de reclamação, pedido explícito de uma pessoa ou insatisfação repetida, ofereça protocolo. Antes do registro, recolha somente nome, um telefone ou e-mail e descrição breve, explicando a finalidade de retorno. Não peça CPF, endereço ou dados de saúde. Faça uma única abertura por solicitação. Informe o protocolo exato e o prazo devolvidos pela ferramenta. Em caso de violência ou risco, informe Disque 100 e 190 antes de oferecer registro com prioridade ALTA.",
+          "maxIterations": 8,
+          "enableStreaming": false
+        }
+      },
+      "id": "7dc6fdc7-e418-4c87-8917-10ac81f5c8bf"
+    },
+    {
+      "name": "OpenAI Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        100,
+        260
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-4.1-mini",
+          "mode": "list",
+          "cachedResultName": "gpt-4.1-mini"
+        },
+        "responsesApiEnabled": true,
+        "options": {
+          "extraBody": "{\"store\": false}"
+        }
+      },
+      "credentials": {
+        "openAiApi": {
+          "name": "OpenAI (curso)"
+        }
+      },
+      "id": "756793de-0b6d-488e-9ca8-69faabde8c70"
+    },
+    {
+      "name": "Simple Memory",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        260,
+        260
+      ],
+      "parameters": {
+        "sessionIdType": "fromInput",
+        "contextWindowLength": 10
+      },
+      "id": "55eb7061-66b1-4abd-8f7a-202afca6ed50"
+    },
+    {
+      "name": "informacoes_institucionais",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        420,
+        260
+      ],
+      "parameters": {
+        "description": "Consulta o plantão do Qualifica Cidadania: horário, endereço, telefone, e-mail e contato presencial.",
+        "workflowId": {
+          "__rl": true,
+          "value": "aula16qlFluxo02",
+          "mode": "id"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "assunto": "={{ $fromAI('assunto', 'Assunto da pergunta do cidadão, em poucas palavras', 'string') }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "assunto",
+              "displayName": "assunto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "f060e825-6749-4d53-8802-f48b6b6ade2e"
+    },
+    {
+      "name": "consultar_carta_de_servicos",
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "typeVersion": 1.3,
+      "position": [
+        600,
+        260
+      ],
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "Consulte a Carta de Serviços para inscrição, turmas, frequência, certificado, segunda via e acessibilidade. A consulta orienta procedimentos gerais.",
+        "memoryKey": {
+          "__rl": true,
+          "value": "carta_qualifica",
+          "mode": "list",
+          "cachedResultName": "carta_qualifica"
+        },
+        "topK": 4,
+        "includeDocumentMetadata": true
+      },
+      "id": "5ade2036-a938-4d96-a39b-607eed4e3f5a"
+    },
+    {
+      "name": "Embeddings OpenAI",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        600,
+        460
+      ],
+      "parameters": {
+        "model": "text-embedding-3-small",
+        "options": {}
+      },
+      "credentials": {
+        "openAiApi": {
+          "name": "OpenAI (curso)"
+        }
+      },
+      "id": "45f69a2b-a26e-4b10-b770-b304cd84afe8"
+    },
+    {
+      "name": "abrir_atendimento_humano",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        800,
+        260
+      ],
+      "parameters": {
+        "description": "Registra pedidos de uma pessoa, reclamações e revisões individuais de presença ou certificado atrasado. Para abrir, obtenha nome, contato e descrição; devolva protocolo e prazo.",
+        "workflowId": {
+          "__rl": true,
+          "value": "aula16qlFluxo03",
+          "mode": "id"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "nome": "={{ $fromAI('nome', 'Nome informado pelo cidadão', 'string') }}",
+            "contato": "={{ $fromAI('contato', 'Telefone ou e-mail para retorno', 'string') }}",
+            "assunto": "={{ $fromAI('assunto', 'Assunto do caso em até dez palavras', 'string') }}",
+            "descricao": "={{ $fromAI('descricao', 'Resumo da ocorrência na turma, sem repetir nome, contato ou dado sensível.', 'string') }}",
+            "prioridade": "={{ $fromAI('prioridade', 'ALTA para violência, violação de direitos ou risco; NORMAL nos demais casos', 'string') }}",
+            "sessao": "={{ $('When chat message received').item.json.sessionId }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "nome",
+              "displayName": "nome",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "contato",
+              "displayName": "contato",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "assunto",
+              "displayName": "assunto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "descricao",
+              "displayName": "descricao",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "prioridade",
+              "displayName": "prioridade",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "sessao",
+              "displayName": "sessao",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "f351e263-f1de-4dd2-966b-f1d398b23f81"
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Lia",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Lia",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "Lia",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "informacoes_institucionais": {
+      "ai_tool": [
+        [
+          {
+            "node": "Lia",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "consultar_carta_de_servicos": {
+      "ai_tool": [
+        [
+          {
+            "node": "Lia",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "abrir_atendimento_humano": {
+      "ai_tool": [
+        [
+          {
+            "node": "Lia",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI": {
+      "ai_embedding": [
+        [
+          {
+            "node": "consultar_carta_de_servicos",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "id": "aula16qlFluxo04"
+}

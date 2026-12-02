@@ -1,0 +1,94 @@
+{
+  "name": "CLARA · Consultar plantão",
+  "nodes": [
+    {
+      "name": "When Executed by Another Workflow",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "assunto",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "id": "18a5eea4-0d3c-4f72-ae5c-8323b12cbc36"
+    },
+    {
+      "name": "Ler informações",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "alwaysOutputData": false,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "value": "clara_informacoes",
+          "mode": "name"
+        },
+        "returnAll": true
+      },
+      "id": "3dc90b7e-04e0-441f-953e-b2e7d79aa9c7"
+    },
+    {
+      "name": "Juntar informações",
+      "type": "n8n-nodes-base.aggregate",
+      "typeVersion": 1,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "aggregate": "aggregateAllItemData",
+        "destinationFieldName": "informacoes",
+        "include": "specifiedFields",
+        "fieldsToInclude": "tema, conteudo",
+        "options": {}
+      },
+      "id": "0cf7d401-e754-4fbf-a669-b33a1c25fb37"
+    }
+  ],
+  "connections": {
+    "When Executed by Another Workflow": {
+      "main": [
+        [
+          {
+            "node": "Ler informações",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler informações": {
+      "main": [
+        [
+          {
+            "node": "Juntar informações",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "pinData": {},
+  "id": "aula16exFluxo02"
+}

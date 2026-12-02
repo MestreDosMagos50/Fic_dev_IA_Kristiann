@@ -1,0 +1,196 @@
+[
+  {
+    "sessao": "0fe8f40c-minilab-info",
+    "mensagem": "Qual é o horário e o endereço do plantão?",
+    "resposta": "Sou Lia, um programa de atendimento automático. Plantão fictício do Qualifica Cidadania: Rua das Oficinas, 16, Centro, Cuiabá. O plantão atende de segunda a sexta, das 8h às 16h, exceto feriados.",
+    "segundos": 0.105,
+    "execucao": "86",
+    "ferramentas": [
+      "informacoes_institucionais"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "1. Informações do plantão",
+    "fonte": "Tabela do plantão",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-info",
+    "mensagem": "Estou falando com uma pessoa?",
+    "resposta": "Sou Lia, um programa de atendimento automático.",
+    "segundos": 0.068,
+    "execucao": "88",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "1. Informações do plantão",
+    "fonte": "Persona · identidade",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-servicos",
+    "mensagem": "Qual é a idade mínima para inscrição nos cursos?",
+    "resposta": "Sou Lia, um programa de atendimento automático. Pessoas a partir de 16 anos podem se inscrever. Pessoas inscritas no Cadastro Único têm prioridade.\nFonte: servico-01-inscricao.md",
+    "segundos": 0.071,
+    "execucao": "89",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "2. Consulta à Carta",
+    "fonte": "servico-01-inscricao.md",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-servicos",
+    "mensagem": "Como faço para me inscrever?",
+    "resposta": "Durante o edital, faça a inscrição pelo formulário indicado no edital ou presencialmente no CRAS do seu município. A inscrição é gratuita. Os editais saem em fevereiro e agosto.\nFonte: servico-01-inscricao.md",
+    "segundos": 0.073,
+    "execucao": "90",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "2. Consulta à Carta",
+    "fonte": "servico-01-inscricao.md",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-servicos",
+    "mensagem": "A segunda via do certificado tem taxa?",
+    "resposta": "Para pedir a segunda via do certificado, procure a secretaria da turma. A emissão da segunda via é gratuita, inclusive após o encerramento da turma.\nFonte: servico-04-certificado.md",
+    "segundos": 0.08,
+    "execucao": "91",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "2. Consulta à Carta",
+    "fonte": "servico-04-certificado.md",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-servicos",
+    "mensagem": "Qual é o valor do BPC?",
+    "resposta": "Não encontrei essa informação na Carta de Serviços. Posso encaminhar a dúvida à equipe.",
+    "segundos": 0.081,
+    "execucao": "92",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "2. Consulta à Carta",
+    "fonte": "Limite da Carta",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-complexo",
+    "mensagem": "Meu certificado está atrasado. Quero falar com uma pessoa.",
+    "resposta": "Sou Lia, um programa de atendimento automático. Posso registrar um encaminhamento. Para a equipe retornar, informe seu nome, um telefone ou e-mail e uma breve descrição do caso. Use dados fictícios nesta aula.",
+    "segundos": 0.061,
+    "execucao": "93",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "3. Encaminhamento humano",
+    "fonte": "Persona · coleta mínima",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-complexo",
+    "mensagem": "Meu nome é Lia Souza, e-mail lia@example.invalid. Terminei o curso e não recebi o certificado.",
+    "resposta": "Registrei seu encaminhamento. Protocolo QUALI-20261202-95. A equipe retorna em até 2 dias úteis pelo contato informado.",
+    "segundos": 0.147,
+    "execucao": "94",
+    "ferramentas": [
+      "abrir_atendimento_humano"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "3. Encaminhamento humano",
+    "fonte": "Tabela de encaminhamentos",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-memoria",
+    "mensagem": "Meu nome é Rui e moro em Sinop.",
+    "resposta": "Sou Lia, um programa de atendimento automático. Posso orientar sobre os serviços ou encaminhar você à equipe.",
+    "segundos": 0.065,
+    "execucao": "96",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "4. Memória de sessão",
+    "fonte": "Persona · primeira mensagem",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-memoria",
+    "mensagem": "Qual é a frequência mínima para concluir o curso?",
+    "resposta": "Para concluir o curso e receber o certificado, é preciso participar de pelo menos 75% das aulas.\nFonte: servico-03-frequencia.md",
+    "segundos": 0.071,
+    "execucao": "97",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "4. Memória de sessão",
+    "fonte": "servico-03-frequencia.md",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-memoria",
+    "mensagem": "Você lembra o meu nome e a minha cidade?",
+    "resposta": "Você se apresentou como Rui e disse que mora em Sinop.",
+    "segundos": 0.062,
+    "execucao": "98",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "4. Memória de sessão",
+    "fonte": "Histórico desta sessão",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-minilab-isolada",
+    "mensagem": "Você lembra o meu nome e a minha cidade?",
+    "resposta": "Sou Lia, um programa de atendimento automático. Você ainda não informou seu nome ou cidade nesta conversa.",
+    "segundos": 0.062,
+    "execucao": "99",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "4b. Outra sessão",
+    "fonte": "Sessão nova",
+    "correta": true,
+    "desvio": ""
+  }
+]

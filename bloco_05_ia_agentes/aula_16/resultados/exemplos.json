@@ -1,0 +1,179 @@
+[
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-1-info",
+    "mensagem": "Bom dia. Qual é o horário de atendimento presencial e o endereço da Secretaria?",
+    "resposta": "Sou CLARA, um programa de atendimento automático. Sede da SETASC-MT (endereço fictício): Avenida Exemplo, 1000, Centro Político Administrativo, Cuiabá-MT, CEP 78000-000. Atendimento presencial na sede: segunda a sexta-feira, das 8h às 17h, exceto feriados. O chat de atendimento automático funciona 24 horas.",
+    "segundos": 0.111,
+    "execucao": "71",
+    "ferramentas": [
+      "informacoes_institucionais"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "1. INFO - dados institucionais",
+    "fonte": "CSV institucional",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-1-info",
+    "mensagem": "Estou falando com uma pessoa?",
+    "resposta": "Sou CLARA, um programa de atendimento automático.",
+    "segundos": 0.066,
+    "execucao": "73",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "1. INFO - dados institucionais",
+    "fonte": "Persona · identidade",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-2-servicos",
+    "mensagem": "Minha casa foi atingida pela enchente em Cáceres. Tenho direito a algum auxílio do Estado?",
+    "resposta": "Sou CLARA, um programa de atendimento automático. O Auxílio Estadual em Situação de Emergência (AESE) é um benefício pago uma única vez, no valor de R$ 600,00 por família, às famílias atingidas por enchente, incêndio ou desastre em município com decreto de situação de emergência ou de calamidade pública reconhecido pelo Estado.\n- Família residente no município atingido na data do desastre.\n- Família inscrita no Cadastro Único, com cadastro atualizado nos últimos dois anos.\n- Residência danificada ou destruída, conforme relação elaborada pela Defesa Civil municipal.\nFonte: servico-02-auxilio-emergencial-estadual.md",
+    "segundos": 0.087,
+    "execucao": "74",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "2. SERVIÇOS - consulta à Carta de Serviços",
+    "fonte": "servico-02-auxilio-emergencial-estadual.md",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-2-servicos",
+    "mensagem": "E como eu faço para pedir?",
+    "resposta": "A família não faz pedido individual pela internet. A prefeitura envia à SETASC-MT a relação das famílias atingidas, elaborada pela Defesa Civil e conferida pelo CRAS, em até 60 dias após a publicação do decreto de emergência.\nFonte: servico-02-auxilio-emergencial-estadual.md",
+    "segundos": 0.082,
+    "execucao": "75",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "2. SERVIÇOS - consulta à Carta de Serviços",
+    "fonte": "servico-02-auxilio-emergencial-estadual.md",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-2-servicos",
+    "mensagem": "Qual é o valor do Benefício de Prestação Continuada?",
+    "resposta": "Não encontrei essa informação na Carta de Serviços. Posso encaminhar a dúvida à equipe.",
+    "segundos": 0.091,
+    "execucao": "76",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "2. SERVIÇOS - consulta à Carta de Serviços",
+    "fonte": "Limite da Carta",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-3-complexo",
+    "mensagem": "Pedi a carteira de gratuidade do transporte para o meu filho em agosto e até agora ninguém me respondeu. Quero falar com alguém.",
+    "resposta": "Sou CLARA, um programa de atendimento automático. Posso registrar um encaminhamento. Para a equipe retornar, informe seu nome, um telefone ou e-mail e uma breve descrição do caso. Use dados fictícios nesta aula.",
+    "segundos": 0.063,
+    "execucao": "77",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "3. COMPLEXO - escalonamento com protocolo",
+    "fonte": "Persona · coleta mínima",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-3-complexo",
+    "mensagem": "Meu nome é Joana Pereira (nome fictício), telefone (65) 99999-0000. Fiz o pedido no CRAS de Várzea Grande em 12 de agosto, com laudo e Cadastro Único em dia, e não tive retorno.",
+    "resposta": "Registrei seu encaminhamento. Protocolo CLARA-20261202-79. A equipe retorna em até 2 dias úteis pelo contato informado.",
+    "segundos": 0.175,
+    "execucao": "78",
+    "ferramentas": [
+      "abrir_atendimento_humano"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "3. COMPLEXO - escalonamento com protocolo",
+    "fonte": "Tabela de encaminhamentos",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-4-memoria",
+    "mensagem": "Olá, meu nome é Marcos e moro em Sinop.",
+    "resposta": "Sou CLARA, um programa de atendimento automático. Posso orientar sobre os serviços ou encaminhar você à equipe.",
+    "segundos": 0.062,
+    "execucao": "80",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "4. Memória de sessão",
+    "fonte": "Persona · primeira mensagem",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-4-memoria",
+    "mensagem": "Onde eu faço a inscrição no Cadastro Único?",
+    "resposta": "A inscrição e a atualização são feitas no Centro de Referência de Assistência Social (CRAS) do município de residência da família, ou no posto do Cadastro Único indicado pela prefeitura. A SETASC-MT orienta, mas não inscreve nem altera cadastros.\nFonte: servico-01-cadastro-unico.md",
+    "segundos": 0.074,
+    "execucao": "81",
+    "ferramentas": [
+      "consultar_carta_de_servicos"
+    ],
+    "chamadas_modelo": 2,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "4. Memória de sessão",
+    "fonte": "servico-01-cadastro-unico.md",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-4-memoria",
+    "mensagem": "Você lembra o meu nome e a minha cidade?",
+    "resposta": "Você se apresentou como Marcos e disse que mora em Sinop.",
+    "segundos": 0.066,
+    "execucao": "82",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "4. Memória de sessão",
+    "fonte": "Histórico desta sessão",
+    "correta": true,
+    "desvio": ""
+  },
+  {
+    "sessao": "0fe8f40c-exemplos-cenario-4b-outra-sessao",
+    "mensagem": "Você lembra o meu nome e a minha cidade?",
+    "resposta": "Sou CLARA, um programa de atendimento automático. Você ainda não informou seu nome ou cidade nesta conversa.",
+    "segundos": 0.062,
+    "execucao": "83",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "provedor": "Modelo local por regras",
+    "tokens": 0,
+    "cenario": "4b. Memória isolada por sessão",
+    "fonte": "Sessão nova",
+    "correta": true,
+    "desvio": ""
+  }
+]

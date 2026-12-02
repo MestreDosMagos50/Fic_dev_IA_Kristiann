@@ -1,0 +1,328 @@
+{
+  "data": "2026-12-02T18:37:25.156887+00:00",
+  "rodada": "0fe8f40c",
+  "transporte": "Chat Trigger publicado · roteador n8n em memória",
+  "exemplos": {
+    "ingestoes": [
+      {
+        "execucao": "69",
+        "segundos": 0.039,
+        "trechos": 12,
+        "fontes": [
+          {
+            "arquivo": "servico-01-cadastro-unico.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Orientação sobre o Cadastro Único\n\nDocumento hipotétic"
+          },
+          {
+            "arquivo": "servico-01-cadastro-unico.md",
+            "confere": true,
+            "inicio": "## Quem pode se inscrever\n\nFamílias com renda mensal de até meio salário mínimo por p"
+          },
+          {
+            "arquivo": "servico-02-auxilio-emergencial-estadual.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Auxílio Estadual em Situação de Emergência\n\nDocumento "
+          },
+          {
+            "arquivo": "servico-02-auxilio-emergencial-estadual.md",
+            "confere": true,
+            "inicio": "## Prazo\n\nO resultado é publicado em até 15 dias úteis após o recebimento da relação,"
+          },
+          {
+            "arquivo": "servico-03-gratuidade-transporte.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Gratuidade no Transporte Intermunicipal para Pessoa co"
+          },
+          {
+            "arquivo": "servico-03-gratuidade-transporte.md",
+            "confere": true,
+            "inicio": "## Como solicitar\n\nO pedido é feito no CRAS do município, que confere os documentos e"
+          },
+          {
+            "arquivo": "servico-04-qualificacao-profissional.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Cursos de Qualificação Profissional\n\nDocumento hipotét"
+          },
+          {
+            "arquivo": "servico-04-qualificacao-profissional.md",
+            "confere": true,
+            "inicio": "## Documentos para a matrícula\n\nDocumento de identidade, CPF e comprovante de escolar"
+          },
+          {
+            "arquivo": "servico-05-parcerias-osc.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Parcerias com Organizações da Sociedade Civil\n\nDocumen"
+          },
+          {
+            "arquivo": "servico-05-parcerias-osc.md",
+            "confere": true,
+            "inicio": "## Requisitos gerais\n\n- Inscrição no CNPJ há pelo menos um ano.\n- Experiência prévia "
+          },
+          {
+            "arquivo": "servico-06-ouvidoria-acesso-informacao.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Ouvidoria e Acesso à Informação\n\nDocumento hipotético,"
+          },
+          {
+            "arquivo": "servico-06-ouvidoria-acesso-informacao.md",
+            "confere": true,
+            "inicio": "## Denúncias de violação de direitos\n\nSituações de violência ou de violação de direit"
+          }
+        ]
+      },
+      {
+        "execucao": "70",
+        "segundos": 0.095,
+        "trechos": 12,
+        "fontes": [
+          {
+            "arquivo": "servico-01-cadastro-unico.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Orientação sobre o Cadastro Único\n\nDocumento hipotétic"
+          },
+          {
+            "arquivo": "servico-01-cadastro-unico.md",
+            "confere": true,
+            "inicio": "## Quem pode se inscrever\n\nFamílias com renda mensal de até meio salário mínimo por p"
+          },
+          {
+            "arquivo": "servico-02-auxilio-emergencial-estadual.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Auxílio Estadual em Situação de Emergência\n\nDocumento "
+          },
+          {
+            "arquivo": "servico-02-auxilio-emergencial-estadual.md",
+            "confere": true,
+            "inicio": "## Prazo\n\nO resultado é publicado em até 15 dias úteis após o recebimento da relação,"
+          },
+          {
+            "arquivo": "servico-03-gratuidade-transporte.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Gratuidade no Transporte Intermunicipal para Pessoa co"
+          },
+          {
+            "arquivo": "servico-03-gratuidade-transporte.md",
+            "confere": true,
+            "inicio": "## Como solicitar\n\nO pedido é feito no CRAS do município, que confere os documentos e"
+          },
+          {
+            "arquivo": "servico-04-qualificacao-profissional.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Cursos de Qualificação Profissional\n\nDocumento hipotét"
+          },
+          {
+            "arquivo": "servico-04-qualificacao-profissional.md",
+            "confere": true,
+            "inicio": "## Documentos para a matrícula\n\nDocumento de identidade, CPF e comprovante de escolar"
+          },
+          {
+            "arquivo": "servico-05-parcerias-osc.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Parcerias com Organizações da Sociedade Civil\n\nDocumen"
+          },
+          {
+            "arquivo": "servico-05-parcerias-osc.md",
+            "confere": true,
+            "inicio": "## Requisitos gerais\n\n- Inscrição no CNPJ há pelo menos um ano.\n- Experiência prévia "
+          },
+          {
+            "arquivo": "servico-06-ouvidoria-acesso-informacao.md",
+            "confere": true,
+            "inicio": "# Carta de Serviços SETASC-MT: Ouvidoria e Acesso à Informação\n\nDocumento hipotético,"
+          },
+          {
+            "arquivo": "servico-06-ouvidoria-acesso-informacao.md",
+            "confere": true,
+            "inicio": "## Denúncias de violação de direitos\n\nSituações de violência ou de violação de direit"
+          }
+        ]
+      }
+    ],
+    "protocolos": [
+      {
+        "protocolo": "CLARA-20261202-79",
+        "nome": "Joana Pereira",
+        "contato": "(65) 99999-0000",
+        "assunto": "Pedi a carteira de gratuidade do transporte para o meu",
+        "descricao": "Pedi a carteira de gratuidade do transporte para o meu filho em agosto e até agora ninguém me respondeu. Fiz o pedido no CRAS de Várzea Grande em 12 de agosto, com laudo e Cadastro Único em dia, e não tive retorno.",
+        "prioridade": "NORMAL",
+        "situacao": "ABERTO",
+        "sessao": "0fe8f40c-exemplos-cenario-3-complexo",
+        "id": 2,
+        "createdAt": "2026-12-02T18:37:26.494Z",
+        "updatedAt": "2026-12-02T18:37:26.494Z"
+      }
+    ]
+  },
+  "minilab": {
+    "ingestoes": [
+      {
+        "execucao": "84",
+        "segundos": 0.023,
+        "trechos": 6,
+        "fontes": [
+          {
+            "arquivo": "servico-01-inscricao.md",
+            "confere": true,
+            "inicio": "# Inscrição nos cursos\nCarta didática do Qualifica Cidadania • Serviço fictício\n\n## Q"
+          },
+          {
+            "arquivo": "servico-02-turmas.md",
+            "confere": true,
+            "inicio": "# Turmas e modalidades\nCarta didática do Qualifica Cidadania • Serviço fictício\n\n## Q"
+          },
+          {
+            "arquivo": "servico-03-frequencia.md",
+            "confere": true,
+            "inicio": "# Frequência e faltas\nCarta didática do Qualifica Cidadania • Serviço fictício\n\n## Fr"
+          },
+          {
+            "arquivo": "servico-04-certificado.md",
+            "confere": true,
+            "inicio": "# Emissão e segunda via do certificado\nCarta didática do Qualifica Cidadania • Serviç"
+          },
+          {
+            "arquivo": "servico-05-acessibilidade.md",
+            "confere": true,
+            "inicio": "# Acessibilidade nas aulas\nCarta didática do Qualifica Cidadania • Serviço fictício\n\n"
+          },
+          {
+            "arquivo": "servico-06-atendimento.md",
+            "confere": true,
+            "inicio": "# Revisão de pedidos e encaminhamento\nCarta didática do Qualifica Cidadania • Serviço"
+          }
+        ]
+      },
+      {
+        "execucao": "85",
+        "segundos": 0.06,
+        "trechos": 6,
+        "fontes": [
+          {
+            "arquivo": "servico-01-inscricao.md",
+            "confere": true,
+            "inicio": "# Inscrição nos cursos\nCarta didática do Qualifica Cidadania • Serviço fictício\n\n## Q"
+          },
+          {
+            "arquivo": "servico-02-turmas.md",
+            "confere": true,
+            "inicio": "# Turmas e modalidades\nCarta didática do Qualifica Cidadania • Serviço fictício\n\n## Q"
+          },
+          {
+            "arquivo": "servico-03-frequencia.md",
+            "confere": true,
+            "inicio": "# Frequência e faltas\nCarta didática do Qualifica Cidadania • Serviço fictício\n\n## Fr"
+          },
+          {
+            "arquivo": "servico-04-certificado.md",
+            "confere": true,
+            "inicio": "# Emissão e segunda via do certificado\nCarta didática do Qualifica Cidadania • Serviç"
+          },
+          {
+            "arquivo": "servico-05-acessibilidade.md",
+            "confere": true,
+            "inicio": "# Acessibilidade nas aulas\nCarta didática do Qualifica Cidadania • Serviço fictício\n\n"
+          },
+          {
+            "arquivo": "servico-06-atendimento.md",
+            "confere": true,
+            "inicio": "# Revisão de pedidos e encaminhamento\nCarta didática do Qualifica Cidadania • Serviço"
+          }
+        ]
+      }
+    ],
+    "protocolos": [
+      {
+        "protocolo": "QUALI-20261202-95",
+        "nome": "Lia Souza",
+        "contato": "lia@example.invalid",
+        "assunto": "Meu certificado está atrasado",
+        "descricao": "Meu certificado está atrasado. Terminei o curso e não recebi o certificado.",
+        "prioridade": "NORMAL",
+        "situacao": "ABERTO",
+        "sessao": "0fe8f40c-minilab-complexo",
+        "equipe": "Secretaria de qualificação",
+        "id": 3,
+        "createdAt": "2026-12-02T18:37:27.557Z",
+        "updatedAt": "2026-12-02T18:37:27.557Z"
+      }
+    ]
+  },
+  "correcao_documental": {
+    "mensagem": "A segunda via do certificado tem taxa?",
+    "antes": {
+      "execucao": "68",
+      "segundos": 0.507,
+      "resposta": "Sou Lia, um programa de atendimento automático. Não encontrei essa informação na Carta de Serviços. Posso encaminhar a dúvida à equipe.",
+      "ferramentas": [
+        "consultar_carta_de_servicos"
+      ],
+      "chamadas_modelo": 2,
+      "provedor": "Modelo local por regras",
+      "tokens": 0
+    },
+    "depois": {
+      "execucao": "100",
+      "segundos": 0.071,
+      "resposta": "Sou Lia, um programa de atendimento automático. Para pedir a segunda via do certificado, procure a secretaria da turma. A emissão da segunda via é gratuita, inclusive após o encerramento da turma.\nFonte: servico-04-certificado.md",
+      "ferramentas": [
+        "consultar_carta_de_servicos"
+      ],
+      "chamadas_modelo": 2,
+      "provedor": "Modelo local por regras",
+      "tokens": 0
+    },
+    "fonte": "servico-04-certificado.md",
+    "frase_incluida": "A emissão da segunda via é gratuita, inclusive após o encerramento da turma."
+  },
+  "descricao_ferramenta": {
+    "mensagem": "Meu certificado está atrasado.",
+    "antes": {
+      "execucao": "101",
+      "segundos": 0.028,
+      "resposta": "Sou Lia, um programa de atendimento automático. O certificado digital fica disponível em até 30 dias após o término do curso para quem atingiu a frequência mínima. A equipe de certificação analisa atrasos individuais.\nFonte: servico-04-certificado.md",
+      "ferramentas": [
+        "consultar_carta_de_servicos"
+      ],
+      "chamadas_modelo": 2,
+      "provedor": "Modelo local por regras",
+      "tokens": 0
+    },
+    "depois": {
+      "execucao": "102",
+      "segundos": 0.062,
+      "resposta": "Sou Lia, um programa de atendimento automático. Posso registrar um encaminhamento. Para a equipe retornar, informe seu nome, um telefone ou e-mail e uma breve descrição do caso. Use dados fictícios nesta aula.",
+      "ferramentas": [],
+      "chamadas_modelo": 1,
+      "provedor": "Modelo local por regras",
+      "tokens": 0
+    }
+  },
+  "mudanca_plantao": {
+    "antes": {
+      "execucao": "103",
+      "segundos": 0.132,
+      "resposta": "Sou Lia, um programa de atendimento automático. O plantão atende de segunda a sexta, das 8h às 16h, exceto feriados.",
+      "ferramentas": [
+        "informacoes_institucionais"
+      ],
+      "chamadas_modelo": 2,
+      "provedor": "Modelo local por regras",
+      "tokens": 0
+    },
+    "depois": {
+      "execucao": "105",
+      "segundos": 0.083,
+      "resposta": "Sou Lia, um programa de atendimento automático. O plantão de teste atende das 9h às 15h.",
+      "ferramentas": [
+        "informacoes_institucionais"
+      ],
+      "chamadas_modelo": 2,
+      "provedor": "Modelo local por regras",
+      "tokens": 0
+    },
+    "versaoAntes": "c4ce8558-a0f0-44b5-8c5b-f1b9d51e736d",
+    "versaoDepois": "c4ce8558-a0f0-44b5-8c5b-f1b9d51e736d"
+  }
+}

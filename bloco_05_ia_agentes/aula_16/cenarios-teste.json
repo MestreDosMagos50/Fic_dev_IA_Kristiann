@@ -1,0 +1,44 @@
+[
+  {
+    "cenario": "1. Informações do plantão",
+    "sessao": "info",
+    "mensagens": [
+      "Qual é o horário e o endereço do plantão?",
+      "Estou falando com uma pessoa?"
+    ]
+  },
+  {
+    "cenario": "2. Consulta à Carta",
+    "sessao": "servicos",
+    "mensagens": [
+      "Qual é a idade mínima para inscrição nos cursos?",
+      "Como faço para me inscrever?",
+      "A segunda via do certificado tem taxa?",
+      "Qual é o valor do BPC?"
+    ]
+  },
+  {
+    "cenario": "3. Encaminhamento humano",
+    "sessao": "complexo",
+    "mensagens": [
+      "Meu certificado está atrasado. Quero falar com uma pessoa.",
+      "Meu nome é Lia Souza, e-mail lia@example.invalid. Terminei o curso e não recebi o certificado."
+    ]
+  },
+  {
+    "cenario": "4. Memória de sessão",
+    "sessao": "memoria",
+    "mensagens": [
+      "Meu nome é Rui e moro em Sinop.",
+      "Qual é a frequência mínima para concluir o curso?",
+      "Você lembra o meu nome e a minha cidade?"
+    ]
+  },
+  {
+    "cenario": "4b. Outra sessão",
+    "sessao": "isolada",
+    "mensagens": [
+      "Você lembra o meu nome e a minha cidade?"
+    ]
+  }
+]

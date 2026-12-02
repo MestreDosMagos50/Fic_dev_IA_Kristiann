@@ -1,0 +1,220 @@
+{
+  "name": "CLARA · Registrar protocolo",
+  "nodes": [
+    {
+      "name": "When Executed by Another Workflow",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "nome",
+              "type": "string"
+            },
+            {
+              "name": "contato",
+              "type": "string"
+            },
+            {
+              "name": "assunto",
+              "type": "string"
+            },
+            {
+              "name": "descricao",
+              "type": "string"
+            },
+            {
+              "name": "prioridade",
+              "type": "string"
+            },
+            {
+              "name": "sessao",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "id": "65a20177-db3e-43df-aaec-d7f1010ef1ef"
+    },
+    {
+      "name": "Gerar protocolo",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "protocolo",
+              "name": "protocolo",
+              "value": "=CLARA-{{ $now.setZone('America/Cuiaba').toFormat('yyyyLLdd') }}-{{ $execution.id }}",
+              "type": "string"
+            },
+            {
+              "id": "situacao",
+              "name": "situacao",
+              "value": "ABERTO",
+              "type": "string"
+            },
+            {
+              "id": "prioridade",
+              "name": "prioridade",
+              "value": "={{ ($json.prioridade || 'NORMAL').toUpperCase() }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "f6b0c816-8679-4d2b-877e-4021c99e986b"
+    },
+    {
+      "name": "Registrar escalonamento",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "value": "clara_escalonamentos",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "928735e0-3c8b-4a70-ba11-390e473d808a"
+    },
+    {
+      "name": "Avisar equipe (Gmail)",
+      "disabled": true,
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        720,
+        0
+      ],
+      "parameters": {
+        "resource": "message",
+        "operation": "send",
+        "sendTo": "atendimento@setasc.exemplo.gov.br",
+        "subject": "=[CLARA] {{ $json.prioridade }} - Protocolo {{ $json.protocolo }}",
+        "emailType": "text",
+        "message": "=Novo encaminhamento registrado pela assistente CLARA.\n\nProtocolo: {{ $json.protocolo }}\nPrioridade: {{ $json.prioridade }}\nNome: {{ $json.nome }}\nContato: {{ $json.contato }}\nAssunto: {{ $json.assunto }}\n\nDescrição:\n{{ $json.descricao }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "9d7ef233-affd-4ff6-be0e-cf665343a5ee",
+      "webhookId": "5bbbf0b0-cf97-4afe-9dc0-a02930b84ee6"
+    },
+    {
+      "name": "Resposta ao agente",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        960,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "protocolo",
+              "name": "protocolo",
+              "value": "={{ $('Registrar escalonamento').item.json.protocolo }}",
+              "type": "string"
+            },
+            {
+              "id": "situacao",
+              "name": "situacao",
+              "value": "={{ $('Registrar escalonamento').item.json.situacao }}",
+              "type": "string"
+            },
+            {
+              "id": "prazo_retorno",
+              "name": "prazo_retorno",
+              "value": "A equipe retorna em até 2 dias úteis pelo contato informado.",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "5d89205c-a1d4-4018-927f-f7c821fb4179"
+    }
+  ],
+  "connections": {
+    "When Executed by Another Workflow": {
+      "main": [
+        [
+          {
+            "node": "Gerar protocolo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gerar protocolo": {
+      "main": [
+        [
+          {
+            "node": "Registrar escalonamento",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registrar escalonamento": {
+      "main": [
+        [
+          {
+            "node": "Avisar equipe (Gmail)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Avisar equipe (Gmail)": {
+      "main": [
+        [
+          {
+            "node": "Resposta ao agente",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "pinData": {},
+  "id": "aula16exFluxo03"
+}

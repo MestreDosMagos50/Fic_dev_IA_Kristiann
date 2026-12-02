@@ -1,0 +1,5 @@
+.env
+.instancia/
+__pycache__/
+
+.ensaio/

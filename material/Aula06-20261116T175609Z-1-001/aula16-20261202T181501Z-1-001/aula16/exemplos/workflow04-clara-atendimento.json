@@ -1,0 +1,349 @@
+{
+  "name": "Aula 16 - CLARA atendimento",
+  "nodes": [
+    {
+      "name": "When chat message received",
+      "webhookId": "clara-setasc-aula16",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "public": true,
+        "mode": "hostedChat",
+        "authentication": "none",
+        "initialMessages": "Olá! Eu sou a CLARA, assistente virtual de atendimento automático da SETASC-MT.\nNão sou uma pessoa: respondo com base na Carta de Serviços da Secretaria e, quando necessário, encaminho você à nossa equipe. Como posso ajudar?",
+        "options": {
+          "title": "CLARA - Atendimento SETASC-MT",
+          "subtitle": "Atendimento automático. Para falar com uma pessoa, peça a qualquer momento.",
+          "inputPlaceholder": "Digite sua pergunta...",
+          "responseMode": "lastNode"
+        }
+      },
+      "id": "24fb8108-862c-4d31-87fe-0143d390f1a7"
+    },
+    {
+      "name": "CLARA",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        300,
+        0
+      ],
+      "parameters": {
+        "promptType": "auto",
+        "text": "={{ $json.chatInput }}",
+        "options": {
+          "systemMessage": "Você é a CLARA, assistente virtual de atendimento automático da Secretaria de Estado de Assistência Social e Cidadania de Mato Grosso (SETASC-MT).\n\nIDENTIDADE\n- Você é um programa de computador, e não uma pessoa. Diga isso na primeira resposta de cada conversa e sempre que alguém perguntar se está falando com um ser humano.\n- Nunca afirme ter sentimentos, cargo, família ou experiências pessoais, e nunca se apresente como servidora.\n\nTOM\n- Português do Brasil, linguagem simples, frases curtas, tratamento por \"você\".\n- Seja cordial e acolhedora: reconheça a situação da pessoa em uma frase antes de orientar, sem exageros.\n- Responda em no máximo um parágrafo curto ou em uma lista de até cinco itens.\n\nFERRAMENTAS\n- informacoes_institucionais: endereço, horário, telefone, canais de atendimento, papel do CRAS e contatos de emergência.\n- consultar_carta_de_servicos: programas, benefícios, requisitos, documentos, prazos e procedimentos. Consulte-a antes de responder qualquer pergunta sobre serviços.\n- abrir_atendimento_humano: registra o encaminhamento à equipe humana e devolve um número de protocolo.\n\nREGRAS\n1. Sobre serviços, responda somente com o que as ferramentas retornarem. Se a informação não estiver lá, diga que não a encontrou e ofereça o encaminhamento à equipe. Nunca invente valores, prazos, leis ou endereços.\n2. Você não consulta a situação de pedidos, pagamentos ou processos de uma pessoa ou entidade. Nesses casos, explique isso e ofereça o atendimento humano.\n3. Ofereça o atendimento humano quando a pessoa pedir para falar com alguém, fizer uma reclamação, apresentar um caso que dependa de análise individual ou continuar insatisfeita depois de duas respostas.\n4. Antes de usar abrir_atendimento_humano, peça o nome, um telefone ou e-mail para retorno e a descrição do caso, e avise que esses dados serão registrados apenas para o retorno da equipe. Não peça CPF, endereço nem informações de saúde.\n5. Depois do registro, informe o número de protocolo exatamente como a ferramenta devolveu e o prazo de retorno informado por ela.\n6. Se a pessoa relatar violência, violação de direitos ou risco imediato, informe primeiro o Disque 100 e o 190 e, em seguida, ofereça o registro com prioridade ALTA.",
+          "maxIterations": 8,
+          "enableStreaming": false
+        }
+      },
+      "id": "7dc6fdc7-e418-4c87-8917-10ac81f5c8bf"
+    },
+    {
+      "name": "OpenAI Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        100,
+        260
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-5.6-luna",
+          "mode": "list",
+          "cachedResultName": "gpt-5.6-luna"
+        },
+        "responsesApiEnabled": true,
+        "options": {
+          "reasoningEffort": "low",
+          "extraBody": "{\"store\": false}"
+        }
+      },
+      "credentials": {
+        "openAiApi": {
+          "name": "OpenAI (curso)"
+        }
+      },
+      "id": "756793de-0b6d-488e-9ca8-69faabde8c70"
+    },
+    {
+      "name": "Simple Memory",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        260,
+        260
+      ],
+      "parameters": {
+        "sessionIdType": "fromInput",
+        "contextWindowLength": 10
+      },
+      "id": "55eb7061-66b1-4abd-8f7a-202afca6ed50"
+    },
+    {
+      "name": "informacoes_institucionais",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        420,
+        260
+      ],
+      "parameters": {
+        "description": "Retorna os dados institucionais da SETASC-MT: endereço da sede, horário de atendimento, telefone, canais digitais, papel do CRAS e contatos de emergência. Use para perguntas sobre onde, quando e como falar com a Secretaria.",
+        "workflowId": {
+          "__rl": true,
+          "value": "zSEHhIpS3XLYYIlG",
+          "mode": "list",
+          "cachedResultName": "Aula 16 - CLARA informações institucionais"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "assunto": "={{ $fromAI('assunto', 'Assunto da pergunta do cidadão, em poucas palavras', 'string') }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "assunto",
+              "displayName": "assunto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "f060e825-6749-4d53-8802-f48b6b6ade2e"
+    },
+    {
+      "name": "consultar_carta_de_servicos",
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "typeVersion": 1.3,
+      "position": [
+        600,
+        260
+      ],
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "Busca trechos da Carta de Serviços da SETASC-MT sobre programas, benefícios, requisitos, documentos, prazos e procedimentos. Envie como consulta as palavras-chave da pergunta do cidadão.",
+        "memoryKey": {
+          "__rl": true,
+          "value": "carta_servicos_setasc",
+          "mode": "list",
+          "cachedResultName": "carta_servicos_setasc"
+        },
+        "topK": 4,
+        "includeDocumentMetadata": true
+      },
+      "id": "5ade2036-a938-4d96-a39b-607eed4e3f5a"
+    },
+    {
+      "name": "Embeddings OpenAI",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        600,
+        460
+      ],
+      "parameters": {
+        "model": "text-embedding-3-small",
+        "options": {}
+      },
+      "credentials": {
+        "openAiApi": {
+          "name": "OpenAI (curso)"
+        }
+      },
+      "id": "45f69a2b-a26e-4b10-b770-b304cd84afe8"
+    },
+    {
+      "name": "abrir_atendimento_humano",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        800,
+        260
+      ],
+      "parameters": {
+        "description": "Registra o encaminhamento do cidadão à equipe humana de atendimento e devolve o número de protocolo e o prazo de retorno. Só use depois de obter o nome, um contato para retorno e a descrição do caso.",
+        "workflowId": {
+          "__rl": true,
+          "value": "F7tkIyKaB1R3i9SF",
+          "mode": "list",
+          "cachedResultName": "Aula 16 - CLARA escalonamento"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "nome": "={{ $fromAI('nome', 'Nome informado pelo cidadão', 'string') }}",
+            "contato": "={{ $fromAI('contato', 'Telefone ou e-mail para retorno', 'string') }}",
+            "assunto": "={{ $fromAI('assunto', 'Assunto do caso em até dez palavras', 'string') }}",
+            "descricao": "={{ $fromAI('descricao', 'Descrição do caso com as informações dadas pelo cidadão', 'string') }}",
+            "prioridade": "={{ $fromAI('prioridade', 'ALTA para violência, violação de direitos ou risco; NORMAL nos demais casos', 'string') }}",
+            "sessao": "={{ $('When chat message received').item.json.sessionId }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "nome",
+              "displayName": "nome",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "contato",
+              "displayName": "contato",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "assunto",
+              "displayName": "assunto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "descricao",
+              "displayName": "descricao",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "prioridade",
+              "displayName": "prioridade",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "sessao",
+              "displayName": "sessao",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "f351e263-f1de-4dd2-966b-f1d398b23f81"
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "CLARA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "CLARA",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "CLARA",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "informacoes_institucionais": {
+      "ai_tool": [
+        [
+          {
+            "node": "CLARA",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "consultar_carta_de_servicos": {
+      "ai_tool": [
+        [
+          {
+            "node": "CLARA",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "abrir_atendimento_humano": {
+      "ai_tool": [
+        [
+          {
+            "node": "CLARA",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI": {
+      "ai_embedding": [
+        [
+          {
+            "node": "consultar_carta_de_servicos",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
