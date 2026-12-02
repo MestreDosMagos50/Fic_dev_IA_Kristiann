@@ -1,0 +1,57 @@
+{
+  "cron_teste": "29 14 * * *",
+  "previsto": "2026-12-01T18:29:00.000Z",
+  "fuso": "America/Cuiaba",
+  "backups": [
+    {
+      "filtro": null,
+      "quantidade": 3,
+      "execucao": "9",
+      "ids": [
+        "aula15Backup0003",
+        "aula15Mensal0001",
+        "aula15Semanal002"
+      ],
+      "duracao_ms": 83
+    },
+    {
+      "filtro": false,
+      "quantidade": 2,
+      "execucao": "10",
+      "ids": [
+        "aula15Backup0003",
+        "aula15Mensal0001"
+      ],
+      "duracao_ms": 25
+    }
+  ],
+  "execucao_agendada": "11",
+  "inicio": "2026-12-01T18:29:00.027Z",
+  "fim": "2026-12-01T18:29:00.089Z",
+  "publicado_ao_final": false,
+  "regra_restaurada": {
+    "interval": [
+      {
+        "field": "weeks",
+        "weeksInterval": 1,
+        "triggerAtDay": [
+          1
+        ],
+        "triggerAtHour": 8,
+        "triggerAtMinute": 0
+      }
+    ]
+  },
+  "backup_apos_restaurar": {
+    "filtro": null,
+    "quantidade": 3,
+    "execucao": "12",
+    "ids": [
+      "aula15Backup0003",
+      "aula15Mensal0001",
+      "aula15Semanal002"
+    ],
+    "duracao_ms": 62
+  },
+  "lembretes_agendados": 2
+}

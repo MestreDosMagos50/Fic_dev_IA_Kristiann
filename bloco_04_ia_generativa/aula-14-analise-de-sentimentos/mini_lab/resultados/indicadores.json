@@ -1,0 +1,206 @@
+{
+  "ficha_tecnica": {
+    "n_total": 70,
+    "periodo": "2026-01-05 a 2026-06-26",
+    "origem": "corpus sintético ampliado do curso (manifestacoes_sinteticas.csv)",
+    "tipo_de_levantamento": "censo do período",
+    "modelo_classificador": [
+      "gpt-5.6-luna"
+    ],
+    "classificado_em": [
+      "2026-10-26T18:39:44+00:00"
+    ],
+    "casos_limitrofes": 13,
+    "percentual_limitrofes": 18.6,
+    "qualidade_do_classificador": {
+      "n_conferido": 70,
+      "acuracia_sentimento_percentual": 100.0,
+      "acuracia_tipo_percentual": 98.6,
+      "discordancias_de_sentimento": []
+    }
+  },
+  "por_sentimento": {
+    "negativo": {
+      "n": 28,
+      "percentual": 40.0
+    },
+    "positivo": {
+      "n": 18,
+      "percentual": 25.7
+    },
+    "neutro": {
+      "n": 15,
+      "percentual": 21.4
+    },
+    "misto": {
+      "n": 9,
+      "percentual": 12.9
+    }
+  },
+  "por_tipo": {
+    "reclamacao": {
+      "n": 31,
+      "percentual": 44.3
+    },
+    "elogio": {
+      "n": 18,
+      "percentual": 25.7
+    },
+    "duvida": {
+      "n": 8,
+      "percentual": 11.4
+    },
+    "sugestao": {
+      "n": 7,
+      "percentual": 10.0
+    },
+    "denuncia": {
+      "n": 6,
+      "percentual": 8.6
+    }
+  },
+  "por_tema": {
+    "prazo_e_demora": {
+      "n": 13,
+      "percentual": 18.6
+    },
+    "sistema_e_tecnologia": {
+      "n": 12,
+      "percentual": 17.1
+    },
+    "informacao_e_transparencia": {
+      "n": 12,
+      "percentual": 17.1
+    },
+    "disponibilidade_de_servico": {
+      "n": 12,
+      "percentual": 17.1
+    },
+    "atendimento": {
+      "n": 11,
+      "percentual": 15.7
+    },
+    "infraestrutura": {
+      "n": 9,
+      "percentual": 12.9
+    },
+    "conduta_de_servidor": {
+      "n": 1,
+      "percentual": 1.4
+    }
+  },
+  "por_canal": {
+    "portal": {
+      "n": 34,
+      "percentual": 48.6
+    },
+    "telefone": {
+      "n": 9,
+      "percentual": 12.9
+    },
+    "presencial": {
+      "n": 9,
+      "percentual": 12.9
+    },
+    "email": {
+      "n": 9,
+      "percentual": 12.9
+    },
+    "aplicativo": {
+      "n": 9,
+      "percentual": 12.9
+    }
+  },
+  "por_urgencia": {
+    "baixa": {
+      "n": 56,
+      "percentual": 80.0
+    },
+    "media": {
+      "n": 9,
+      "percentual": 12.9
+    },
+    "alta": {
+      "n": 5,
+      "percentual": 7.1
+    }
+  },
+  "por_orgao": {
+    "Secretaria de Saúde": {
+      "n": 14,
+      "negativas": 8,
+      "percentual_negativas": 57.1
+    },
+    "DETRAN": {
+      "n": 10,
+      "negativas": 4,
+      "percentual_negativas": 40.0
+    },
+    "Secretaria de Educação": {
+      "n": 10,
+      "negativas": 3,
+      "percentual_negativas": 30.0
+    },
+    "Secretaria de Fazenda": {
+      "n": 10,
+      "negativas": 4,
+      "percentual_negativas": 40.0
+    },
+    "Secretaria de Infraestrutura": {
+      "n": 8,
+      "negativas": 4,
+      "percentual_negativas": 50.0
+    },
+    "SEMA": {
+      "n": 6,
+      "negativas": 1,
+      "percentual_negativas": 16.7
+    },
+    "Secretaria de Assistência Social": {
+      "n": 6,
+      "negativas": 2,
+      "percentual_negativas": 33.3
+    },
+    "Secretaria de Segurança": {
+      "n": 6,
+      "negativas": 2,
+      "percentual_negativas": 33.3
+    }
+  },
+  "serie_mensal": {
+    "2026-01": {
+      "n": 13,
+      "negativas": 6,
+      "percentual_negativas": 46.2
+    },
+    "2026-02": {
+      "n": 12,
+      "negativas": 4,
+      "percentual_negativas": 33.3
+    },
+    "2026-03": {
+      "n": 12,
+      "negativas": 5,
+      "percentual_negativas": 41.7
+    },
+    "2026-04": {
+      "n": 12,
+      "negativas": 5,
+      "percentual_negativas": 41.7
+    },
+    "2026-05": {
+      "n": 8,
+      "negativas": 2,
+      "percentual_negativas": 25.0
+    },
+    "2026-06": {
+      "n": 13,
+      "negativas": 6,
+      "percentual_negativas": 46.2
+    }
+  },
+  "requerem_resposta": {
+    "n": 36,
+    "percentual": 51.4
+  }
+}

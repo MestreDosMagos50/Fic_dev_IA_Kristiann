@@ -1,0 +1,410 @@
+{
+  "modelo": "gpt-5.6-luna",
+  "resultados": {
+    "SDK openai puro": {
+      "resumo": {
+        "implementacao": "SDK openai puro",
+        "acertos": 60,
+        "total": 60,
+        "json_invalido": 0,
+        "entrada": 6128,
+        "saida": 788,
+        "latencia_media_s": 1.78,
+        "custo_usd": 0.00217,
+        "custo_mensal_usd": 1.09
+      },
+      "documentos": [
+        {
+          "id": "doc01",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "045/2026",
+            "data": "2026-03-12",
+            "valor": 1250000.0,
+            "interessado": "Construtora Teles Pires Ltda.",
+            "prazo_dias": 15
+          },
+          "erros": []
+        },
+        {
+          "id": "doc02",
+          "previsto": {
+            "tipo": "memorando",
+            "numero": "112/2026",
+            "data": "2026-02-03",
+            "valor": 1840.5,
+            "interessado": "Ana Paula Ferreira",
+            "prazo_dias": 5
+          },
+          "erros": []
+        },
+        {
+          "id": "doc03",
+          "previsto": {
+            "tipo": "despacho",
+            "numero": "78/2026",
+            "data": "2026-01-21",
+            "valor": null,
+            "interessado": "Carlos Eduardo Martins",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc04",
+          "previsto": {
+            "tipo": "nota_empenho",
+            "numero": "2026NE000317",
+            "data": "2026-05-05",
+            "valor": 8430.0,
+            "interessado": "Papelaria Central do Norte ME",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc05",
+          "previsto": {
+            "tipo": "requerimento",
+            "numero": "5521/2026",
+            "data": "2026-04-17",
+            "valor": 3500.0,
+            "interessado": "João Batista Lima",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc06",
+          "previsto": {
+            "tipo": "portaria",
+            "numero": "233/2026",
+            "data": "2026-06-02",
+            "valor": null,
+            "interessado": "Limpa Mais Serviços Ltda.",
+            "prazo_dias": 90
+          },
+          "erros": []
+        },
+        {
+          "id": "doc07",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "019/2026",
+            "data": "2026-06-30",
+            "valor": 52300.0,
+            "interessado": "Maria das Graças Souza",
+            "prazo_dias": 10
+          },
+          "erros": []
+        },
+        {
+          "id": "doc08",
+          "previsto": {
+            "tipo": "memorando",
+            "numero": "156/2026",
+            "data": "2026-07-10",
+            "valor": 2975.8,
+            "interessado": "Auto Center Sinop Ltda.",
+            "prazo_dias": 3
+          },
+          "erros": []
+        },
+        {
+          "id": "doc09",
+          "previsto": {
+            "tipo": "despacho",
+            "numero": "301/2026",
+            "data": "2026-08-14",
+            "valor": 184920.37,
+            "interessado": "Agropecuária Boa Esperança S.A.",
+            "prazo_dias": 30
+          },
+          "erros": []
+        },
+        {
+          "id": "doc10",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "088/2026",
+            "data": "2026-09-01",
+            "valor": null,
+            "interessado": "Madeireira Rio Verde Ltda.",
+            "prazo_dias": 20
+          },
+          "erros": []
+        }
+      ]
+    },
+    "LangChain + JsonOutputParser": {
+      "resumo": {
+        "implementacao": "LangChain + JsonOutputParser",
+        "acertos": 60,
+        "total": 60,
+        "json_invalido": 0,
+        "entrada": 3068,
+        "saida": 847,
+        "latencia_media_s": 1.56,
+        "custo_usd": 0.00163,
+        "custo_mensal_usd": 0.82
+      },
+      "documentos": [
+        {
+          "id": "doc01",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "045/2026",
+            "data": "2026-03-12",
+            "valor": 1250000.0,
+            "interessado": "Construtora Teles Pires Ltda.",
+            "prazo_dias": 15
+          },
+          "erros": []
+        },
+        {
+          "id": "doc02",
+          "previsto": {
+            "tipo": "memorando",
+            "numero": "112/2026",
+            "data": "2026-02-03",
+            "valor": 1840.5,
+            "interessado": "Ana Paula Ferreira",
+            "prazo_dias": 5
+          },
+          "erros": []
+        },
+        {
+          "id": "doc03",
+          "previsto": {
+            "tipo": "despacho",
+            "numero": "78/2026",
+            "data": "2026-01-21",
+            "valor": null,
+            "interessado": "Carlos Eduardo Martins",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc04",
+          "previsto": {
+            "tipo": "nota_empenho",
+            "numero": "2026NE000317",
+            "data": "2026-05-05",
+            "valor": 8430.0,
+            "interessado": "Papelaria Central do Norte ME",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc05",
+          "previsto": {
+            "tipo": "requerimento",
+            "numero": "5521/2026",
+            "data": "2026-04-17",
+            "valor": 3500,
+            "interessado": "João Batista Lima",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc06",
+          "previsto": {
+            "tipo": "portaria",
+            "numero": "233/2026",
+            "data": "2026-06-02",
+            "valor": null,
+            "interessado": "Limpa Mais Serviços Ltda.",
+            "prazo_dias": 90
+          },
+          "erros": []
+        },
+        {
+          "id": "doc07",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "019/2026",
+            "data": "2026-06-30",
+            "valor": 52300.0,
+            "interessado": "Maria das Graças Souza",
+            "prazo_dias": 10
+          },
+          "erros": []
+        },
+        {
+          "id": "doc08",
+          "previsto": {
+            "tipo": "memorando",
+            "numero": "156/2026",
+            "data": "2026-07-10",
+            "valor": 2975.8,
+            "interessado": "Auto Center Sinop Ltda.",
+            "prazo_dias": 3
+          },
+          "erros": []
+        },
+        {
+          "id": "doc09",
+          "previsto": {
+            "tipo": "despacho",
+            "numero": "301/2026",
+            "data": "2026-08-14",
+            "valor": 184920.37,
+            "interessado": "Agropecuária Boa Esperança S.A.",
+            "prazo_dias": 30
+          },
+          "erros": []
+        },
+        {
+          "id": "doc10",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "088/2026",
+            "data": "2026-09-01",
+            "valor": null,
+            "interessado": "Madeireira Rio Verde Ltda.",
+            "prazo_dias": 20
+          },
+          "erros": []
+        }
+      ]
+    },
+    "LangChain + with_structured_output": {
+      "resumo": {
+        "implementacao": "LangChain + with_structured_output",
+        "acertos": 60,
+        "total": 60,
+        "json_invalido": 0,
+        "entrada": 6128,
+        "saida": 813,
+        "latencia_media_s": 1.56,
+        "custo_usd": 0.0022,
+        "custo_mensal_usd": 1.1
+      },
+      "documentos": [
+        {
+          "id": "doc01",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "045/2026",
+            "data": "2026-03-12",
+            "valor": 1250000.0,
+            "interessado": "Construtora Teles Pires Ltda.",
+            "prazo_dias": 15
+          },
+          "erros": []
+        },
+        {
+          "id": "doc02",
+          "previsto": {
+            "tipo": "memorando",
+            "numero": "112/2026",
+            "data": "2026-02-03",
+            "valor": 1840.5,
+            "interessado": "Ana Paula Ferreira",
+            "prazo_dias": 5
+          },
+          "erros": []
+        },
+        {
+          "id": "doc03",
+          "previsto": {
+            "tipo": "despacho",
+            "numero": "78/2026",
+            "data": "2026-01-21",
+            "valor": null,
+            "interessado": "Carlos Eduardo Martins",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc04",
+          "previsto": {
+            "tipo": "nota_empenho",
+            "numero": "2026NE000317",
+            "data": "2026-05-05",
+            "valor": 8430.0,
+            "interessado": "Papelaria Central do Norte ME",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc05",
+          "previsto": {
+            "tipo": "requerimento",
+            "numero": "5521/2026",
+            "data": "2026-04-17",
+            "valor": 3500.0,
+            "interessado": "João Batista Lima",
+            "prazo_dias": null
+          },
+          "erros": []
+        },
+        {
+          "id": "doc06",
+          "previsto": {
+            "tipo": "portaria",
+            "numero": "233/2026",
+            "data": "2026-06-02",
+            "valor": null,
+            "interessado": "Limpa Mais Serviços Ltda.",
+            "prazo_dias": 90
+          },
+          "erros": []
+        },
+        {
+          "id": "doc07",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "019/2026",
+            "data": "2026-06-30",
+            "valor": 52300.0,
+            "interessado": "Maria das Graças Souza",
+            "prazo_dias": 10
+          },
+          "erros": []
+        },
+        {
+          "id": "doc08",
+          "previsto": {
+            "tipo": "memorando",
+            "numero": "156/2026",
+            "data": "2026-07-10",
+            "valor": 2975.8,
+            "interessado": "Auto Center Sinop Ltda.",
+            "prazo_dias": 3
+          },
+          "erros": []
+        },
+        {
+          "id": "doc09",
+          "previsto": {
+            "tipo": "despacho",
+            "numero": "301/2026",
+            "data": "2026-08-14",
+            "valor": 184920.37,
+            "interessado": "Agropecuária Boa Esperança S.A.",
+            "prazo_dias": 30
+          },
+          "erros": []
+        },
+        {
+          "id": "doc10",
+          "previsto": {
+            "tipo": "oficio",
+            "numero": "088/2026",
+            "data": "2026-09-01",
+            "valor": null,
+            "interessado": "Madeireira Rio Verde Ltda.",
+            "prazo_dias": 20
+          },
+          "erros": []
+        }
+      ]
+    }
+  }
+}

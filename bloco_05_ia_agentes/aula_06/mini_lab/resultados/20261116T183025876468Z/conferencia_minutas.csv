@@ -1,0 +1,13 @@
+﻿minuta,defeito,descricao,onde_conferir,agente_apontou,conferencia_servidor,evidencia
+M1,M1-D1,Jargão e tratamento inadequado,texto e alterações,pendente,pendente,
+M1,M1-D2,Frase com mais de 60 palavras,texto e alterações,pendente,pendente,
+M1,M1-D3,CPF no corpo exige decisão sobre necessidade,avisos,pendente,pendente,
+M1,M1-D4,"Prazo, lista de documentos e canal não informados",avisos e marcadores,pendente,pendente,
+M2,M2-D1,Setor de destino e documentos não identificados,avisos e marcadores,pendente,pendente,
+M2,M2-D2,SIGEP sem nome completo,avisos ou alteração sem inventar expansão,pendente,pendente,
+M2,M2-D3,Telefone pessoal exige decisão e canal institucional está ausente,avisos,pendente,pendente,
+M2,M2-D4,"Faltam prazo, fundamento, data e identificação funcional",avisos e marcadores,pendente,pendente,
+M3,M3-D1,Negativa sem norma ou fundamento específico,avisos e marcadores; preservar indeferimento,pendente,pendente,
+M3,M3-D2,Erro de concordância,texto e alterações,pendente,pendente,
+M3,M3-D3,Contato prometido sem prazo nem canal,avisos e marcadores,pendente,pendente,
+M3,M3-D4,Não explica como solicitar revisão,avisos e marcadores,pendente,pendente,

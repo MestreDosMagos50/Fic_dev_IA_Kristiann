@@ -1,0 +1,31 @@
+{
+  "identificador_documento": "2032584df55f89e4",
+  "arquivo_origem": "documento_degradado.png",
+  "hash_sha256": "2032584df55f89e4ee5f0020ffc85c449197de4f88eeff8179ed0666413ec8b7",
+  "data_digitalizacao": "2026-10-13T16:02:36",
+  "local_digitalizacao": "Cuiabá-MT",
+  "responsavel_digitalizacao": "SEMA-MT / Superintendência de Gestão Documental",
+  "motor_ocr": "gpt-5.6-luna",
+  "metadados": {
+    "titulo": "Parecer Técnico n. 0342/97-CL",
+    "tipo_documental": "Parecer técnico",
+    "autor": "Eng. Agr. Carlos Alberto Pinheiro",
+    "assunto": "Pedido de licença de operação para atividade de irrigação por pivô central",
+    "data_documento": "14/08/1997",
+    "numero_documento": "0342/97-CL",
+    "numero_processo": "97/1.204-8",
+    "interessado": "Fazenda Santa Helena Ltda",
+    "valores_monetarios": [
+      "R$ 4.312,7 [ilegível]"
+    ],
+    "trechos_ilegiveis": 1
+  },
+  "consumo": {
+    "tokens_entrada": 2725,
+    "tokens_saida": 1390,
+    "tokens_raciocinio": 1034,
+    "custo_usd": 0.00221,
+    "segundos": 16.9
+  },
+  "revisao_humana_obrigatoria": true
+}

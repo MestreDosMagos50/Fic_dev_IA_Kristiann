@@ -1,0 +1,9 @@
+regra usa prioridade, com revisão para metadados insuficientes
+conteúdo do relato é escapado na interface
+prévia restritiva mantém pendência, incorpora ajuste e aprova só depois
+caminho não mostra arquivamento enquanto a revisão está pendente
+prévia salva não é modificada quando um parecer cria nova versão
+app monta os quatro painéis com os exemplos originais e a medição Python
+formulários reais da prévia executam, ajustam e aprovam um pedido restritivo
+
+7 testes JavaScript aprovados: 5 domínio e 2 app.js em DOM mínimo.

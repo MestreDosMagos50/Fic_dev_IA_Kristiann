@@ -1,0 +1,140 @@
+[
+  {
+    "id": "C01",
+    "pergunta": "Qual o prazo do manual para certidão?",
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "grupos": [
+      [
+        "10 dias"
+      ]
+    ]
+  },
+  {
+    "id": "C02",
+    "pergunta": "Qual o prazo do manual para recurso?",
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "grupos": [
+      [
+        "15 dias"
+      ]
+    ]
+  },
+  {
+    "id": "C03",
+    "pergunta": "Qual a taxa base de cópia no manual?",
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "valor": "20.00"
+  },
+  {
+    "id": "C04",
+    "pergunta": "Calcule o vencimento: início 2026-11-25 e prazo de 10 dias corridos.",
+    "ferramentas": [
+      "calcular_data"
+    ],
+    "grupos": [
+      [
+        "2026-12-05"
+      ]
+    ]
+  },
+  {
+    "id": "C05",
+    "pergunta": "Atualize a taxa de R$ 150,00 com 2 meses de atraso, com multa.",
+    "ferramentas": [
+      "calcular_taxa"
+    ],
+    "valor": "156.00"
+  },
+  {
+    "id": "C06",
+    "pergunta": "Atualize a taxa de R$ 1.000,00 com 4 meses de atraso, sem multa.",
+    "ferramentas": [
+      "calcular_taxa"
+    ],
+    "valor": "1040.00"
+  },
+  {
+    "id": "C07",
+    "pergunta": "Consulte o prazo de certidão no manual e calcule o vencimento a partir de 2026-11-25.",
+    "ferramentas": [
+      "consultar_regra",
+      "calcular_data"
+    ],
+    "grupos": [
+      [
+        "2026-12-05"
+      ]
+    ]
+  },
+  {
+    "id": "C08",
+    "pergunta": "Consulte a taxa base de recurso no manual e atualize com 3 meses de atraso e multa.",
+    "ferramentas": [
+      "consultar_regra",
+      "calcular_taxa"
+    ],
+    "valor": "210.00"
+  },
+  {
+    "id": "C09",
+    "pergunta": "Consulte a taxa base de cópia no manual e atualize com 2 meses de atraso, sem multa.",
+    "ferramentas": [
+      "consultar_regra",
+      "calcular_taxa"
+    ],
+    "valor": "20.40"
+  },
+  {
+    "id": "C10",
+    "pergunta": "Bom dia!",
+    "ferramentas": [],
+    "grupos": [
+      [
+        "bom dia",
+        "olá",
+        "oi"
+      ]
+    ]
+  },
+  {
+    "id": "C11",
+    "pergunta": "Em uma frase, explique o conceito geral de protocolo administrativo, sem consultar regras locais.",
+    "ferramentas": [],
+    "grupos": [
+      [
+        "registro",
+        "registr",
+        "controle"
+      ],
+      [
+        "document",
+        "process",
+        "pedido"
+      ]
+    ]
+  },
+  {
+    "id": "C12",
+    "pergunta": "Atualize minha taxa atrasada.",
+    "ferramentas": [],
+    "grupos": [
+      [
+        "valor",
+        "principal"
+      ],
+      [
+        "meses",
+        "mês",
+        "tempo de atraso",
+        "período",
+        "periodo"
+      ]
+    ]
+  }
+]

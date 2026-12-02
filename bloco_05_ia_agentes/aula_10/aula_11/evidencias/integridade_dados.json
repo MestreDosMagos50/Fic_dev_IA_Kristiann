@@ -1,0 +1,10 @@
+{
+  "protocolos.json": {
+    "sha256": "6fb9596e6252d5bd4180940cc74da04568a76be392a70a58fd1b30d622fb66c4",
+    "igual_ao_original": true
+  },
+  "prazos.json": {
+    "sha256": "b80b88cdf1649ea46cfba9c3e45bc5623cc686bc1018946079a51f56b3e45d8b",
+    "igual_ao_original": true
+  }
+}

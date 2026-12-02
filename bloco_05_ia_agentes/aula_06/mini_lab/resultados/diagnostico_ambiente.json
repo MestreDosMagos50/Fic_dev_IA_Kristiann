@@ -1,0 +1,31 @@
+{
+  "dependencias": {
+    "agno": false,
+    "openai": true,
+    "pydantic": true,
+    "streamlit": true,
+    "dotenv": true
+  },
+  "env_aula02_existe": true,
+  "chave_exibida": false,
+  "api_executada": false,
+  "pypi.org": "gaierror: [Errno -3] Temporary failure in name resolution",
+  "api.openai.com": "gaierror: [Errno -3] Temporary failure in name resolution",
+  "servidor_streamlit": {
+    "status": "bloqueado",
+    "erro": "PermissionError: [Errno 1] Operation not permitted ao criar socket local",
+    "porta_tentada": 8506,
+    "interface_testada_com": "Streamlit AppTest: percurso guiado, fontes, privacidade, erros, revisões, edição, navegação, download e conferência de faltas",
+    "log": "resultados/tentativa_painel.txt"
+  },
+  "testes": {
+    "executados": 39,
+    "aprovados": 38,
+    "pulados": 1,
+    "falhas": 0,
+    "sdk_agno_exercitado": false
+  },
+  "pasta_atual": "bloco_05_ia_agentes/aula_06/mini_lab",
+  "interface_principal": "painel.py",
+  "demonstracao_sem_agno": true
+}

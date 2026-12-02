@@ -1,0 +1,61 @@
+{
+  "gerado_em": "2026-11-13T18:37:42.558064+00:00",
+  "modelo": "gpt-5.6-luna",
+  "hash_dados": "995a6f451610e455a393c3a509733f0f8e7f967df1e030daf2890f027f7d3890",
+  "escopo": "somente a classificação; sem geração de resposta ou parecer",
+  "casos": [
+    {
+      "id": "M2",
+      "esperado": "publica",
+      "regra": {
+        "categoria": "publica",
+        "correto": true,
+        "segundos": 1.1997999990853714e-05,
+        "chamadas_http": 0,
+        "sucessos_http": 0,
+        "tokens_entrada": 0,
+        "tokens_saida": 0,
+        "requisicoes": []
+      },
+      "modelo": null,
+      "economia_medida": null
+    },
+    {
+      "id": "M3",
+      "esperado": "tarja",
+      "regra": {
+        "categoria": "tarja",
+        "correto": true,
+        "segundos": 3.487999947537901e-06,
+        "chamadas_http": 0,
+        "sucessos_http": 0,
+        "tokens_entrada": 0,
+        "tokens_saida": 0,
+        "requisicoes": []
+      },
+      "modelo": null,
+      "economia_medida": null
+    },
+    {
+      "id": "M4",
+      "esperado": "restrita",
+      "regra": {
+        "categoria": "restrita",
+        "correto": true,
+        "segundos": 5.020000116928713e-06,
+        "chamadas_http": 0,
+        "sucessos_http": 0,
+        "tokens_entrada": 0,
+        "tokens_saida": 0,
+        "requisicoes": []
+      },
+      "modelo": null,
+      "economia_medida": null
+    }
+  ],
+  "chamadas_regra": 0,
+  "acertos_regra": 3,
+  "comparacao_concluida": false,
+  "economia_esperada_por_pedido": 1,
+  "limite": "A economia de uma chamada é uma estimativa até haver comparação concluída. Metadados precisam ser conferidos."
+}

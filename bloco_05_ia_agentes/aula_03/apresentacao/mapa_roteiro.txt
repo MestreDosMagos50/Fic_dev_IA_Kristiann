@@ -1,0 +1,13 @@
+MAPA DO ROTEIRO DA AULA PARA A APRESENTAÇÃO
+
+Intuito: slide 1.
+Roteiro: slide 2.
+1 Declaração de ferramentas: slide 3.
+2 Formas de declaração: slide 4.
+3 Execução com create_agent: slides 5 e 6.
+4 Middleware: slides 7 e 8.
+5 Custo por consulta: slides 9 e 10.
+6 Modos de falha: slides 11 e 12.
+7 Assistente jurídico adaptado ao setor: slide 13.
+8 Mini LAB: slides 14, 15 e 16.
+Mapa final de implementação: slide 17.

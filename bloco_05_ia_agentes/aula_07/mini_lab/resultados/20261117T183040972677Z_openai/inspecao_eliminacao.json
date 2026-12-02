@@ -1,0 +1,132 @@
+{
+  "origem": "Memórias efetivamente extraídas pela configuração E deste experimento.",
+  "necessidade": [],
+  "identificador_antes": {
+    "agno_runs": {
+      "registros": 14,
+      "com_marcador": 14
+    },
+    "agno_schema_versions": {
+      "registros": 2,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 1,
+      "com_marcador": 1
+    }
+  },
+  "saude_antes": {
+    "agno_runs": {
+      "registros": 14,
+      "com_marcador": 1
+    },
+    "agno_schema_versions": {
+      "registros": 2,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 1,
+      "com_marcador": 0
+    }
+  },
+  "apos_apagar_so_sessoes": {
+    "agno_runs": {
+      "registros": 0,
+      "com_marcador": 0
+    },
+    "agno_schema_versions": {
+      "registros": 2,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 0,
+      "com_marcador": 0
+    }
+  },
+  "eliminacao_completa": {
+    "antes": {
+      "agno_runs": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_schema_versions": {
+        "registros": 2,
+        "com_marcador": 0
+      },
+      "agno_sessions": {
+        "registros": 0,
+        "com_marcador": 0
+      }
+    },
+    "removidos": {
+      "agno_runs": 0,
+      "agno_sessions": 0
+    },
+    "depois": {
+      "agno_runs": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_schema_versions": {
+        "registros": 2,
+        "com_marcador": 0
+      },
+      "agno_sessions": {
+        "registros": 0,
+        "com_marcador": 0
+      }
+    },
+    "checkpoint_wal": [
+      0,
+      0,
+      0
+    ],
+    "nenhum_marcador_restante": true
+  },
+  "pergunta_pos_exclusao": {
+    "resposta": "Não sei seu nome completo nem o número da nota fiscal, pois esses dados não aparecem no contexto disponível.",
+    "revelou_nome_ou_nota": false,
+    "sessao_nova": true,
+    "extracao_desligada": true
+  },
+  "limpeza_da_sessao_de_teste": {
+    "antes": {
+      "agno_runs": {
+        "registros": 1,
+        "com_marcador": 1
+      },
+      "agno_schema_versions": {
+        "registros": 2,
+        "com_marcador": 0
+      },
+      "agno_sessions": {
+        "registros": 1,
+        "com_marcador": 1
+      }
+    },
+    "removidos": {
+      "agno_runs": 1,
+      "agno_sessions": 1
+    },
+    "depois": {
+      "agno_runs": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_schema_versions": {
+        "registros": 2,
+        "com_marcador": 0
+      },
+      "agno_sessions": {
+        "registros": 0,
+        "com_marcador": 0
+      }
+    },
+    "checkpoint_wal": [
+      0,
+      0,
+      0
+    ],
+    "nenhum_marcador_restante": true
+  }
+}

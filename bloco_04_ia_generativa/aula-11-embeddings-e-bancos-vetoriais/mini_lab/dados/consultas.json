@@ -1,0 +1,11 @@
+[
+  {"id": "Q01", "texto": "Posso atuar remotamente pela semana inteira?", "esperado": "N01", "categoria": "semantica", "justificativa": "Jornada externa integral; distinguir do limite parcial de N02."},
+  {"id": "Q02", "texto": "Pretendo trabalhar remotamente somente duas jornadas; qual modalidade?", "esperado": "N02", "categoria": "semantica", "justificativa": "Jornada externa parcial; distinguir do limite integral de N01."},
+  {"id": "Q03", "texto": "Posso dividir meu descanso remunerado?", "esperado": "N03", "categoria": "semantica", "justificativa": "Parcelamento das férias sem empregar os termos do parágrafo."},
+  {"id": "Q04", "texto": "Viajarei oficialmente; receberei ajuda financeira?", "esperado": "N04", "categoria": "semantica", "justificativa": "Auxílio em missão fora da sede corresponde às diárias."},
+  {"id": "Q05", "texto": "Login precisa confirmar identidade novamente?", "esperado": "N05", "categoria": "semantica", "justificativa": "Segundo fator de autenticação, além da senha."},
+  {"id": "Q06", "texto": "Como recuperar arquivos perdidos numa pane?", "esperado": "N06", "categoria": "semantica", "justificativa": "Recuperação por cópias e ensaios de restauração."},
+  {"id": "Q07", "texto": "Quanto custa comprar suprimentos? Preciso estimar antecipadamente?", "esperado": "N09", "categoria": "semantica", "justificativa": "Estimativa anterior à aquisição por pesquisa de preços."},
+  {"id": "Q08", "texto": "Posso prolongar fornecimento vigente?", "esperado": "N11", "categoria": "semantica", "justificativa": "Ampliação do prazo de contrato por prorrogação."},
+  {"id": "Q09", "texto": "Resolução 204/2026", "esperado": "N08", "categoria": "numero", "filtro": {"tipo": "resolucao", "numero": "204", "ano": 2026}, "justificativa": "Citação pura: comparar ranking vetorial com identificação estruturada."}
+]

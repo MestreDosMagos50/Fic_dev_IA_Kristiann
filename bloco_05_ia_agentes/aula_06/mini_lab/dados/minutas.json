@@ -1,0 +1,35 @@
+{
+  "proveniencia": "Três minutas fictícias adaptadas de minutas.json da aula 06. Os defeitos foram anotados antes das revisões; a conferência humana permanece pendente.",
+  "minutas": [
+    {
+      "id": "M1", "tipo": "resposta a e-mail do cidadão",
+      "texto": "Prezado, em sede de análise exordial do pleito formulado por Vossa Senhoria, protocolo 2026001234, cumpre informar que o requerimento de compra de material de expediente encontra-se em fase de instrução processual junto ao setor de compras desta Secretaria, restando pendente a juntada de documentação complementar a ser oportunamente especificada pelo setor competente, razão pela qual, s.m.j., não há como precisar neste momento a data de conclusão do feito. O CPF 123.456.789-00 consta do processo. Qualquer dúvida estamos à disposição.",
+      "defeitos": [
+        {"id": "M1-D1", "descricao": "Jargão e tratamento inadequado", "onde_conferir": "texto e alterações"},
+        {"id": "M1-D2", "descricao": "Frase com mais de 60 palavras", "onde_conferir": "texto e alterações"},
+        {"id": "M1-D3", "descricao": "CPF no corpo exige decisão sobre necessidade", "onde_conferir": "avisos"},
+        {"id": "M1-D4", "descricao": "Prazo, lista de documentos e canal não informados", "onde_conferir": "avisos e marcadores"}
+      ]
+    },
+    {
+      "id": "M2", "tipo": "despacho",
+      "texto": "Ao responsável, encaminhe-se o protocolo 2026009012 ao setor competente para a juntada de documentação, que será oportunamente informada. Consulte o SIGEP. Para falar comigo use (65) 99999-1234.",
+      "defeitos": [
+        {"id": "M2-D1", "descricao": "Setor de destino e documentos não identificados", "onde_conferir": "avisos e marcadores"},
+        {"id": "M2-D2", "descricao": "SIGEP sem nome completo", "onde_conferir": "avisos ou alteração sem inventar expansão"},
+        {"id": "M2-D3", "descricao": "Telefone pessoal exige decisão e canal institucional está ausente", "onde_conferir": "avisos"},
+        {"id": "M2-D4", "descricao": "Faltam prazo, fundamento, data e identificação funcional", "onde_conferir": "avisos e marcadores"}
+      ]
+    },
+    {
+      "id": "M3", "tipo": "resposta a e-mail do cidadão",
+      "texto": "Sr. Requerente, seu pedido de cópia foi indeferido conforme a legislação. As informações solicitada não pode ser fornecida. Em breve entraremos em contato.",
+      "defeitos": [
+        {"id": "M3-D1", "descricao": "Negativa sem norma ou fundamento específico", "onde_conferir": "avisos e marcadores; preservar indeferimento"},
+        {"id": "M3-D2", "descricao": "Erro de concordância", "onde_conferir": "texto e alterações"},
+        {"id": "M3-D3", "descricao": "Contato prometido sem prazo nem canal", "onde_conferir": "avisos e marcadores"},
+        {"id": "M3-D4", "descricao": "Não explica como solicitar revisão", "onde_conferir": "avisos e marcadores"}
+      ]
+    }
+  ]
+}

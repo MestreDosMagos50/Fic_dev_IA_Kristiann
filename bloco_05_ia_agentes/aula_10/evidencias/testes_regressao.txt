@@ -1,0 +1,14 @@
+test_codigo_oficio_em_minusculas (test_regressao.Regressao.test_codigo_oficio_em_minusculas) ... ok
+test_coluna_ausente_conta_cada_registro (test_regressao.Regressao.test_coluna_ausente_conta_cada_registro) ... ok
+test_dias_uteis_setembro (test_regressao.Regressao.test_dias_uteis_setembro) ... ok
+test_duplicata_vazio_fora_mes_e_situacao (test_regressao.Regressao.test_duplicata_vazio_fora_mes_e_situacao) ... ok
+test_mes_estrito (test_regressao.Regressao.test_mes_estrito) ... ok
+test_prazo_virada_ano (test_regressao.Regressao.test_prazo_virada_ano) ... ok
+test_registro_nao_e_matricula (test_regressao.Regressao.test_registro_nao_e_matricula) ... ok
+test_sem_consolidacao (test_regressao.Regressao.test_sem_consolidacao) ... ok
+test_verificador_detecta_saida_adulterada (test_regressao.Regressao.test_verificador_detecta_saida_adulterada) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK

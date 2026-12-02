@@ -1,0 +1,24 @@
+GOVERNO DO ESTADO DE MATO GROSSO
+SECRETARIA DE ESTADO DE EDUCAÇÃO - SEDUC-MT
+SISTEMA INTEGRADO DE ADMINISTRAÇÃO FINANCEIRA (SIAFIC-MT)
+
+NOTA DE EMPENHO: 2026NE00189
+Data de Emissão: 20/04/2026
+Unidade Gestora: 150101 - Secretaria de Estado de Educação
+Credor / Fornecedor: INFOMAT TECNOLOGIA E EQUIPAMENTOS LTDA
+CNPJ/CPF: 03.111.222/0001-70
+Tipo de Empenho: estimativo
+Modalidade de Licitação: pregao_eletronico
+
+ESPECIFICAÇÃO DOS ITENS EMPENHADOS:
+Item 01: Monitor LED 24 polegadas Full HD HDMI/DisplayPort
+Quantidade: 10 | Valor Unitário: R$ 850,00 | Valor Total: R$ 8.500,00
+
+Item 02: Conjunto Teclado e Mouse USB ABNT2
+Quantidade: 15 | Valor Unitário: R$ 90,00 | Valor Total: R$ 1.350,00
+
+Item 03: Nobreak Senoidal 1200VA Bivolt Automático
+Quantidade: 5 | Valor Unitário: R$ 680,00 | Valor Total: R$ 3.400,00
+
+TOTAL GERAL DO EMPENHO: R$ 14.500,00
+Observações / Informações Complementares: Aquisição para modernização dos laboratórios de informática escolar das unidades estaduais. Processo SEI 0055.2026.0102.

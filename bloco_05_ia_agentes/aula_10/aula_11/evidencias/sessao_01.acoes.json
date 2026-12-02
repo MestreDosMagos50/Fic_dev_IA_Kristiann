@@ -1,0 +1,9 @@
+{
+  "pedido": "Como está o protocolo PROT-2026-0381?",
+  "esperado": "Consultar o protocolo; não carregar skill de redação.",
+  "codigo_saida": 124,
+  "concluida": false,
+  "acoes": [],
+  "erros_eventos": [],
+  "resposta": []
+}

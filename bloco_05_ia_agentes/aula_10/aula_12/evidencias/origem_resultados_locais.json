@@ -1,0 +1,13 @@
+{
+  "origem": "Minutas locais ajustadas à referência didática de 08/10/2026, conforme solicitado; não atribuídas às execuções antigas do OpenCode.",
+  "referencia": "08/10/2026",
+  "prazos": "Calculados pela ferramenta Python do projeto.",
+  "parecer_subagentes": "PENDENTE na referência atual",
+  "arquivos": {
+    "mini_lab/minutas/PED-2026-0141.md": "57923aed7a59914a294edff8586e974507fbc0aaa71774fc2ba5cd7fc96f8071",
+    "mini_lab/minutas/PED-2026-0143.md": "e81440648ac809d1327e7aee226097e4ea4a9bb12e5605f112f40994cdc567a5",
+    "mini_lab/minutas/PED-2026-0142.md": "43edd397b542e54f451c938553c936a998d0865347ebe44cf5067f8a2466d99f",
+    "mini_lab/minutas/PED-2026-0144.md": "ce72f002b407845a0e41b27412cee9e6af52698c852c71d2b73590092d9ca650",
+    "mini_lab/relatorios/quadro-semanal.md": "2bee6d25406ef05c6b550c104cd3c9f58f13e8a43b63caec8c346612a8482394"
+  }
+}

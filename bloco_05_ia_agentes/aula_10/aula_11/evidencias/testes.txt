@@ -1,0 +1,17 @@
+test_concluido_nao_vence (test_regras.RegrasProtocolo.test_concluido_nao_vence) ... ok
+test_consulta_normaliza_numero (test_regras.RegrasProtocolo.test_consulta_normaliza_numero) ... ok
+test_consulta_rejeita_numero_invalido_ou_inexistente (test_regras.RegrasProtocolo.test_consulta_rejeita_numero_invalido_ou_inexistente) ... ok
+test_corridos_com_feriado_no_termo (test_regras.RegrasProtocolo.test_corridos_com_feriado_no_termo) ... ok
+test_listagem_filtra_sem_vazar_outros_setores (test_regras.RegrasProtocolo.test_listagem_filtra_sem_vazar_outros_setores) ... ok
+test_listagem_rejeita_argumentos_invalidos (test_regras.RegrasProtocolo.test_listagem_rejeita_argumentos_invalidos) ... ok
+test_suspenso_nao_ganha_alerta_de_vencimento (test_regras.RegrasProtocolo.test_suspenso_nao_ganha_alerta_de_vencimento) ... ok
+test_uteis_excluem_entrada_feriado_e_fim_de_semana (test_regras.RegrasProtocolo.test_uteis_excluem_entrada_feriado_e_fim_de_semana) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+
+O teste seguinte do cliente MCP/stdio foi interrompido após não responder.
+Os oito testes acima são de funções locais; não validam a conexão MCP.
+Ver teste_mcp_stdio.txt e diagnostico_ambiente.txt.

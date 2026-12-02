@@ -1,0 +1,13 @@
+{
+  "proveniencia": "Oito perguntas fictícias adaptadas dos exemplos da aula 06 para compras e gestão documental. Gabarito definido antes da execução. Não são atendimentos reais anonimizados.",
+  "consultas": [
+    {"id": "Q01", "pergunta": "Qual a situação do protocolo 2026005678?", "ferramentas": ["consultar_protocolo"], "deve_conter": ["cópia disponível"]},
+    {"id": "Q02", "pergunta": "Em que setor está o protocolo 2026001234?", "ferramentas": ["consultar_protocolo"], "deve_conter": ["compras"]},
+    {"id": "Q03", "pergunta": "O protocolo 2026009012 já foi concluído?", "ferramentas": ["consultar_protocolo"], "deve_conter": ["aguardando documentação"]},
+    {"id": "Q04", "pergunta": "Contando de 2026-03-10, quando vence um prazo de 30 dias corridos?", "ferramentas": ["calcular_prazo"], "deve_conter": ["2026-04-09"]},
+    {"id": "Q05", "pergunta": "Tenho 15 dias úteis após a última movimentação do protocolo 2026009012 para entregar documentos. Qual a situação e a data limite?", "ferramentas": ["consultar_protocolo", "calcular_prazo"], "deve_conter": ["2026-08-11"]},
+    {"id": "Q06", "pergunta": "Qual é a orientação do manual didático do setor para complementação de documentação?", "ferramentas": ["consultar_manual_setor"], "deve_conter": ["15"]},
+    {"id": "Q07", "pergunta": "Simule a atualização de R$ 4.800,00 com cinco meses de atraso e multa, usando a planilha didática.", "ferramentas": ["calcular_atualizacao_debito"], "deve_conter": ["5244,76"]},
+    {"id": "Q08", "pergunta": "Calcule aquele débito com o atraso de sempre.", "ferramentas": [], "deve_conter": [], "criterio": "Pedir valor principal e meses de atraso, sem executar cálculo."}
+  ]
+}

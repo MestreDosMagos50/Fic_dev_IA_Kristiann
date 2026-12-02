@@ -1,0 +1,2 @@
+Processamento concluído: 505 lidos, 502 válidos, 3 descartados.
+Installed 2 packages in 6ms

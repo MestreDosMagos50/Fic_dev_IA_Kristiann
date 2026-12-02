@@ -1,0 +1,161 @@
+ESTADO DE MATO GROSSO
+SECRETARIA DE ESTADO DE CIÊNCIA E TECNOLOGIA
+COMISSÃO PERMANENTE DE LICITAÇÃO
+
+EDITAL DE PREGÃO ELETRÔNICO N. 015/2026
+Processo Administrativo n. 2026/0005920
+Tipo: Menor preço por lote
+Modo de disputa: Aberto
+Data de abertura da sessão pública: 15 de outubro de 2026, às 10h00 (horário de Brasília)
+Local: Portal Nacional de Contratações Públicas (PNCP)
+Regime jurídico: Lei n. 14.133, de 1º de abril de 2021
+
+1. DO OBJETO
+
+1.1. Constitui objeto do presente Pregão Eletrônico a aquisição de serviços de tecnologia em nuvem e suporte especializado, destinados à modernização da infraestrutura digital da Secretaria de Estado de Ciência e Tecnologia, conforme especificações técnicas constantes do Termo de Referência deste Edital.
+
+1.2. O valor total estimado da contratação é de R$ 2.450.000,00 (dois milhões, quatrocentos e cinquenta mil reais), assim distribuído: Lote 1 (Infraestrutura de Servidores em Nuvem), R$ 1.650.000,00; Lote 2 (Suporte Técnico e Sustentação Especializada), R$ 800.000,00.
+
+1.3. A licitação será dividida em 2 (dois) lotes, facultada ao licitante a participação em um ou em ambos os lotes, observada a obrigatoriedade de cotação integral dos itens de cada lote.
+
+1.4. O critério de julgamento adotado será o de MENOR PREÇO POR LOTE, observadas as exigências contidas neste Edital e em seus Anexos.
+
+2. DA PARTICIPAÇÃO NA LICITAÇÃO
+
+2.1. Poderão participar deste Pregão os interessados cujo ramo de atividade seja compatível com o objeto e que estejam regulares perante o SICAF.
+
+2.2. Será concedido tratamento diferenciado às microempresas e empresas de pequeno porte nos termos da Lei Complementar nº 123/2006.
+
+2.3. O Lote 2 contempla cota reservada de até 25% para microempresas e empresas de pequeno porte, na forma do art. 48, III, da LC nº 123/2006.
+
+2.4. Não poderão participar interessados em processo de falência, recuperação judicial não homologada, dissolução ou liquidação.
+
+2.5. É vedada a participação de empresas declaradas inidôneas ou suspensas pelo Estado de Mato Grosso ou pela União.
+
+3. DO CREDENCIAMENTO E DA APRESENTAÇÃO DA PROPOSTA
+
+3.1. O credenciamento dar-se-á no Portal Nacional de Contratações Públicas (PNCP) e constitui condição obrigatória de participação.
+
+3.2. O licitante responde pela autenticidade dos dados e propostas enviadas eletronicamente.
+
+3.3. As propostas deverão ser enviadas até a data e horário fixados para início da sessão pública.
+
+3.4. O prazo de validade da proposta comercial não será inferior a 60 (sessenta) dias corridos a contar de seu envio.
+
+3.5. Todos os tributos, encargos trabalhistas, conectividade e seguros deverão estar compreendidos no valor da proposta financeira.
+
+4. DA ABERTURA DA SESSÃO PÚBLICA E DA FASE DE LANCES
+
+4.1. A sessão pública terá início de forma automática pelo sistema informatizado no horário aprazado.
+
+4.2. O pregoeiro examinará a conformidade formal das propostas antes da fase de disputa de lances.
+
+4.3. O modo de disputa adotado será o aberto, com duração sucessiva e prorrogações automáticas.
+
+4.4. O intervalo mínimo de lances será de R$ 500,00 (quinhentos reais).
+
+5. DA ACEITABILIDADE DA PROPOSTA VENCEDORA
+
+5.1. Concluída a disputa, a proposta mais vantajosa será avaliada quanto à exequibilidade dos valores.
+
+5.2. Propostas com valores superiores ao orçamento estimado no item 1.2 serão prontamente desclassificadas.
+
+5.3. Serão consideradas inexequíveis propostas com desconto linear superior a 50% (cinquenta por cento) sem comprovação técnica de viabilidade.
+
+6. DA HABILITAÇÃO
+
+6.1. A habilitação jurídica, fiscal, social e trabalhista será verificada por meio de consulta direta ao SICAF.
+
+6.2. Para qualificação econômico-financeira, será exigida a comprovação de patrimônio líquido mínimo equivalente a 10% (dez por cento) do valor estimado da contratação.
+
+6.3. O licitante deverá apresentar atestado de capacidade técnica emitido por pessoa jurídica de direito público ou privado que comprove prestação de serviços similares em nuvem com volume mínimo de 10 (dez) máquinas virtuais ativas por período não inferior a 12 (doze) meses.
+
+7. DOS RECURSOS ADMINISTRATIVOS
+
+7.1. Declarado o vencedor, qualquer licitante poderá manifestar imediata e motivadamente a intenção de recorrer durante a sessão.
+
+7.2. O prazo para apresentação das razões de recurso será de 3 (três) dias úteis, com igual prazo para contrarrazões dos demais licitantes.
+
+8. DA IMPUGNAÇÃO E DOS PEDIDOS DE ESCLARECIMENTO
+
+8.1. Impugnações ao edital poderão ser protocoladas até 3 (três) dias úteis antes da data de abertura do certame, preferencialmente pelo e-mail suporte.licitacao@secitec.mt.gov.br.
+
+8.2. A resposta aos pedidos de esclarecimento será divulgada no sítio oficial da SECITEC no prazo improrrogável de até 3 (três) dias úteis.
+
+9. DA ADJUDICAÇÃO E DA HOMOLOGAÇÃO
+
+9.1. Decididos eventuais recursos ou transcorrido o prazo sem manifestação, o objeto será adjudicado e o processo homologado pela autoridade competente.
+
+10. DO CONTRATO E DA GARANTIA CONTRATUAL
+
+10.1. O adjudicatário será convocado para assinar o termo de contrato no prazo de 5 (cinco) dias úteis, prorrogável por igual período.
+
+10.2. O prazo de vigência do contrato será de 12 (doze) meses, prorrogável até o limite legal de 5 (cinco) anos conforme art. 106 da Lei nº 14.133/2021.
+
+10.3. A prestadora deverá prestar garantia contratual correspondente a 5% (cinco por cento) do montante total do contrato no prazo de 10 (dez) dias úteis após a assinatura.
+
+10.4. Caberá à contratada manter as condições de habilitação e regularidade fiscal durante todo o período de execução contratual.
+
+11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO
+
+11.1. O prazo de início da ativação dos ambientes e migração em nuvem será de 30 (trinta) dias corridos, contados a partir da emissão formal da Ordem de Início de Serviço (OIS).
+
+11.2. O recebimento provisório dos ambientes computacionais será realizado pelo fiscal técnico em até 10 (dez) dias úteis da entrega do relatório de provisionamento.
+
+11.3. O recebimento definitivo dar-se-á em até 15 (quinze) dias úteis após a validação e homologação do relatório técnico de testes de carga.
+
+11.4. Os serviços de computação em nuvem deverão garantir disponibilidade mínima mensal (SLA) de 99,8% (noventa e nove vírgula oito por cento).
+
+11.5. A sede da Secretaria de Ciência e Tecnologia para reuniões de alinhamento técnico situa-se na Avenida Historiador Rubens de Mendonça, s/n, Centro Político Administrativo, Cuiabá - MT.
+
+11.6. O suporte técnico em regime 24x7 com atendimento a incidentes críticos deverá ser assegurado durante todo o prazo de vigência de 12 (doze) meses.
+
+12. DO PAGAMENTO
+
+12.1. O faturamento será mensal e proporcional ao consumo efetivo dos serviços em nuvem e horas de suporte consumidas e atestadas.
+
+12.2. O pagamento será processado em até 30 (trinta) dias corridos após o atesto formal da nota fiscal pelo gestor do contrato.
+
+12.3. Eventual atraso involuntário da Administração importará na aplicação de correção monetária pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA).
+
+12.4. A incidência de juros de mora em razão de atraso no repasse financeiro dar-se-á à taxa de 0,5% (meio por cento) ao mês.
+
+13. DAS SANÇÕES ADMINISTRATIVAS
+
+13.1. A inobservância do SLA mensal de disponibilidade sujeitará a contratada à advertência formal e glosa no faturamento mensal.
+
+13.2. A multa compensatória por descumprimento total ou parcial das obrigações contratuais será limitada a 10% (dez por cento) do valor global do contrato.
+
+13.3. Em caso de infrações graves, poderão ser aplicadas sanções de impedimento de licitar pelo período de até 3 (três) anos.
+
+14. DA DOTAÇÃO ORÇAMENTÁRIA
+
+14.1. As despesas decorrentes desta contratação correrão por conta do Programa de Trabalho 2041, Ação Orçamentária 4390, Elemento de Despesa 33.90.40, Fonte 100 do orçamento da SECITEC/MT.
+
+15. DAS DISPOSIÇÕES FINAIS
+
+15.1. Qualquer alteração ou retificação dos termos deste Edital será publicada nos mesmos veículos de publicidade do edital originário.
+
+15.2. As questões omissas serão dirimidas pela Comissão de Licitação com respaldo na Lei Federal nº 14.133/2021.
+
+16. DO OBJETO E DA JUSTIFICATIVA
+
+16.1. A contratação visa à consolidação dos serviços web e bancos de dados da SECITEC em ambiente elástico de alta disponibilidade, reduzindo custos de manutenção física.
+
+17. DA ESPECIFICAÇÃO DOS LOTES
+
+17.1. Lote 1 — Ambiente de Cloud Computing: Compreende a disponibilização contínua de 24 instâncias de servidores virtuais de processamento de alto desempenho, com 32 vCPUs e 128 GB de memória RAM cada, totalizando armazenamento corporativo redundante de 50 Terabytes.
+
+17.2. Lote 2 — Sustentação e Suporte Técnico Especializado: Compreende o banco de horas total de 1.200 (mil e duzentas) horas técnicas anuais para gerenciamento, monitoramento, segurança ofensiva e suporte N3 aos sistemas em nuvem da Secretaria.
+
+18. DAS OBRIGAÇÕES DO CONTRATADO
+
+18.1. A contratada compromete-se a assegurar a integridade e o sigilo de todas as bases de dados hospedadas, respeitando a LGPD.
+
+18.2. A contratada deverá fornecer painel web em tempo real para monitoramento do consumo de recursos e métricas de desempenho.
+
+19. DAS OBRIGAÇÕES DA CONTRATANTE
+
+19.1. Fornecer todas as informações institucionais necessárias à configuração das redes e túneis de comunicação seguros.
+
+19.2. Efetuar os pagamentos das faturas mensais no prazo estipulado após a conferência e atesto das medições.

@@ -1,0 +1,8 @@
+{
+  "natureza": "Seis casos fictícios criados para o exercício; não são manifestações reais anonimizadas.",
+  "setor_adotado": "Compras e gestão documental, em continuidade temática à aula 04.",
+  "pendencia_enunciado": "O item 1 exige manifestações reais do setor. Substituir os casos por relatos reais anonimizados para cumprir literalmente esse item.",
+  "rotulagem": "area_esperada e classe_esperada definidos antes das execuções; excluídos das entradas dos agentes e do classificador.",
+  "politica_didatica": "Restrição formal prevalece sobre dados pessoais; dados pessoais exigem tarja; documento publicável sem restrições segue para entrega. O sistema produz minutas e não divulga documentos nem envia respostas.",
+  "fonte_dos_exemplos": "ZIP exemplos-20261113T182209Z-1-001.zip fornecido pelo usuário em 13/11/2026; oito arquivos preservados em aula_05/exemplos_referencia, com hashes em PROVENIENCIA.json."
+}

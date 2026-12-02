@@ -1,0 +1,4 @@
+/home/ficdevia-16-tarde/.local/bin/opencode
+1.19.6
+bash: cannot set terminal process group (42092): Inappropriate ioctl for device
+bash: no job control in this shell

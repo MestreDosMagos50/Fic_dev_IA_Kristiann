@@ -1,0 +1,14 @@
+{
+  "arquivo_original": "/home/ficdevia-16-tarde/Downloads/exemplos-20261113T182209Z-1-001.zip",
+  "sha256_zip": "5c3284260b17bf4ea7aac147f75f0e958a5e8fce693f4260fc003288d73a7978",
+  "arquivos": {
+    "exemplo01.py": "587efa54bff70ea33610041bb52bb971991a94e466d04bce436d0a3721198aaf",
+    "exemplo02.py": "fd2e41a4a551080798b472c40b41aa8465859cbe9b6f1a62f68726b19005af2a",
+    "exemplo03.py": "11bf30eb0d1b09be4d4f454033c562492f607bb8aa15e0e7197181325427c948",
+    "exemplo04.py": "e24c6b7704a6672e483b24291dc3775e81393ec52f4bffe8f1de8f7dda4cfbe3",
+    "exemplo05.py": "577b5dbaea91ef81ea8a6b3ae28a3e114889046db4cde1ef33941d8fead5bb97",
+    "exemplo06.py": "074a805a32b432ca67600614781de978c9fcae7255c4e76c277e7785f26becc6",
+    "manifestacoes.json": "7cb386b6caf489ad146b0d46ce258274b66a6bb128d93d4352e543c1dfc718e5",
+    "ouvidoria.py": "7d48c04c8a9a615c006fdbb5d20f9f3c2b499e6951dc8d2dd0ec351fd2b4f7d0"
+  }
+}

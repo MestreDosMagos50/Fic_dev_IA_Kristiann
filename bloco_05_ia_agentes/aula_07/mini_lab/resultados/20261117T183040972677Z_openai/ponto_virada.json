@@ -1,0 +1,11 @@
+{
+  "disponivel": true,
+  "historico_usd_por_turno": {
+    "intercepto": 5.7283516483516505e-05,
+    "crescimento_por_turno": 8.910769230769232e-06
+  },
+  "resumo_usd_medio_por_turno": 0.00036904285714285716,
+  "turno_marginal_estimado": 35,
+  "turno_acumulado_estimado": 69,
+  "hipotese": "Histórico linear e custo médio do resumo constante; extrapolação de conversa curta, não cruzamento observado."
+}

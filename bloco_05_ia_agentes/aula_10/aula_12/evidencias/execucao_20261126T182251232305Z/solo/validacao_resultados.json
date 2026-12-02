@@ -1,0 +1,11 @@
+{
+  "valido": false,
+  "minutas": 4,
+  "erros": [
+    "PED-2026-0141.md: estrutura incompleta ([a preencher]).",
+    "PED-2026-0142.md: estrutura incompleta ([a preencher]).",
+    "PED-2026-0143.md: estrutura incompleta ([a preencher]).",
+    "PED-2026-0144.md: estrutura incompleta ([a preencher])."
+  ],
+  "limite": "Checagem local não certifica LGPD, envio, autoria nem execução de subagentes."
+}

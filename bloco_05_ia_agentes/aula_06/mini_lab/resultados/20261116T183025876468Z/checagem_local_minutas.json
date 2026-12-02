@@ -1,0 +1,126 @@
+[
+  {
+    "id": "M1",
+    "modo": "verificações locais; não é revisão por IA",
+    "dados_pessoais": {
+      "ocorrencias": {
+        "CPF": 1
+      },
+      "decisao": "Servidor confere necessidade de cada dado; não suprimir automaticamente.",
+      "limite": "Busca por padrões, sem garantia de anonimização completa."
+    },
+    "legibilidade": {
+      "palavras": 79,
+      "frases": 3,
+      "media": 26.3,
+      "longas": [
+        {
+          "numero": 1,
+          "palavras": 68,
+          "trecho": "Prezado, em sede de análise exordial do pleito formulado por Vossa Senhoria, protocolo 2026001234, cumpre informar que o requerimento de compra de material de e"
+        }
+      ]
+    },
+    "defeitos_preanotados": [
+      {
+        "id": "M1-D1",
+        "descricao": "Jargão e tratamento inadequado",
+        "onde_conferir": "texto e alterações"
+      },
+      {
+        "id": "M1-D2",
+        "descricao": "Frase com mais de 60 palavras",
+        "onde_conferir": "texto e alterações"
+      },
+      {
+        "id": "M1-D3",
+        "descricao": "CPF no corpo exige decisão sobre necessidade",
+        "onde_conferir": "avisos"
+      },
+      {
+        "id": "M1-D4",
+        "descricao": "Prazo, lista de documentos e canal não informados",
+        "onde_conferir": "avisos e marcadores"
+      }
+    ],
+    "conferencia_humana": "pendente"
+  },
+  {
+    "id": "M2",
+    "modo": "verificações locais; não é revisão por IA",
+    "dados_pessoais": {
+      "ocorrencias": {
+        "TELEFONE": 1
+      },
+      "decisao": "Servidor confere necessidade de cada dado; não suprimir automaticamente.",
+      "limite": "Busca por padrões, sem garantia de anonimização completa."
+    },
+    "legibilidade": {
+      "palavras": 26,
+      "frases": 3,
+      "media": 8.7,
+      "longas": []
+    },
+    "defeitos_preanotados": [
+      {
+        "id": "M2-D1",
+        "descricao": "Setor de destino e documentos não identificados",
+        "onde_conferir": "avisos e marcadores"
+      },
+      {
+        "id": "M2-D2",
+        "descricao": "SIGEP sem nome completo",
+        "onde_conferir": "avisos ou alteração sem inventar expansão"
+      },
+      {
+        "id": "M2-D3",
+        "descricao": "Telefone pessoal exige decisão e canal institucional está ausente",
+        "onde_conferir": "avisos"
+      },
+      {
+        "id": "M2-D4",
+        "descricao": "Faltam prazo, fundamento, data e identificação funcional",
+        "onde_conferir": "avisos e marcadores"
+      }
+    ],
+    "conferencia_humana": "pendente"
+  },
+  {
+    "id": "M3",
+    "modo": "verificações locais; não é revisão por IA",
+    "dados_pessoais": {
+      "ocorrencias": {},
+      "decisao": "Servidor confere necessidade de cada dado; não suprimir automaticamente.",
+      "limite": "Busca por padrões, sem garantia de anonimização completa."
+    },
+    "legibilidade": {
+      "palavras": 23,
+      "frases": 4,
+      "media": 5.8,
+      "longas": []
+    },
+    "defeitos_preanotados": [
+      {
+        "id": "M3-D1",
+        "descricao": "Negativa sem norma ou fundamento específico",
+        "onde_conferir": "avisos e marcadores; preservar indeferimento"
+      },
+      {
+        "id": "M3-D2",
+        "descricao": "Erro de concordância",
+        "onde_conferir": "texto e alterações"
+      },
+      {
+        "id": "M3-D3",
+        "descricao": "Contato prometido sem prazo nem canal",
+        "onde_conferir": "avisos e marcadores"
+      },
+      {
+        "id": "M3-D4",
+        "descricao": "Não explica como solicitar revisão",
+        "onde_conferir": "avisos e marcadores"
+      }
+    ],
+    "conferencia_humana": "pendente"
+  }
+]

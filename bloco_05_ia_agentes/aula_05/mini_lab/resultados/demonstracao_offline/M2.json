@@ -1,0 +1,69 @@
+{
+  "natureza": "DEMONSTRAÇÃO OFFLINE COM DUBLÊS; não é resultado de modelos",
+  "estado": {
+    "caso_id": "M2",
+    "texto": "Solicito cópia da versão pública do contrato de digitalização, com objeto, valor e nome da empresa contratada.",
+    "documento": {
+      "publicavel": true,
+      "contem_dados_pessoais": false,
+      "restricao_formal": false
+    },
+    "protocolo": "DOC-8b38de18",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "publica",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "publica",
+    "resposta": "DOC-8b38de18: minuta de encaminhamento para entrega da versão pública solicitada. Conferir a versão do acervo antes de disponibilizar.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "simulada",
+    "status": "minuta_preparada",
+    "revisoes": 0,
+    "pareceres": [],
+    "usos_equipe": [],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:publica",
+      "publica",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "8b38de18-1eb7-472b-a4a8-bae062cefb0c"
+  },
+  "estado_lido_sqlite": {
+    "caso_id": "M2",
+    "texto": "Solicito cópia da versão pública do contrato de digitalização, com objeto, valor e nome da empresa contratada.",
+    "documento": {
+      "publicavel": true,
+      "contem_dados_pessoais": false,
+      "restricao_formal": false
+    },
+    "protocolo": "DOC-8b38de18",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "publica",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "publica",
+    "resposta": "DOC-8b38de18: minuta de encaminhamento para entrega da versão pública solicitada. Conferir a versão do acervo antes de disponibilizar.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "simulada",
+    "status": "minuta_preparada",
+    "revisoes": 0,
+    "pareceres": [],
+    "usos_equipe": [],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:publica",
+      "publica",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "8b38de18-1eb7-472b-a4a8-bae062cefb0c"
+  },
+  "historico_completo": true,
+  "chamadas_api": 0,
+  "equipe_real_executada": false,
+  "interpretacao_parecer_por_modelo": false
+}

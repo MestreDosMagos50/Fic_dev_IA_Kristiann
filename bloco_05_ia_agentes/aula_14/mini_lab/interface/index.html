@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demonstração interativa do mini lab de triagem de e-mails da Aula 14.">
+  <title>Central de triagem · Aula 14</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="dados.js"></script>
+  <script defer src="painel.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">▤</span><div><strong>Central de triagem</strong><span>Bloco 05 · Agentes de IA</span></div></div>
+      <nav aria-label="Seções do painel">
+        <button type="button" data-view="triagem" aria-current="page"><span aria-hidden="true">▦</span> Fila de triagem</button>
+        <button type="button" data-view="comparar"><span aria-hidden="true">▥</span> Comparar fluxos</button>
+        <button type="button" data-view="falhas"><span aria-hidden="true">◇</span> Registro de falhas</button>
+        <button type="button" data-view="governanca"><span aria-hidden="true">◈</span> Governança</button>
+      </nav>
+      <div class="sidebar-note"><strong>Ambiente de demonstração</strong><span>Dados fictícios · execução offline</span></div>
+    </aside>
+    <main>
+      <div class="topline"><span>Aula 14 <span class="slash">/</span> Mini Lab n8n</span><span class="offline"><i></i> Modo local</span></div>
+      <section id="triagem">
+        <header class="heading">
+          <div><h1>Triagem de e-mails</h1><p>Classifique as mensagens, priorize a fila e confira os rascunhos.</p></div>
+          <button type="button" id="executar" class="primary"><span aria-hidden="true">▶</span> Executar triagem</button>
+        </header>
+        <div class="controls card">
+          <label class="select-label" for="cenario">Cenário
+            <select id="cenario">
+              <option value="ses">Ouvidoria SES-MT</option>
+              <option value="academico">Secretaria acadêmica</option>
+            </select>
+          </label>
+          <label class="switch-label" id="regra-label"><input type="checkbox" id="regra"><span>Medicamento vencido à venda é urgente</span></label>
+        </div>
+        <div class="metrics" id="metricas" aria-label="Contagem de mensagens"></div>
+        <div class="queue-layout">
+          <section class="card queue">
+            <div class="card-head"><div><h2>Fila de mensagens</h2><p id="status" role="status"></p></div><button type="button" id="exportar" class="secondary">Exportar JSON</button></div>
+            <div id="filtros" class="chips" aria-label="Filtrar por prioridade"></div>
+            <div class="scroll"><table>
+              <thead><tr><th scope="col">Mensagem</th><th scope="col">Prioridade</th><th scope="col">Unidade</th></tr></thead>
+              <tbody id="mensagens"></tbody>
+            </table></div>
+          </section>
+          <section class="card detail" id="detalhes" aria-label="Detalhes da mensagem"></section>
+        </div>
+      </section>
+      <section id="comparar" hidden>
+        <header class="heading"><div><h1>Comparar fluxos</h1><p>Veja o efeito da regra revisada e a diferença entre as duas formas de classificação.</p></div></header>
+        <div class="cards">
+          <article class="card padded">
+            <h2>Ouvidoria SES-MT</h2>
+            <p id="mudancas"></p>
+            <div class="scroll"><table><thead><tr><th>Execução simulada</th><th>Urgente</th><th>Normal</th><th>Informativo</th><th>Revisão</th></tr></thead><tbody id="comparacao-ses"></tbody></table></div>
+          </article>
+          <article class="card padded">
+            <h2>Secretaria acadêmica</h2>
+            <p>O núcleo usa a avaliação de referência para gerar o registro completo. A variante local usa regras de texto e devolve somente a fila.</p>
+            <div class="scroll"><table><thead><tr><th>Mensagem</th><th>Esperada</th><th>Núcleo</th><th>Variante</th><th>Revisão da justificativa do núcleo</th></tr></thead><tbody id="comparacao-acad"></tbody></table></div>
+          </article>
+          <article class="card padded">
+            <h2>Tempo, tokens e custo</h2>
+            <p>Medições do material da aula para os 12 e-mails da SES-MT. O cenário acadêmico ainda depende de uma execução no n8n para medir tempo e tokens do modelo.</p>
+            <div class="scroll"><table><thead><tr><th>Classificador · SES-MT</th><th>Tempo do nó</th><th>Tokens de entrada</th><th>Tokens de saída</th></tr></thead><tbody>
+              <tr><td>Núcleo com JSON Schema</td><td>26,9 s</td><td>6.972</td><td>1.254</td></tr>
+              <tr><td>Text Classifier</td><td>7,5 s</td><td>≈ 7.500</td><td>≈ 290</td></tr>
+            </tbody></table></div>
+            <div class="cost"><label class="select-label" for="volume">Volume mensal estimado <input id="volume" type="number" min="0" max="10000000" step="1" value="660"></label><div><span>Projeção mensal</span><strong id="custo"></strong><small>Usa a média de tokens por mensagem do núcleo SES-MT.</small></div></div>
+          </article>
+        </div>
+      </section>
+      <section id="falhas" hidden>
+        <header class="heading"><div><h1>Registro de falhas</h1><p>Provoque uma falha na demonstração e veja o que chega ao registro.</p></div><button type="button" class="primary" id="simular">Simular falha</button></header>
+        <div class="card padded"><h2>Histórico desta sessão</h2><p id="falha-status" role="status">Nenhuma falha simulada.</p>
+          <div class="scroll"><table><thead><tr><th>Ocorrência</th><th>Workflow</th><th>Nó</th><th>Mensagem</th></tr></thead><tbody id="falhas-itens"></tbody></table></div>
+        </div>
+      </section>
+      <section id="governanca" hidden>
+        <header class="heading"><div><h1>Ficha de governança</h1><p>Práticas propostas para a secretaria acadêmica fictícia.</p></div></header>
+        <div class="card padded">
+          <dl class="governance">
+            <div><dt>Dados sensíveis</dt><dd>Laudos, diagnósticos e pedidos de adaptação vinculados a estudantes.</dd></div>
+            <div><dt>Envio ao provedor</dt><dd>Somente dados fictícios no laboratório. Para dados reais, a instituição deve avaliar finalidade, minimização, contrato e hipótese aplicável do art. 11 da LGPD.</dd></div>
+            <div><dt>Retenção</dt><dd>Proposta de até sete dias para falhas no n8n. Execuções de produção bem-sucedidas sem retenção.</dd></div>
+            <div><dt>Revisão humana</dt><dd>A Secretaria revisa NORMAL diariamente. O responsável pela triagem assume a fila de revisão manual e aciona a Ouvidoria para denúncias sigilosas.</dd></div>
+            <div><dt>Rascunhos</dt><dd>O responsável pelo atendimento revisa e envia. Denúncias sigilosas seguem por canal restrito.</dd></div>
+          </dl>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

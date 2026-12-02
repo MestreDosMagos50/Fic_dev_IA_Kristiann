@@ -1,0 +1,229 @@
+{
+  "name": "Frequência - lembrete semanal de pendências",
+  "nodes": [
+    {
+      "id": "d9008837-1fa5-42be-a770-25272587bbb0",
+      "name": "Segunda, às 8h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b4abd8df-f611-41f4-bdf1-40ea90f87257",
+      "name": "Pendências abertas",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "frequencia_pendencias"
+        },
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "situacao",
+              "condition": "eq",
+              "keyValue": "aberta"
+            }
+          ]
+        },
+        "returnAll": true
+      }
+    },
+    {
+      "id": "2dcc2845-620a-4b7f-984e-ee399be0bcda",
+      "name": "Descrever pendência",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c514f59a-83f3-4605-8826-ed5c67b5c3cb",
+              "name": "descricao",
+              "value": "=- {{ $json.mes_ref }}: {{ $json.motivo }}{{ $json.linha ? ' (arquivo ' + $json.arquivo + ', linha ' + $json.linha + ')' : '' }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "4feaee1e-4e34-4bd6-819b-0aab57858a1f",
+      "name": "Agrupar por unidade",
+      "type": "n8n-nodes-base.summarize",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "fieldsToSummarize": {
+          "values": [
+            {
+              "aggregation": "count",
+              "field": "chave"
+            },
+            {
+              "aggregation": "concatenate",
+              "field": "descricao",
+              "separateBy": "\n"
+            }
+          ]
+        },
+        "fieldsToSplitBy": "unidade, email",
+        "options": {}
+      }
+    },
+    {
+      "id": "bee7b94d-b534-4500-89bc-e70e613644cc",
+      "name": "Texto do lembrete",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9b285892-848c-4561-a03a-7c20cd6d7306",
+              "name": "para",
+              "value": "={{ $json.email }}",
+              "type": "string"
+            },
+            {
+              "id": "49d2b0cd-adca-4dc2-8da3-577e0ddf404f",
+              "name": "assunto",
+              "value": "=Pendências na frequência: {{ $json.unidade }}",
+              "type": "string"
+            },
+            {
+              "id": "94c6f343-0ab5-4c52-bea3-1c30e0373b56",
+              "name": "corpo",
+              "value": "=Prezado(a) responsável pela {{ $json.unidade }},\n\nConstam em aberto as seguintes pendências na frequência enviada à Coordenadoria de Gestão de Pessoas (total: {{ $json.count_chave }}):\n\n{{ $json.concatenated_descricao }}\n\nSolicita-se a regularização até a próxima sexta-feira. Esta mensagem foi gerada automaticamente pela rotina de frequência; dúvidas devem ser encaminhadas à coordenadoria.",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      }
+    },
+    {
+      "id": "45439da0-a9f6-4ffc-bb45-ea413616e51f",
+      "name": "Enviar lembrete",
+      "disabled": true,
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1100,
+        0
+      ],
+      "parameters": {
+        "fromEmail": "frequencia@exemplo.org",
+        "toEmail": "={{ $json.para }}",
+        "subject": "={{ $json.assunto }}",
+        "emailFormat": "text",
+        "text": "={{ $json.corpo }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "webhookId": "358b9598-bd2e-40f7-99ef-f15bb4d116e7"
+    }
+  ],
+  "connections": {
+    "Segunda, às 8h": {
+      "main": [
+        [
+          {
+            "node": "Pendências abertas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pendências abertas": {
+      "main": [
+        [
+          {
+            "node": "Descrever pendência",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Descrever pendência": {
+      "main": [
+        [
+          {
+            "node": "Agrupar por unidade",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agrupar por unidade": {
+      "main": [
+        [
+          {
+            "node": "Texto do lembrete",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Texto do lembrete": {
+      "main": [
+        [
+          {
+            "node": "Enviar lembrete",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

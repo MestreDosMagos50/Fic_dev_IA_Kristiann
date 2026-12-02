@@ -1,0 +1,1 @@
+[4:4:1126/143445.972288:ERROR:third_party/crashpad/crashpad/util/linux/socket.cc:45] setsockopt: Operation not permitted (1)

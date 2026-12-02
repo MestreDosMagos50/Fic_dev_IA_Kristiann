@@ -1,0 +1,29 @@
+Registros fictícios: 14
+
+Protocolo PROT-2026-0381 (acesso_informacao)
+  interessado : Mariana Alves Correia [cidadao]
+  assunto     : Cópia dos contratos de manutenção predial vigentes em 2026
+  entrada     : 14/09/2026
+  setor atual : Superintendência de Aquisições
+  situação    : em_analise
+  prazo       : 05/10/2026 (VENCIDO há 51 dia(s))
+  histórico   :
+    14/09/2026  Recebido pelo portal de acesso à informação
+    15/09/2026  Encaminhado à Superintendência de Aquisições
+    29/09/2026  Setor solicitou ao fiscal do contrato a versão digitalizada dos aditivos
+
+Pendências em 25/11/2026 (alerta para prazos em até 5 dias)
+!! PROT-2026-0381  05/10/2026  VENCIDO há 51 dia(s)           Superintendência de Aquisições  |  Cópia dos contratos de manutenção predial vigentes em 2026
+!! PROT-2026-0402  05/10/2026  VENCIDO há 51 dia(s)           Assessoria Jurídica  |  Solicita informações sobre a execução do contrato nº 045/2025
+!! PROT-2026-0397  09/10/2026  VENCIDO há 47 dia(s)           Coordenadoria de Gestão de Pessoas  |  Requerimento de licença-prêmio
+   PROT-2026-0415  09/10/2026  suspenso (aguarda documentos)  Coordenadoria de Gestão de Pessoas  |  Certidão de tempo de contribuição para fins de aposentadoria
+!! PROT-2026-0428  15/10/2026  VENCIDO há 41 dia(s)           Assessoria Jurídica  |  Recurso contra a aplicação de multa contratual
+!! PROT-2026-0420  19/10/2026  VENCIDO há 37 dia(s)           Coordenadoria de Gestão de Pessoas  |  Quantitativo de servidores cedidos a outros órgãos em 2025
+!! PROT-2026-0444  20/10/2026  VENCIDO há 36 dia(s)           Superintendência de Orçamento  |  Solicita dados da execução orçamentária do segundo quadrimestre
+!! PROT-2026-0433  21/10/2026  VENCIDO há 35 dia(s)           Gerência de Protocolo e Arquivo  |  Tempo médio de atendimento do setor de protocolo
+!! PROT-2026-0449  21/10/2026  VENCIDO há 35 dia(s)           Coordenadoria de Gestão de Pessoas  |  Certidão de tempo de serviço para averbação
+!! PROT-2026-0440  26/10/2026  VENCIDO há 30 dia(s)           Coordenadoria de Gestão de Pessoas  |  Requerimento de redução de jornada
+
+ToolError confirmado (consultar_protocolo): protocolo PROT-2026-9999 não encontrado na base. Confira o número com o interessado.
+
+ToolError confirmado (listar_pendencias): dias inválido: informe um inteiro entre 0 e 365.

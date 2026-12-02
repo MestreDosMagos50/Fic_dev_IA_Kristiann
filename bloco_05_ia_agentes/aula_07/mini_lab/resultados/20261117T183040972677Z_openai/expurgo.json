@@ -1,0 +1,114 @@
+{
+  "dias": 30,
+  "limite": 1792348363,
+  "expurgados": [
+    {
+      "user_id": "titular-antigo",
+      "ultima_atividade": 1792261963,
+      "exclusao": {
+        "antes": {
+          "agno_memories": {
+            "registros": 4,
+            "com_marcador": 2
+          },
+          "agno_runs": {
+            "registros": 2,
+            "com_marcador": 1
+          },
+          "agno_schema_versions": {
+            "registros": 3,
+            "com_marcador": 0
+          },
+          "agno_sessions": {
+            "registros": 2,
+            "com_marcador": 1
+          }
+        },
+        "removidos": {
+          "agno_memories": 2,
+          "agno_runs": 1,
+          "agno_sessions": 1
+        },
+        "depois": {
+          "agno_memories": {
+            "registros": 2,
+            "com_marcador": 0
+          },
+          "agno_runs": {
+            "registros": 1,
+            "com_marcador": 0
+          },
+          "agno_schema_versions": {
+            "registros": 3,
+            "com_marcador": 0
+          },
+          "agno_sessions": {
+            "registros": 1,
+            "com_marcador": 0
+          }
+        },
+        "checkpoint_wal": [
+          0,
+          0,
+          0
+        ],
+        "nenhum_marcador_restante": true
+      }
+    }
+  ],
+  "politica": "30 dias desde a última atividade de todas as tabelas do titular.",
+  "antigo_antes": {
+    "agno_memories": {
+      "registros": 4,
+      "com_marcador": 2
+    },
+    "agno_runs": {
+      "registros": 2,
+      "com_marcador": 1
+    },
+    "agno_schema_versions": {
+      "registros": 3,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 2,
+      "com_marcador": 1
+    }
+  },
+  "antigo_depois": {
+    "agno_memories": {
+      "registros": 2,
+      "com_marcador": 0
+    },
+    "agno_runs": {
+      "registros": 1,
+      "com_marcador": 0
+    },
+    "agno_schema_versions": {
+      "registros": 3,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 1,
+      "com_marcador": 0
+    }
+  },
+  "recente_depois": {
+    "agno_memories": {
+      "registros": 2,
+      "com_marcador": 2
+    },
+    "agno_runs": {
+      "registros": 1,
+      "com_marcador": 1
+    },
+    "agno_schema_versions": {
+      "registros": 3,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 1,
+      "com_marcador": 1
+    }
+  }
+}

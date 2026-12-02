@@ -1,0 +1,86 @@
+{
+  "total": 20,
+  "integro": true,
+  "checagens": [
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/AGENTS.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/calendario/feriados-2026.txt",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/ferramentas/medir_sessao.py",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/ferramentas/prazo.py",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/minutas/PED-2026-0141.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/minutas/PED-2026-0142.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/minutas/PED-2026-0143.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/minutas/PED-2026-0144.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/modelos/oficio.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/opencode.json",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/pedidos/PED-2026-0141.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/pedidos/PED-2026-0142.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/pedidos/PED-2026-0143.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/pedidos/PED-2026-0144.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/prompts/assessor.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/relatorios/quadro-semanal.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/mini_lab/pedidos/PED-2026-0141.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/mini_lab/pedidos/PED-2026-0143.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/mini_lab/pedidos/PED-2026-0142.md",
+      "integro": true
+    },
+    {
+      "arquivo": "bloco_05_ia_agentes/aula_10/aula_12/mini_lab/pedidos/PED-2026-0144.md",
+      "integro": true
+    }
+  ]
+}

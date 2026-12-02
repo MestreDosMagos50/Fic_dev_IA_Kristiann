@@ -1,0 +1,738 @@
+{
+  "name": "Frequência - consolidação mensal",
+  "nodes": [
+    {
+      "id": "a19f5d9d-1a61-4f31-9238-afefffdae486",
+      "name": "Dia 3, às 7h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        100
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 3 * *"
+            }
+          ]
+        },
+        "misfirePolicy": "coalesce"
+      }
+    },
+    {
+      "id": "7fc4f33b-8b03-4e75-8e0e-4404cda10487",
+      "name": "Mês de referência",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        100
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "d99ae7bc-abdb-46fc-b473-f111baf885a3",
+              "name": "mes_ref",
+              "value": "={{ $execution.mode !== 'test' && $json.timestamp ? $now.minus({ months: 1 }).toFormat('yyyy-MM') : '2026-09' }}",
+              "type": "string"
+            },
+            {
+              "id": "d1c3c77b-6748-4512-bd45-1fa22c5d6078",
+              "name": "pasta",
+              "value": "/home/ficdevia-16-tarde/projetos/Fic_dev_IA_Kristiann/bloco_05_ia_agentes/aula_15/.arquivos/frequencia",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      }
+    },
+    {
+      "id": "b5dbd5e5-37bb-4ed4-93e5-e237b0e476f8",
+      "name": "Unidades cadastradas",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        100
+      ],
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "frequencia_unidades"
+        },
+        "returnAll": true
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "a0ecc693-c7c0-4409-9669-03cfee43e02d",
+      "name": "Ler planilha da unidade",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "onError": "continueErrorOutput",
+      "position": [
+        880,
+        100
+      ],
+      "parameters": {
+        "fileSelector": "={{ $('Mês de referência').first().json.pasta }}/{{ $('Mês de referência').first().json.mes_ref }}/{{ $json.codigo }}/*",
+        "options": {}
+      }
+    },
+    {
+      "id": "ee6533c7-3369-46e0-98e8-95d3201b9f64",
+      "name": "Formato da planilha",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        1120,
+        20
+      ],
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": false,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "ca97e34e-5d5c-414b-a75e-489dfa1b269f",
+                    "leftValue": "={{ $json.fileExtension }}",
+                    "rightValue": "csv",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "CSV"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": false,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "feb9c5f2-68a5-4c61-b0cf-c6ddc5fb59d2",
+                    "leftValue": "={{ $json.fileExtension }}",
+                    "rightValue": "xlsx",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "XLSX"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "cae4b566-f140-49b8-9674-15109eb3b978",
+      "name": "Unidade sem planilha",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1120,
+        240
+      ],
+      "parameters": {
+        "jsCode": "for (const item of $input.all()) {\n  if (item.json.error !== 'No file(s) found') {\n    throw new Error('Falha de leitura em ' + item.json.unidade + ': ' + item.json.error);\n  }\n}\nif ($('Ler planilha da unidade').all(0).length) return [];\nreturn [{json: {sem_entregas: true}}];"
+      }
+    },
+    {
+      "id": "33745b48-5d4d-4510-a3dc-ba48d6a5e95a",
+      "name": "Extrair CSV",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        1340,
+        -60
+      ],
+      "parameters": {
+        "operation": "csv",
+        "options": {
+          "delimiter": "={{ $('Unidades cadastradas').item.json.delimitador }}",
+          "encoding": "={{ $('Unidades cadastradas').item.json.codificacao }}"
+        }
+      }
+    },
+    {
+      "id": "ca505158-9920-4d42-9651-f2f203d15d9b",
+      "name": "Extrair XLSX",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        1340,
+        120
+      ],
+      "parameters": {
+        "operation": "xlsx",
+        "options": {}
+      }
+    },
+    {
+      "id": "128dc552-c170-44d3-8c22-b04822ec6581",
+      "name": "Juntar planilhas",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1560,
+        40
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "e83adec7-f83f-4d89-8295-57fb0005efc1",
+      "name": "Identificar unidade e arquivo",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1780,
+        40
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "dd4a8f9e-ba09-4a48-837b-ceaa39540803",
+              "name": "unidade_codigo",
+              "value": "={{ $('Unidades cadastradas').item.json.codigo }}",
+              "type": "string"
+            },
+            {
+              "id": "7f9720d8-6b63-48de-b4b5-df667bcda087",
+              "name": "arquivo",
+              "value": "={{ $('Ler planilha da unidade').item.json.fileName }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "fc93c59b-b472-4756-96c6-c14e8e98b067",
+      "name": "Consolidar frequência",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2000,
+        40
+      ],
+      "parameters": {
+        "jsCode": "// Mês de referência definido no primeiro nó do workflow (formato AAAA-MM)\nconst mesRef = $('Mês de referência').first().json.mes_ref;\nconst [ano, mes] = mesRef.split('-').map(Number);\n\n// Feriados nacionais que caem em dia útil; a lista é revista a cada ano\nconst FERIADOS = $('Calendário de feriados').all().map(i => i.json.data_iso);\n\n// Dias úteis do mês: segunda a sexta-feira, exceto feriados\nconst diasUteis = [];\nfor (let d = 1; d <= new Date(ano, mes, 0).getDate(); d++) {\n  const iso = `${mesRef}-${String(d).padStart(2, '0')}`;\n  const diaSemana = new Date(ano, mes - 1, d).getDay();\n  if (diaSemana >= 1 && diaSemana <= 5 && !FERIADOS.includes(iso)) diasUteis.push(iso);\n}\n\n// Cada unidade escreve a situação de um jeito; todas viram P, F, FJ ou AT\nconst SITUACOES = {\n  'P': 'P', 'PRESENTE': 'P', 'F': 'F', 'FALTA': 'F',\n  'FJ': 'FJ', 'FALTA JUSTIFICADA': 'FJ', 'AT': 'AT', 'ATESTADO': 'AT',\n};\n\n// Devolve o primeiro campo existente entre os nomes de coluna possíveis\nfunction campo(linha, ...nomes) {\n  for (const n of nomes) if (linha[n] !== undefined && linha[n] !== null) return String(linha[n]).trim();\n  return '';\n}\n\n// Converte dd/mm/aaaa ou aaaa-mm-dd para aaaa-mm-dd\nfunction dataIso(texto) {\n  let m = texto.match(/^(\\d{2})\\/(\\d{2})\\/(\\d{4})$/);\n  if (m) return `${m[3]}-${m[2]}-${m[1]}`;\n  m = texto.match(/^(\\d{4})-(\\d{2})-(\\d{2})$/);\n  return m ? texto : '';\n}\n\n// Nomes em maiúsculas (planilha de Sinop) passam a ter só as iniciais maiúsculas\nfunction nomeProprio(texto) {\n  return texto.toLowerCase().replace(/(^|\\s)(\\S)/g, (_, esp, letra) => esp + letra.toUpperCase())\n    .replace(/ (Da|De|Do|Das|Dos|E) /g, (t) => t.toLowerCase());\n}\n\nconst unidades = $('Unidades cadastradas').all().map((i) => i.json);\nconst agora = $now.toISO();\nconst servidores = {};\nconst inconsistencias = [];\nconst vistos = new Set();\nconst linhaAtual = {};\nconst contagem = {};\nfor (const u of unidades) contagem[u.codigo] = { lidos: 0, validos: 0, descartados: 0, arquivos: new Set() };\n\nfor (const item of $input.all()) {\n  const r = item.json;\n  if (r.sem_entregas) continue;\n  const unidade = unidades.find((u) => u.codigo === r.unidade_codigo);\n  linhaAtual[r.arquivo] = (linhaAtual[r.arquivo] || 1) + 1; // a linha 1 é o cabeçalho\n  const linha = linhaAtual[r.arquivo];\n  const c = contagem[unidade.codigo];\n  c.lidos++;\n  c.arquivos.add(r.arquivo);\n\n  const matricula = campo(r, 'matricula', 'Matrícula', 'MATRICULA');\n  const data = dataIso(campo(r, 'data', 'Dia', 'DATA'));\n  const situacao = SITUACOES[campo(r, 'situacao', 'Registro', 'SITUACAO').toUpperCase()];\n\n  let motivo = '';\n  if (!matricula) motivo = 'matrícula vazia';\n  else if (!data.startsWith(mesRef)) motivo = 'data fora do mês de referência';\n  else if (!situacao) motivo = 'situação desconhecida';\n  else if (vistos.has(`${matricula}|${data}`)) motivo = 'linha duplicada para servidor e data';\n  if (motivo) {\n    c.descartados++;\n    inconsistencias.push({ unidade, arquivo: r.arquivo, linha, motivo });\n    continue;\n  }\n  vistos.add(`${matricula}|${data}`);\n  c.validos++;\n\n  if (!servidores[matricula]) {\n    servidores[matricula] = {\n      mes_ref: mesRef, unidade_codigo: unidade.codigo, unidade: unidade.unidade, matricula,\n      nome: nomeProprio(campo(r, 'nome', 'Servidor', 'NOME')),\n      presencas: 0, faltas: 0, faltas_justificadas: 0, atestados: 0, datas: new Set(),\n    };\n  }\n  const s = servidores[matricula];\n  s.datas.add(data);\n  if (situacao === 'P') s.presencas++;\n  if (situacao === 'F') s.faltas++;\n  if (situacao === 'FJ') s.faltas_justificadas++;\n  if (situacao === 'AT') s.atestados++;\n}\n\n// Linhas da tabela frequencia_mensal: uma por servidor no mês\nconst linhasMensais = Object.values(servidores).map(({ datas, ...s }) => ({\n  ...s,\n  dias_sem_registro: diasUteis.filter((d) => !datas.has(d)).length,\n  sinalizar_chefia: s.faltas >= 3,\n  atualizado_em: agora,\n}));\n\n// Pendências: unidades sem planilha e linhas descartadas\nconst pendencias = [];\nfor (const u of unidades) {\n  if (contagem[u.codigo].lidos === 0) {\n    pendencias.push({ chave: `${mesRef}|${u.codigo}|planilha`, mes_ref: mesRef, unidade_codigo: u.codigo,\n      unidade: u.unidade, email: u.email, motivo: 'planilha não enviada', arquivo: '', linha: 0,\n      situacao: 'aberta', registrada_em: agora });\n  }\n}\nfor (const i of inconsistencias) {\n  pendencias.push({ chave: `${mesRef}|${i.unidade.codigo}|${i.arquivo}|${i.linha}`, mes_ref: mesRef,\n    unidade_codigo: i.unidade.codigo, unidade: i.unidade.unidade, email: i.unidade.email,\n    motivo: i.motivo, arquivo: i.arquivo, linha: i.linha, situacao: 'aberta', registrada_em: agora });\n}\n\n// Resumo por unidade, sem nomes, para o relatório e para o modelo de linguagem\nconst porUnidade = unidades.map((u) => {\n  const c = contagem[u.codigo];\n  const daUnidade = linhasMensais.filter((s) => s.unidade_codigo === u.codigo);\n  return {\n    unidade: u.unidade,\n    situacao: c.lidos === 0 ? 'planilha não enviada' : (c.descartados > 0 ? 'recebida com inconsistências' : 'recebida'),\n    arquivos: [...c.arquivos].join(', '),\n    registros_lidos: c.lidos, registros_validos: c.validos, registros_descartados: c.descartados,\n    servidores: daUnidade.length,\n    faltas_injustificadas: daUnidade.reduce((t, s) => t + s.faltas, 0),\n    servidores_sinalizados: daUnidade.filter((s) => s.sinalizar_chefia).length,\n  };\n});\n\nconst lidos = porUnidade.reduce((t, u) => t + u.registros_lidos, 0);\nconst validos = porUnidade.reduce((t, u) => t + u.registros_validos, 0);\nreturn [{\n  json: {\n    mes_ref: mesRef,\n    dias_uteis: diasUteis.length,\n    conferencia: { lidos, validos, descartados: lidos - validos },\n    por_unidade: porUnidade,\n    servidores: linhasMensais,\n    pendencias,\n  },\n}];\n"
+      }
+    },
+    {
+      "id": "9ef5c658-5cf1-40e1-8156-9c1acf9a9928",
+      "name": "Um item por servidor",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        2220,
+        -160
+      ],
+      "parameters": {
+        "fieldToSplitOut": "servidores",
+        "options": {}
+      }
+    },
+    {
+      "id": "3309cb46-5645-400f-8a23-89be8fd7a9e7",
+      "name": "Gravar histórico do mês",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2440,
+        -160
+      ],
+      "parameters": {
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "frequencia_mensal"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "mes_ref",
+              "condition": "eq",
+              "keyValue": "={{ $json.mes_ref }}"
+            },
+            {
+              "keyName": "matricula",
+              "condition": "eq",
+              "keyValue": "={{ $json.matricula }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": []
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "c71c2638-f25d-40c2-bf54-5b92ae8dd383",
+      "name": "Uma pendência por item",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        2220,
+        40
+      ],
+      "parameters": {
+        "fieldToSplitOut": "pendencias",
+        "options": {}
+      }
+    },
+    {
+      "id": "68fc3a14-f993-481c-aef2-40a53937192a",
+      "name": "Pendência ainda não registrada",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2440,
+        40
+      ],
+      "parameters": {
+        "operation": "rowNotExists",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "frequencia_pendencias"
+        },
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "chave",
+              "condition": "eq",
+              "keyValue": "={{ $json.chave }}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "78c5a3df-4d51-4cb1-b57b-f09989829268",
+      "name": "Registrar pendência",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2660,
+        40
+      ],
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "frequencia_pendencias"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": []
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "4462dfd5-fee7-4a03-a337-f5bb74279414",
+      "name": "Resumo do mês",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2220,
+        260
+      ],
+      "parameters": {
+        "jsCode": "const c = $input.first().json;\nconst unidades = c.por_unidade;\nconst faltantes = unidades.filter(u => !u.registros_lidos).map(u => u.unidade);\nconst revisar = unidades.filter(u => u.registros_descartados).map(u => u.unidade);\nconst sinalizados = unidades.reduce((s, u) => s + u.servidores_sinalizados, 0);\nconst texto = [\n  `Em ${c.mes_ref}, a conferência de ${c.dias_uteis} dias úteis contabilizou ${c.conferencia.lidos} registros, dos quais ${c.conferencia.validos} válidos e ${c.conferencia.descartados} descartados.`,\n  faltantes.length ? `Aguardamos a planilha de: ${faltantes.join(', ')}.` : 'Todas as unidades enviaram a planilha.',\n  revisar.length ? `Há inconsistências em: ${revisar.join(', ')}.` : 'Todas as linhas recebidas passaram pela conferência.',\n  `A regra de três ou mais faltas injustificadas sinalizou ${sinalizados} servidores à chefia.`\n].join(' ');\nreturn [{json: {texto}}];"
+      }
+    },
+    {
+      "id": "b5c592ee-f061-4ec1-9b82-3dfadd58aa6b",
+      "name": "Montar relatório",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2440,
+        260
+      ],
+      "parameters": {
+        "jsCode": "const c = $('Consolidar frequência').first().json;\nconst resumo = $input.first().json.texto;\nconst linhas = [];\nlinhas.push(`# Relatório de frequência ${c.mes_ref}`, '');\nlinhas.push(`Gerado em ${$now.toFormat('dd/MM/yyyy HH:mm')} (horário de Cuiabá). Dias úteis no mês: ${c.dias_uteis}.`, '');\nlinhas.push('## Resumo', '', resumo, '', '_Resumo local a partir dos totais da conferência. Uso de tokens: 0._', '');\nlinhas.push('## Conferência do processamento', '');\nlinhas.push(`- Registros lidos: ${c.conferencia.lidos}`);\nlinhas.push(`- Registros válidos: ${c.conferencia.validos}`);\nlinhas.push(`- Registros descartados: ${c.conferencia.descartados}`);\nlinhas.push(`- Conta: ${c.conferencia.lidos} = ${c.conferencia.validos} + ${c.conferencia.descartados}`, '');\nlinhas.push('## Situação por unidade', '');\nlinhas.push('| Unidade | Situação | Lidos | Válidos | Descartados | Servidores | Faltas (F) | Sinalizados |');\nlinhas.push('| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |');\nfor (const u of c.por_unidade) {\n  linhas.push(`| ${u.unidade} | ${u.situacao} | ${u.registros_lidos} | ${u.registros_validos} | ${u.registros_descartados} | ${u.servidores} | ${u.faltas_injustificadas} | ${u.servidores_sinalizados} |`);\n}\nlinhas.push('', '## Servidores sinalizados à chefia (3 ou mais faltas injustificadas)', '');\nlinhas.push('| Unidade | Matrícula | Nome | Faltas (F) |', '| --- | ---: | --- | ---: |');\nfor (const s of c.servidores.filter((s) => s.sinalizar_chefia)) {\n  linhas.push(`| ${s.unidade} | ${s.matricula} | ${s.nome} | ${s.faltas} |`);\n}\nlinhas.push('', '## Pendências registradas', '');\nlinhas.push('| Unidade | Motivo | Arquivo | Linha |', '| --- | --- | --- | ---: |');\nfor (const p of c.pendencias) {\n  linhas.push(`| ${p.unidade} | ${p.motivo} | ${p.arquivo || '-'} | ${p.linha || '-'} |`);\n}\n\nreturn [{ json: { mes_ref: c.mes_ref, arquivo: `relatorio_${c.mes_ref}.md`, relatorio: linhas.join('\\n') } }];\n"
+      }
+    },
+    {
+      "id": "8157a8e6-7e64-4740-a654-95b0702a0c3a",
+      "name": "Converter em arquivo",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2660,
+        260
+      ],
+      "parameters": {
+        "operation": "toText",
+        "sourceProperty": "relatorio",
+        "options": {
+          "fileName": "={{ $json.arquivo }}"
+        }
+      }
+    },
+    {
+      "id": "47e42731-08a9-48fb-b240-766bb748045f",
+      "name": "Gravar relatório",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        2880,
+        260
+      ],
+      "parameters": {
+        "operation": "write",
+        "fileName": "={{ $('Mês de referência').first().json.pasta }}/relatorios/{{ $('Montar relatório').first().json.arquivo }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "d6c67354-b0c8-4919-99a6-2190d9fb7503",
+      "name": "Enviar à chefia",
+      "disabled": true,
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        3100,
+        260
+      ],
+      "parameters": {
+        "fromEmail": "frequencia@exemplo.org",
+        "toEmail": "chefia.cgp@exemplo.org",
+        "subject": "=Relatório de frequência {{ $('Montar relatório').first().json.mes_ref }}",
+        "emailFormat": "text",
+        "text": "={{ $('Montar relatório').first().json.relatorio }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "webhookId": "52f9e195-71c9-4cd6-a577-9eeabc81cae3"
+    },
+    {
+      "id": "96f27bfe-d1cb-592d-8b70-4eaae33a0d80",
+      "name": "Testar com os dados da aula",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -100
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "de797877-892a-5163-9744-bf389f0bbe6d",
+      "name": "Calendário de feriados",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        440,
+        100
+      ],
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "feriados"
+        },
+        "returnAll": true
+      },
+      "alwaysOutputData": true
+    }
+  ],
+  "connections": {
+    "Dia 3, às 7h": {
+      "main": [
+        [
+          {
+            "node": "Mês de referência",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mês de referência": {
+      "main": [
+        [
+          {
+            "node": "Calendário de feriados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Unidades cadastradas": {
+      "main": [
+        [
+          {
+            "node": "Ler planilha da unidade",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler planilha da unidade": {
+      "main": [
+        [
+          {
+            "node": "Formato da planilha",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Unidade sem planilha",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formato da planilha": {
+      "main": [
+        [
+          {
+            "node": "Extrair CSV",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Extrair XLSX",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extrair CSV": {
+      "main": [
+        [
+          {
+            "node": "Juntar planilhas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extrair XLSX": {
+      "main": [
+        [
+          {
+            "node": "Juntar planilhas",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Juntar planilhas": {
+      "main": [
+        [
+          {
+            "node": "Identificar unidade e arquivo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Identificar unidade e arquivo": {
+      "main": [
+        [
+          {
+            "node": "Consolidar frequência",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Consolidar frequência": {
+      "main": [
+        [
+          {
+            "node": "Um item por servidor",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Uma pendência por item",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Resumo do mês",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Um item por servidor": {
+      "main": [
+        [
+          {
+            "node": "Gravar histórico do mês",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Uma pendência por item": {
+      "main": [
+        [
+          {
+            "node": "Pendência ainda não registrada",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pendência ainda não registrada": {
+      "main": [
+        [
+          {
+            "node": "Registrar pendência",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Resumo do mês": {
+      "main": [
+        [
+          {
+            "node": "Montar relatório",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Montar relatório": {
+      "main": [
+        [
+          {
+            "node": "Converter em arquivo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Converter em arquivo": {
+      "main": [
+        [
+          {
+            "node": "Gravar relatório",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gravar relatório": {
+      "main": [
+        [
+          {
+            "node": "Enviar à chefia",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Testar com os dados da aula": {
+      "main": [
+        [
+          {
+            "node": "Mês de referência",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calendário de feriados": {
+      "main": [
+        [
+          {
+            "node": "Unidades cadastradas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Unidade sem planilha": {
+      "main": [
+        [
+          {
+            "node": "Consolidar frequência",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1",
+    "saveManualExecutions": true
+  },
+  "pinData": {},
+  "id": "aula15Mensal0001",
+  "active": false
+}

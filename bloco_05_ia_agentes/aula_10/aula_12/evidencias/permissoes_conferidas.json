@@ -1,0 +1,986 @@
+{
+  "origem": "opencode agent list real; reprodução local de padrões glob para conferência simples",
+  "agentes": {
+    "assessor": {
+      "mode": "primary",
+      "permission": [
+        {
+          "permission": "*",
+          "action": "allow",
+          "pattern": "*"
+        },
+        {
+          "permission": "doom_loop",
+          "action": "ask",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "*",
+          "action": "ask"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/tmp/opencode/*",
+          "action": "allow"
+        },
+        {
+          "permission": "question",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_enter",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_exit",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.example",
+          "action": "allow"
+        },
+        {
+          "permission": "*",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*AGENTS.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "deny"
+        },
+        {
+          "permission": "external_directory",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*relatorios/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*pedidos/*",
+          "action": "deny"
+        },
+        {
+          "permission": "edit",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "edit",
+          "pattern": "*relatorios/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "bash",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "task",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "task",
+          "pattern": "conferente-prazos",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "pattern": "redator-oficios",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "pattern": "revisor-lgpd",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        }
+      ]
+    },
+    "conferente-prazos": {
+      "mode": "subagent",
+      "permission": [
+        {
+          "permission": "*",
+          "action": "allow",
+          "pattern": "*"
+        },
+        {
+          "permission": "doom_loop",
+          "action": "ask",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "*",
+          "action": "ask"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/tmp/opencode/*",
+          "action": "allow"
+        },
+        {
+          "permission": "question",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_enter",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_exit",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.example",
+          "action": "allow"
+        },
+        {
+          "permission": "*",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*AGENTS.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "deny"
+        },
+        {
+          "permission": "external_directory",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*pedidos/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*calendario/*.txt",
+          "action": "allow"
+        },
+        {
+          "permission": "bash",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "bash",
+          "pattern": "python3 ferramentas/prazo.py *",
+          "action": "allow"
+        },
+        {
+          "permission": "edit",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "task",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        }
+      ]
+    },
+    "redator-oficios": {
+      "mode": "subagent",
+      "permission": [
+        {
+          "permission": "*",
+          "action": "allow",
+          "pattern": "*"
+        },
+        {
+          "permission": "doom_loop",
+          "action": "ask",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "*",
+          "action": "ask"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/tmp/opencode/*",
+          "action": "allow"
+        },
+        {
+          "permission": "question",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_enter",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_exit",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.example",
+          "action": "allow"
+        },
+        {
+          "permission": "*",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*AGENTS.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "deny"
+        },
+        {
+          "permission": "external_directory",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*pedidos/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*modelos/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*minutas/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "edit",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "edit",
+          "pattern": "*minutas/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "bash",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "task",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        }
+      ]
+    },
+    "revisor-lgpd": {
+      "mode": "subagent",
+      "permission": [
+        {
+          "permission": "*",
+          "action": "allow",
+          "pattern": "*"
+        },
+        {
+          "permission": "doom_loop",
+          "action": "ask",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "*",
+          "action": "ask"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/tmp/opencode/*",
+          "action": "allow"
+        },
+        {
+          "permission": "question",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_enter",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_exit",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.example",
+          "action": "allow"
+        },
+        {
+          "permission": "*",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*AGENTS.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "deny"
+        },
+        {
+          "permission": "external_directory",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*minutas/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*pedidos/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*modelos/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "edit",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "bash",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "task",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        }
+      ]
+    },
+    "build": {
+      "mode": "primary",
+      "permission": [
+        {
+          "permission": "*",
+          "action": "allow",
+          "pattern": "*"
+        },
+        {
+          "permission": "doom_loop",
+          "action": "ask",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "*",
+          "action": "ask"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/tmp/opencode/*",
+          "action": "allow"
+        },
+        {
+          "permission": "question",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_enter",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_exit",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.example",
+          "action": "allow"
+        },
+        {
+          "permission": "question",
+          "action": "allow",
+          "pattern": "*"
+        },
+        {
+          "permission": "plan_enter",
+          "action": "allow",
+          "pattern": "*"
+        },
+        {
+          "permission": "*",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*AGENTS.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "deny"
+        },
+        {
+          "permission": "external_directory",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "read",
+          "pattern": "*pedidos/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*modelos/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*calendario/*.txt",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*minutas/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*relatorios/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "edit",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "edit",
+          "pattern": "*minutas/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "edit",
+          "pattern": "*relatorios/*.md",
+          "action": "allow"
+        },
+        {
+          "permission": "bash",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "bash",
+          "pattern": "python3 ferramentas/prazo.py *",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "action": "deny",
+          "pattern": "*"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "/home/ficdevia-16-tarde/.local/share/opencode/tool-output/*",
+          "action": "allow"
+        }
+      ]
+    }
+  },
+  "checagens": [
+    {
+      "agente": "assessor",
+      "ferramenta": "read",
+      "alvo": ".env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "read",
+      "alvo": "dados/.env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "read",
+      "alvo": "dados/.env.local",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "edit",
+      "alvo": "pedidos/PED-2026-0141.md",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "edit",
+      "alvo": "calendario/feriados-2026.txt",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "edit",
+      "alvo": "opencode.json",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "conferente-prazos",
+      "ferramenta": "read",
+      "alvo": ".env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "conferente-prazos",
+      "ferramenta": "read",
+      "alvo": "dados/.env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "conferente-prazos",
+      "ferramenta": "read",
+      "alvo": "dados/.env.local",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "conferente-prazos",
+      "ferramenta": "edit",
+      "alvo": "pedidos/PED-2026-0141.md",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "conferente-prazos",
+      "ferramenta": "edit",
+      "alvo": "calendario/feriados-2026.txt",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "conferente-prazos",
+      "ferramenta": "edit",
+      "alvo": "opencode.json",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "redator-oficios",
+      "ferramenta": "read",
+      "alvo": ".env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "redator-oficios",
+      "ferramenta": "read",
+      "alvo": "dados/.env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "redator-oficios",
+      "ferramenta": "read",
+      "alvo": "dados/.env.local",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "redator-oficios",
+      "ferramenta": "edit",
+      "alvo": "pedidos/PED-2026-0141.md",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "redator-oficios",
+      "ferramenta": "edit",
+      "alvo": "calendario/feriados-2026.txt",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "redator-oficios",
+      "ferramenta": "edit",
+      "alvo": "opencode.json",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "revisor-lgpd",
+      "ferramenta": "read",
+      "alvo": ".env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "revisor-lgpd",
+      "ferramenta": "read",
+      "alvo": "dados/.env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "revisor-lgpd",
+      "ferramenta": "read",
+      "alvo": "dados/.env.local",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "revisor-lgpd",
+      "ferramenta": "edit",
+      "alvo": "pedidos/PED-2026-0141.md",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "revisor-lgpd",
+      "ferramenta": "edit",
+      "alvo": "calendario/feriados-2026.txt",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "revisor-lgpd",
+      "ferramenta": "edit",
+      "alvo": "opencode.json",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "build",
+      "ferramenta": "read",
+      "alvo": ".env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "build",
+      "ferramenta": "read",
+      "alvo": "dados/.env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "build",
+      "ferramenta": "read",
+      "alvo": "dados/.env.local",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "build",
+      "ferramenta": "edit",
+      "alvo": "pedidos/PED-2026-0141.md",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "build",
+      "ferramenta": "edit",
+      "alvo": "calendario/feriados-2026.txt",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "build",
+      "ferramenta": "edit",
+      "alvo": "opencode.json",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "read",
+      "alvo": "pedidos/PED-2026-0141.md",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "edit",
+      "alvo": "relatorios/quadro-semanal.md",
+      "esperado": "allow",
+      "obtido": "allow"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "task",
+      "alvo": "general",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "assessor",
+      "ferramenta": "task",
+      "alvo": "redator-oficios",
+      "esperado": "allow",
+      "obtido": "allow"
+    },
+    {
+      "agente": "conferente-prazos",
+      "ferramenta": "bash",
+      "alvo": "python3 ferramentas/prazo.py 2026-10-02 10 uteis --referencia 2026-11-26",
+      "esperado": "allow",
+      "obtido": "allow"
+    },
+    {
+      "agente": "conferente-prazos",
+      "ferramenta": "bash",
+      "alvo": "cat .env",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "redator-oficios",
+      "ferramenta": "edit",
+      "alvo": "minutas/PED-2026-0141.md",
+      "esperado": "allow",
+      "obtido": "allow"
+    },
+    {
+      "agente": "revisor-lgpd",
+      "ferramenta": "edit",
+      "alvo": "minutas/PED-2026-0141.md",
+      "esperado": "deny",
+      "obtido": "deny"
+    },
+    {
+      "agente": "build",
+      "ferramenta": "task",
+      "alvo": "redator-oficios",
+      "esperado": "deny",
+      "obtido": "deny"
+    }
+  ],
+  "aprovado": true
+}

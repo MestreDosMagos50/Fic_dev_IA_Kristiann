@@ -1,0 +1,14 @@
+flowchart TD
+    R[Registrar protocolo] --> S{and_: duas partidas concluídas}
+    C[Conferir requisitos em código] --> S
+    S --> Q{Classificar: modelo ou regra}
+    Q -->|publica| P[Minuta para entrega pública]
+    Q -->|tarja| T[Minuta para cópia com tarja]
+    Q -->|restrita| E[Equipe sequencial: conformidade e redação]
+    E --> H{human_feedback: default ajustar}
+    H -->|ajustar| AJ[Registrar orientação de ajuste]
+    AJ --> E
+    H -->|aprovada| A[Confirmar a minuta revisada]
+    P --> J[or_: arquivar estado]
+    T --> J
+    A --> J

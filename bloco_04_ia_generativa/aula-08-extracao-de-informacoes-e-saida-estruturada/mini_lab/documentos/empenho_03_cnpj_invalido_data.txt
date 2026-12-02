@@ -1,0 +1,18 @@
+GOVERNO DO ESTADO DE MATO GROSSO
+SECRETARIA DE ESTADO DE EDUCAÇÃO - SEDUC-MT
+SISTEMA INTEGRADO DE ADMINISTRAÇÃO FINANCEIRA (SIAFIC-MT)
+
+NOTA DE EMPENHO: 2026NE00205
+Data de Emissão: 2026-05-18
+Unidade Gestora: 150101 - Secretaria de Estado de Educação
+Credor / Fornecedor: SERVIÇOS DE LIMPEZA E CONSERVAÇÃO BRASIL LTDA
+CNPJ/CPF: 12.345.678/0001-99
+Tipo de Empenho: global
+Modalidade de Licitação: dispensa
+
+ESPECIFICAÇÃO DOS ITENS EMPENHADOS:
+Item 01: Prestação mensal de serviços contínuos de conservação, asseio e higienização predial
+Quantidade: 1 | Valor Unitário: R$ 8.900,00 | Valor Total: R$ 8.900,00
+
+TOTAL GERAL DO EMPENHO: R$ 8.900,00
+Observações / Informações Complementares: 

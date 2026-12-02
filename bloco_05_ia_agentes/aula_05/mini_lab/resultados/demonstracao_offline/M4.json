@@ -1,0 +1,139 @@
+{
+  "natureza": "DEMONSTRAÇÃO OFFLINE COM DUBLÊS; não é resultado de modelos",
+  "estado": {
+    "caso_id": "M4",
+    "texto": "Solicito a íntegra do relatório interno de apuração sobre a execução do contrato de digitalização. Há decisão formal de restrição temporária registrada no acervo, que exige revisão e assinatura da autoridade antes de responder.",
+    "documento": {
+      "publicavel": false,
+      "contem_dados_pessoais": false,
+      "restricao_formal": true
+    },
+    "protocolo": "DOC-9790a0e6",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "restrita",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "restrita",
+    "resposta": "DOC-9790a0e6: MINUTA DE TESTE OFFLINE. O caso informa restrição formal temporária. A autoridade deve conferir a fundamentação antes de assinar; o acesso poderá ser reavaliado. Orientação incorporada: ajustar: explicite que a restrição é temporária e que o acesso pode ser reavaliado pela autoridade.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "simulada",
+    "status": "aprovada_em_simulacao",
+    "revisoes": 1,
+    "pareceres": [
+      {
+        "output": "DOC-9790a0e6: MINUTA DE TESTE OFFLINE. O caso informa restrição formal temporária. A autoridade deve conferir a fundamentação antes de assinar; o acesso poderá ser reavaliado. Orientação incorporada: Primeira minuta.",
+        "feedback": "ajustar: explicite que a restrição é temporária e que o acesso pode ser reavaliado pela autoridade.",
+        "outcome": "ajustar",
+        "timestamp": "2026-11-13T14:18:11.754251",
+        "method_name": "redigir_restricao",
+        "metadata": {},
+        "origem": "simulada"
+      },
+      {
+        "output": "DOC-9790a0e6: MINUTA DE TESTE OFFLINE. O caso informa restrição formal temporária. A autoridade deve conferir a fundamentação antes de assinar; o acesso poderá ser reavaliado. Orientação incorporada: ajustar: explicite que a restrição é temporária e que o acesso pode ser reavaliado pela autoridade.",
+        "feedback": "aprovada: aprovo esta minuta para a simulação didática.",
+        "outcome": "aprovada",
+        "timestamp": "2026-11-13T14:18:12.056527",
+        "method_name": "redigir_restricao",
+        "metadata": {},
+        "origem": "simulada"
+      }
+    ],
+    "usos_equipe": [
+      {
+        "successful_requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      },
+      {
+        "successful_requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      }
+    ],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:restrita",
+      "redigir_restricao",
+      "registrar_ajuste",
+      "redigir_restricao",
+      "confirmar_aprovacao",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "9790a0e6-4cf3-40cd-a4d9-245c8264111d"
+  },
+  "estado_lido_sqlite": {
+    "caso_id": "M4",
+    "texto": "Solicito a íntegra do relatório interno de apuração sobre a execução do contrato de digitalização. Há decisão formal de restrição temporária registrada no acervo, que exige revisão e assinatura da autoridade antes de responder.",
+    "documento": {
+      "publicavel": false,
+      "contem_dados_pessoais": false,
+      "restricao_formal": true
+    },
+    "protocolo": "DOC-9790a0e6",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "restrita",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "restrita",
+    "resposta": "DOC-9790a0e6: MINUTA DE TESTE OFFLINE. O caso informa restrição formal temporária. A autoridade deve conferir a fundamentação antes de assinar; o acesso poderá ser reavaliado. Orientação incorporada: ajustar: explicite que a restrição é temporária e que o acesso pode ser reavaliado pela autoridade.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "simulada",
+    "status": "aprovada_em_simulacao",
+    "revisoes": 1,
+    "pareceres": [
+      {
+        "output": "DOC-9790a0e6: MINUTA DE TESTE OFFLINE. O caso informa restrição formal temporária. A autoridade deve conferir a fundamentação antes de assinar; o acesso poderá ser reavaliado. Orientação incorporada: Primeira minuta.",
+        "feedback": "ajustar: explicite que a restrição é temporária e que o acesso pode ser reavaliado pela autoridade.",
+        "outcome": "ajustar",
+        "timestamp": "2026-11-13T14:18:11.754251",
+        "method_name": "redigir_restricao",
+        "metadata": {},
+        "origem": "simulada"
+      },
+      {
+        "output": "DOC-9790a0e6: MINUTA DE TESTE OFFLINE. O caso informa restrição formal temporária. A autoridade deve conferir a fundamentação antes de assinar; o acesso poderá ser reavaliado. Orientação incorporada: ajustar: explicite que a restrição é temporária e que o acesso pode ser reavaliado pela autoridade.",
+        "feedback": "aprovada: aprovo esta minuta para a simulação didática.",
+        "outcome": "aprovada",
+        "timestamp": "2026-11-13T14:18:12.056527",
+        "method_name": "redigir_restricao",
+        "metadata": {},
+        "origem": "simulada"
+      }
+    ],
+    "usos_equipe": [
+      {
+        "successful_requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      },
+      {
+        "successful_requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      }
+    ],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:restrita",
+      "redigir_restricao",
+      "registrar_ajuste",
+      "redigir_restricao",
+      "confirmar_aprovacao",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "9790a0e6-4cf3-40cd-a4d9-245c8264111d"
+  },
+  "historico_completo": true,
+  "chamadas_api": 0,
+  "equipe_real_executada": false,
+  "interpretacao_parecer_por_modelo": false
+}

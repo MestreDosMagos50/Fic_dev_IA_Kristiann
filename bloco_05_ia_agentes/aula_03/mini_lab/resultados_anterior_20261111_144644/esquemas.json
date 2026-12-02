@@ -1,0 +1,87 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "consultar_regra",
+      "description": "Consulta prazo e taxa no manual FICTÍCIO do protocolo. Use para regras locais;\nnão use para conceitos gerais. Não invente regras para serviços ausentes.",
+      "parameters": {
+        "properties": {
+          "servico": {
+            "description": "Serviço: certidão, recurso ou cópia",
+            "type": "string"
+          }
+        },
+        "required": [
+          "servico"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "calcular_data",
+      "description": "Calcula vencimento em dias CORRIDOS, excluindo o dia inicial, sem feriados.\nUse com data e prazo explícitos ou prazo retornado pelo manual fictício.",
+      "parameters": {
+        "properties": {
+          "data_inicio": {
+            "description": "Data inicial ISO AAAA-MM-DD",
+            "type": "string"
+          },
+          "dias": {
+            "description": "Quantidade de dias corridos; exclui o dia inicial",
+            "maximum": 3650,
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "data_inicio",
+          "dias"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "calcular_taxa",
+      "description": "Simula taxa com juros simples de 1% ao mês e multa única de 2%. Não use quando o principal ou os meses de atraso não tiverem origem explícita; peça os dados ausentes. Nunca autoriza cobrança ou quitação.",
+      "parameters": {
+        "properties": {
+          "valor_base": {
+            "anyOf": [
+              {
+                "exclusiveMinimum": 0.0,
+                "maximum": 1000000.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "description": "Taxa principal em reais, explicitamente informada ou retornada pelo manual"
+          },
+          "meses_atraso": {
+            "description": "Número inteiro de meses de atraso explicitamente informado pelo usuário",
+            "maximum": 120,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "aplicar_multa": {
+            "default": true,
+            "description": "Se aplica multa única de 2%; padrão verdadeiro",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "valor_base",
+          "meses_atraso"
+        ],
+        "type": "object"
+      }
+    }
+  }
+]

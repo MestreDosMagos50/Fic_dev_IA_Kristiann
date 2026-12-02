@@ -1,0 +1,8 @@
+{
+  "resposta": "O objetivo principal da aula 10 era instalar, configurar e aprender a usar o OpenCode com agentes. A geração de relatórios foi apenas o exercício prático para aplicar Plan, Build, permissões e conferência. A frequência mensal serviu como exemplo, não como foco da aula.\n\nPara confirmar a instalação, execute:\n\n```bash\nopencode --version\n```\n\nNo ambiente registrado, a versão foi `1.19.6`.",
+  "origem": "OpenCode",
+  "modelo": "gpt-5.6-luna",
+  "custo_estimado_usd": 0.0010252,
+  "tokens": 3748,
+  "sessao": "ses_df1147ff2ffebWIouMAd931mHr"
+}

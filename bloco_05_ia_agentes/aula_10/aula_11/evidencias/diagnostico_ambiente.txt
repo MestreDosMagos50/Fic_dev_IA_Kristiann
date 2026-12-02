@@ -1,0 +1,12 @@
+Diagnóstico da execução nesta sessão restrita
+
+1. pip install mcp[cli] falhou: Failed to establish a new connection: [Errno -2] Name or service not known.
+2. Foi possível instalar mcp[cli]==1.30.0 e rich==14.3.4 offline pelo cache uv, usando o Python 3.13.18 já instalado.
+3. Os oito testes diretos passaram; o teste com cliente stdio não respondeu antes do limite de 20 segundos (código 124).
+4. opencode mcp list registrou Operation timed out after 30000ms, preservado em mcp_list.txt.
+5. Uma tentativa inicial de opencode run, capturada por redirecionamento, produziu error: EPERM: operation not permitted, write no emissor de eventos Node/Bun; não produziu eventos JSON.
+6. As novas tentativas são registradas por registrar_sessoes.py e seus limites/códigos estão em sessao_*.acoes.json. Esses arquivos substituem a tentativa inicial para cada pedido.
+7. Um diagnóstico mínimo de anyio.to_thread.run_sync também ficou sem resposta, enquanto asyncio.run com uma coroutine simples terminou. Isso sugere limitação de comunicação deste ambiente; não demonstra que a integração funcione fora dele.
+8. Não foi solicitada elevação de permissões; as restrições da sessão não permitem esse fluxo.
+
+Este arquivo resume observações reais. Não é uma transcrição de sessão do agente.

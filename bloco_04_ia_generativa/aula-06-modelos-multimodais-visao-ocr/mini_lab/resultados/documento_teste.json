@@ -1,0 +1,34 @@
+{
+  "identificador_documento": "8de593245c71f82f",
+  "arquivo_origem": "documento_teste.png",
+  "hash_sha256": "8de593245c71f82f0d21a7df1bd67cbcdfe177617bac804e58c040c6641e9f52",
+  "data_digitalizacao": "2026-10-13T16:02:36",
+  "local_digitalizacao": "Cuiabá-MT",
+  "responsavel_digitalizacao": "SEMA-MT / Superintendência de Gestão Documental",
+  "motor_ocr": "gpt-5.6-luna",
+  "metadados": {
+    "titulo": "Ofício nº 147/2024/SEMA-MT",
+    "tipo_documental": "Ofício",
+    "autor": "Maria Aparecida Nogueira",
+    "assunto": "Solicitação de equipamentos para digitalização de acervo",
+    "data_documento": "15/03/2024",
+    "numero_documento": "147/2024/SEMA-MT",
+    "numero_processo": "2024.03.0001987-5",
+    "interessado": "João Batista de Almeida",
+    "valores_monetarios": [
+      "R$ 18.500,00",
+      "R$ 9.750,00",
+      "R$ 62.300,00",
+      "R$ 147.050,00"
+    ],
+    "trechos_ilegiveis": 0
+  },
+  "consumo": {
+    "tokens_entrada": 2725,
+    "tokens_saida": 576,
+    "tokens_raciocinio": 192,
+    "custo_usd": 0.00124,
+    "segundos": 8.4
+  },
+  "revisao_humana_obrigatoria": false
+}

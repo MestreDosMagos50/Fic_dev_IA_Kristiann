@@ -1,0 +1,31 @@
+{
+  "status": "OK",
+  "verificacoes": [
+    "Quatro indicadores e quatro configurações",
+    "Filtro por rodada",
+    "Gráfico de custo",
+    "Contexto visível em respostas",
+    "Comparação de respostas",
+    "Contexto visível em fluxo",
+    "Leitura do dossiê",
+    "Contexto visível em falha",
+    "Comparação da adulteração",
+    "Contexto visível em executar",
+    "Informação de custo antes de executar",
+    "Nove testes locais passaram pelo botão",
+    "Explicações para os cinco marcos de progresso",
+    "Execução sem token rejeitada",
+    "Caminho inválido rejeitado",
+    "Credenciais fora das rotas",
+    "Dados ausentes não são inventados",
+    "Download #download-csv",
+    "Download #download-report",
+    "Celular sem rolagem horizontal na página",
+    "Console e JavaScript sem erros: []"
+  ],
+  "novas_chamadas_openai": 0,
+  "capturas": [
+    "previa_desktop.png",
+    "previa_celular.png"
+  ]
+}

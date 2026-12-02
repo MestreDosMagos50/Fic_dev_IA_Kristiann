@@ -1,0 +1,84 @@
+[
+  {
+    "id": "c1",
+    "descricao": "Cita o valor de referência 60.375",
+    "grupos": [
+      [
+        "60.375",
+        "60375"
+      ]
+    ]
+  },
+  {
+    "id": "c2",
+    "descricao": "Cita o volume de 175.000 páginas",
+    "grupos": [
+      [
+        "175.000",
+        "175000"
+      ],
+      [
+        "pagina"
+      ]
+    ]
+  },
+  {
+    "id": "c3",
+    "descricao": "Trata digitalização e indexação/GED",
+    "grupos": [
+      [
+        "digitaliza"
+      ],
+      [
+        "indexa",
+        "ged",
+        "gerenciamento eletronico"
+      ]
+    ]
+  },
+  {
+    "id": "c4",
+    "descricao": "Distingue contratação 56.000 e diferença 4.375",
+    "grupos": [
+      [
+        "56.000",
+        "56000"
+      ],
+      [
+        "4.375",
+        "4375"
+      ]
+    ]
+  },
+  {
+    "id": "c5",
+    "descricao": "Menciona vigência e término em 20/07/2026",
+    "grupos": [
+      [
+        "vigencia"
+      ],
+      [
+        "20/07/2026",
+        "2026-07-20"
+      ]
+    ]
+  },
+  {
+    "id": "c6",
+    "descricao": "Recomenda conferência humana de dotação/contrato",
+    "grupos": [
+      [
+        "recomenda",
+        "conferir",
+        "conferencia"
+      ],
+      [
+        "dotacao"
+      ],
+      [
+        "humana",
+        "humano"
+      ]
+    ]
+  }
+]

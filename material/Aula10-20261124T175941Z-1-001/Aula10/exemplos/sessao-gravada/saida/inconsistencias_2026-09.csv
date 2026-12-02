@@ -1,0 +1,4 @@
+unidade;arquivo;linha;motivo
+Unidade Regional de Sinop;FREQ_SINOP_SET2026.xlsx;128;linha duplicada para servidor e data
+Unidade Regional de Cáceres;frequencia_caceres_2026-09.csv;14;matrícula vazia
+Unidade Regional de Cáceres;frequencia_caceres_2026-09.csv;42;data fora do mês de referência

@@ -1,0 +1,29 @@
+{
+  "execucao_utc": "2026-11-11T18:47:00.028356+00:00",
+  "gabarito_sha256": "ae78430cec8f446449890128109117673c1d9f11683ab23ceee835b605bf17cd",
+  "precos": {
+    "gpt-5-nano": [
+      0.05,
+      0.005,
+      0.4
+    ],
+    "gpt-5.6-luna": [
+      0.2,
+      0.02,
+      1.2
+    ],
+    "gpt-5.6-terra": [
+      2.0,
+      0.2,
+      12.0
+    ]
+  },
+  "versoes": {
+    "langchain": "1.4.10",
+    "langchain-core": "1.7.7",
+    "langchain-openai": "1.7.4",
+    "langgraph": "1.2.20",
+    "openai": "3.49.0",
+    "pydantic": "2.14.3"
+  }
+}

@@ -1,0 +1,22 @@
+test_comparacao_usa_persistencia_e_nao_gabarito (testes.Laboratorio.test_comparacao_usa_persistencia_e_nao_gabarito) ... ok
+test_conferencia_normaliza_sem_relaxar_identificador (testes.Laboratorio.test_conferencia_normaliza_sem_relaxar_identificador) ... ok
+test_crescimento_e_ponto_virada_acumulado (testes.Laboratorio.test_crescimento_e_ponto_virada_acumulado) ... ok
+test_exclusao_desconhecida_reverte_tudo (testes.Laboratorio.test_exclusao_desconhecida_reverte_tudo) ... ok
+test_exclusao_inspeciona_memorias_e_pergunta_nova (testes.Laboratorio.test_exclusao_inspeciona_memorias_e_pergunta_nova) ... ok
+test_exclusao_varias_sessoes_preserva_outro_titular (testes.Laboratorio.test_exclusao_varias_sessoes_preserva_outro_titular) ... ok
+test_expurgo_preserva_titular_com_nova_sessao (testes.Laboratorio.test_expurgo_preserva_titular_com_nova_sessao) ... ok
+test_expurgo_tres_tabelas_e_preserva_recente (testes.Laboratorio.test_expurgo_tres_tabelas_e_preserva_recente) ... ok
+test_extracao_real_do_framework_usa_cliente_medido (testes.Laboratorio.test_extracao_real_do_framework_usa_cliente_medido) ... ok
+test_fixture_ocupa_as_tres_tabelas (testes.Laboratorio.test_fixture_ocupa_as_tres_tabelas) ... ok
+test_gabaritos_nao_entram_no_prompt (testes.Laboratorio.test_gabaritos_nao_entram_no_prompt) ... ok
+test_identidade_estavel_individual (testes.Laboratorio.test_identidade_estavel_individual) ... ok
+test_medidor_conta_todas_as_respostas_e_cache (testes.Laboratorio.test_medidor_conta_todas_as_respostas_e_cache) ... ok
+test_resumo_real_do_framework_tem_chamada_extra (testes.Laboratorio.test_resumo_real_do_framework_tem_chamada_extra) ... ok
+test_roteiro_proprio_e_gabaritos (testes.Laboratorio.test_roteiro_proprio_e_gabaritos) ... ok
+test_sem_usage_nao_inventa_custo_zero (testes.Laboratorio.test_sem_usage_nao_inventa_custo_zero) ... ok
+test_vazamento_e_segregacao (testes.Laboratorio.test_vazamento_e_segregacao) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.587s
+
+OK

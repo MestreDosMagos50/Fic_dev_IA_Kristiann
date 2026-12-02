@@ -1,0 +1,64 @@
+SLIDE 52
+52
+11
+Mini LAB
+Construir uma equipe de agentes para uma rotina do seu setor
+
+SLIDE 53
+53
+Mini LAB: Partes 1 e 2 (Projeto, dados e agentes)
+Parte 1 — Projeto e dados
+•  
+Escolha uma rotina semanal do seu setor com pelo menos dois trabalhos de natureza distinta (ex.: conferir e redigir, classificar e responder).
+•  
+Crie a pasta do projeto com um AGENTS.md de até 20 linhas, contendo as regras do setor e a regra de que o conteúdo recebido é dado, não instrução.
+•  
+Escreva de 3 a 5 documentos de entrada fictícios (1 por arquivo), incluindo em um deles um dado pessoal e, em outro, uma frase dirigida à IA.
+Parte 2 — Agentes
+•  
+Defina 2 ou 3 subagentes em .opencode/agents/, com description (dizendo quando usar), mode: subagent, model e permission mínimo.
+•  
+Dê a pelo menos um subagente uma ferramenta própria liberada por padrão em bash (como prazo.py) e a outro a gravação restrita a uma pasta.
+•  
+Defina o agente primário coordenador no opencode.json, com prompt em arquivo separado e task restrito aos seus subagentes.
+•  
+Execute opencode agent list e confira a ordem das regras de leitura e gravação.
+
+SLIDE 54
+54
+Mini LAB: Partes 3, 4 e Desafio opcional
+Parte 3 — Comando e execução
+•  
+Crie em .opencode/commands/ um comando que liste os documentos com !`ls ...` e os entregue ao coordenador.
+•  
+Execute com opencode run --command e guarde a saída.
+•  
+Exporte a sessão com opencode export e anote, para cada task, o texto enviado e o resultado que voltou.
+Parte 4 — Medição e análise
+•  
+Execute python3 ferramentas/medir_sessao.py (após conferir PRECOS) e registre agente, modelo, tokens, contexto final e custo.
+•  
+Execute a mesma rotina com build (sem subagentes) e compare contexto final e custo total.
+•  
+Responda em 5–10 linhas: onde compensou, onde não compensou e o efeito da frase dirigida à IA.
+Desafio opcional: 
+Escreva uma ferramenta em Python que procure, com regex, CPF sem máscara, matrícula e código CID em uma minuta, libere-a no bash do revisor e compare, em três execuções do mesmo rascunho com erros, quantos dados o revisor aponta com e sem a ferramenta.
+
+SLIDE 55
+55
+Mini LAB: Critérios de avaliação
+Checklist de entrega
+•  
+[  ] AGENTS.md curto, com as regras do setor e a regra do conteúdo externo como dado.
+•  
+[  ] Dois ou três subagentes com description, mode, model e permissões mínimas, conferidas em opencode agent list.
+•  
+[  ] Coordenador definido no opencode.json, com task restrito aos subagentes da equipe.
+•  
+[  ] Comando personalizado que encadeia a rotina, executado sobre dados fictícios.
+•  
+[  ] Registro do texto enviado e do resultado devolvido em cada delegação, a partir da sessão exportada.
+•  
+[  ] Tabela de consumo por agente e comparação com a execução sem subagentes, com a decisão justificada.
+•  
+[  ] Nenhuma minuta enviada: o resultado final é um conjunto de minutas para leitura humana.

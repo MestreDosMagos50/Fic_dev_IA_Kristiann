@@ -1,0 +1,78 @@
+
+> build · gpt-5.6-luna
+
+$ mkdir scripts
+(no output)
+
+% Patch 1 file
+
+# Todos
+[✓] Criar o script de consolidação com leitura e normalização dos formatos
+[•] Executar o comando de aceite para 2026-09
+[ ] Verificar arquivos gerados e fechamento da contagem
+
+$ uv run --with openpyxl python3 scripts/consolidar_frequencia.py 2026-09
+Traceback (most recent call last):
+  File "~/setor-frequencia/scripts/consolidar_frequencia.py", line 303, in <module>
+    main()
+  File "~/setor-frequencia/scripts/consolidar_frequencia.py", line 197, in main
+    for linha_numero, linha in linhas:
+  File "~/setor-frequencia/scripts/consolidar_frequencia.py", line 74, in <genexpr>
+    return list(leitor.fieldnames or []), ((numero, linha) for numero, linha in enumerate(leitor, 2))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/csv.py", line 116, in __next__
+    row = next(self.reader)
+          ^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+
+% Patch 1 file
+
+$ uv run --with openpyxl python3 scripts/consolidar_frequencia.py 2026-09
+Processamento concluído: 379 lidos, 378 válidos, 2 descartados.
+
+→ Read saida/inconsistencias_2026-09.csv [limit=20]
+→ Read saida/relatorio_2026-09.md [limit=100]
+→ Read saida/consolidado_2026-09.csv [limit=5]
+% Patch 1 file
+
+$ uv run --with openpyxl python3 scripts/consolidar_frequencia.py 2026-09
+Processamento concluído: 505 lidos, 502 válidos, 3 descartados.
+
+→ Read saida/inconsistencias_2026-09.csv [limit=20]
+→ Read saida/relatorio_2026-09.md [limit=100]
+→ Read saida/consolidado_2026-09.csv [limit=30]
+
+$ git diff --check
+(no output)
+
+$ ls saida
+consolidado_2026-09.csv
+inconsistencias_2026-09.csv
+relatorio_2026-09.md
+
+$ git status --short
+?? scripts/
+
+# Todos
+[✓] Criar o script de consolidação com leitura e normalização dos formatos
+[✓] Executar o comando de aceite para 2026-09
+[✓] Verificar arquivos gerados e fechamento da contagem
+
+
+A criação da pasta foi autorizada. Vou criar o diretório de scripts e adicionar o único arquivo de código da implementação; os ofícios permanecerão fora desta etapa.
+O script foi criado. Agora vou executar exatamente o comando de aceite; depois conferirei a conta global, o relatório de pendência e os cabeçalhos/quantidades dos arquivos de saída.
+A primeira execução revelou um erro de ciclo de vida do arquivo: o gerador CSV estava sendo consumido depois que o `with` fechava o arquivo. Vou corrigir a leitura para materializar as linhas enquanto o arquivo está aberto e repetir a execução.
+A execução encontrou uma planilha CSV válida em outro encoding, que será suportado com fallback para `cp1252`. O mesmo diagnóstico mostrou que um erro de leitura estava sendo contado como registro descartado embora não fosse uma linha; vou corrigir ambos para que a unidade seja reconhecida como recebida e a conta de registros feche exatamente.
+A execução final passou e a conferência fechou: `505 = 502 + 3`. O relatório identifica somente Barra do Garças como sem planilha, e as três inconsistências de linhas aparecem com unidade, arquivo, linha e motivo. Vou fazer a verificação final do diff e do estado dos arquivos, sem gerar ofícios.
+Implementação concluída.
+
+- Criado `scripts/consolidar_frequencia.py`.
+- Comando de aceite executado com sucesso.
+- Gerados:
+  - `saida/consolidado_2026-09.csv`
+  - `saida/inconsistencias_2026-09.csv`
+  - `saida/relatorio_2026-09.md`
+- Conferência fechada: `505 = 502 + 3`.
+- Barra do Garças aparece como unidade pendente.
+- Ofícios não foram gerados, conforme solicitado.
+- `git diff --check` sem problemas.

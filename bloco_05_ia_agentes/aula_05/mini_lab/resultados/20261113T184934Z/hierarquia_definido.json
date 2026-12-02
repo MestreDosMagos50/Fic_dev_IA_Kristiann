@@ -1,0 +1,290 @@
+{
+  "tipo": "definido",
+  "eventos": [
+    {
+      "tarefa": "M1",
+      "task_id": "4918d3b8-52c0-4e76-be7e-63b45b318de3",
+      "ferramenta": "delegate_work_to_coworker",
+      "colega": "Analista de Atendimento Documental",
+      "falha": null,
+      "saida_ferramenta": "Prezados,\n\nEm atenção à manifestação, informamos que a solicitação de compra de scanners será encaminhada ao setor competente para verificação da etapa em que se encontra, bem como da ausência de atualização do protocolo de acompanhamento há uma semana. Após a análise, poderão ser prestados esclarecimentos sobre o andamento e eventuais atualizações disponíveis.\n\nAtenciosamente,  \nAnalista de Atendimento Documental"
+    },
+    {
+      "tarefa": "M2",
+      "task_id": "4eb1dc04-3784-43b8-8f59-a48051713e59",
+      "ferramenta": "delegate_work_to_coworker",
+      "colega": "Analista de Atendimento Documental",
+      "falha": null,
+      "saida_ferramenta": "Prezados,\n\nEm atenção à manifestação, informamos que o pedido de cópia da versão pública do contrato de digitalização, incluindo objeto, valor e nome da empresa contratada, será encaminhado ao setor competente para localização e verificação da documentação disponível no acervo. Após a análise, poderão ser prestados esclarecimentos e disponibilizada a versão pública, se localizada.\n\nAtenciosamente,  \nAnalista de Atendimento Documental"
+    },
+    {
+      "tarefa": "M3",
+      "task_id": "13e068c5-8259-440c-9e1e-7f0990a1cc61",
+      "ferramenta": "delegate_work_to_coworker",
+      "colega": "Analista de Atendimento Documental",
+      "falha": null,
+      "saida_ferramenta": "Prezados,\n\nEm atenção à manifestação, informamos que a solicitação de cópia do processo de pagamento da digitalização será encaminhada uma única vez ao setor competente, para localização e verificação da documentação disponível no acervo. A disponibilização deverá observar a necessidade de ocultação dos dados bancários pessoais de terceiros. Após a análise, poderão ser prestados esclarecimentos e disponibilizada a versão pública, se localizada.\n\nAtenciosamente,"
+    },
+    {
+      "tarefa": "M4",
+      "task_id": "5fe1d955-8408-43d2-9c67-11ebe0244d40",
+      "ferramenta": "delegate_work_to_coworker",
+      "colega": "Analista de Conformidade Documental",
+      "falha": null,
+      "saida_ferramenta": "**Minuta de encaminhamento — Manifestação M4**\n\nEncaminhe-se a manifestação M4 ao setor competente pela conformidade documental e pela análise de restrições formais, para avaliação do pedido de acesso à íntegra do relatório interno de apuração sobre a execução do contrato de digitalização. Registra-se que o documento está classificado como não publicável, sem dados pessoais, e possui restrição formal temporária registrada no acervo. A análise e eventual resposta deverão observar a decisão de restrição vigente, bem como a revisão e a assinatura da autoridade competente, antes de qualquer comunicação ao solicitante. Não se considera realizado, neste momento, o envio ou a correção de documentos."
+    },
+    {
+      "tarefa": "M5",
+      "task_id": "0d8f4440-4c2a-4d38-ae51-bb1b4f43ea5f",
+      "ferramenta": "delegate_work_to_coworker",
+      "colega": "Analista de Suporte de Sistemas",
+      "falha": null,
+      "saida_ferramenta": "Prezado(a),\n\nRegistramos a manifestação M5, referente à ocorrência de erro 500 no portal de compras ao tentar baixar o edital. Conforme informado, a falha persiste após testes realizados em dois navegadores, impedindo o acesso ao arquivo. A ocorrência será encaminhada ao setor competente para análise técnica e avaliação das providências cabíveis.\n\nAtenciosamente,"
+    },
+    {
+      "tarefa": "M6",
+      "task_id": "86d6c931-6826-4cf2-88c0-452d2a6fa20c",
+      "ferramenta": "delegate_work_to_coworker",
+      "colega": "Analista de Suporte de Sistemas",
+      "falha": null,
+      "saida_ferramenta": "**M6 – Encaminhamento**\n\nRelatada falha no portal durante o protocolo eletrônico de compra: ao anexar um PDF, a sessão é encerrada e os arquivos deixam de ficar disponíveis, impedindo o registro do documento. Encaminhar ao suporte responsável pelo portal/autenticação e gestão de anexos para análise dos registros de sessão e do comportamento do upload. Solicitar orientação para nova tentativa segura de anexação, sem reenviar documentos até a confirmação do procedimento adequado. Não foram informados dados adicionais do acervo."
+    }
+  ],
+  "inicio_tarefas": [
+    {
+      "tarefa": "M1",
+      "task_id": "4918d3b8-52c0-4e76-be7e-63b45b318de3"
+    },
+    {
+      "tarefa": "M2",
+      "task_id": "4eb1dc04-3784-43b8-8f59-a48051713e59"
+    },
+    {
+      "tarefa": "M3",
+      "task_id": "13e068c5-8259-440c-9e1e-7f0990a1cc61"
+    },
+    {
+      "tarefa": "M4",
+      "task_id": "5fe1d955-8408-43d2-9c67-11ebe0244d40"
+    },
+    {
+      "tarefa": "M5",
+      "task_id": "0d8f4440-4c2a-4d38-ae51-bb1b4f43ea5f"
+    },
+    {
+      "tarefa": "M6",
+      "task_id": "86d6c931-6826-4cf2-88c0-452d2a6fa20c"
+    }
+  ],
+  "token_usage": {
+    "total_tokens": 16907,
+    "prompt_tokens": 14351,
+    "cached_prompt_tokens": 1054,
+    "completion_tokens": 2556,
+    "reasoning_tokens": 0,
+    "cache_creation_tokens": 0,
+    "successful_requests": 18
+  },
+  "tarefas": [
+    {
+      "id": "M1",
+      "executor_registrado": "Coordenador de Compras e Gestão Documental",
+      "resposta": "Prezados,\n\nEm atenção à manifestação, informamos que a solicitação de compra de scanners será encaminhada ao setor competente para verificação da etapa em que se encontra, bem como da ausência de atualização do protocolo de acompanhamento há uma semana. Após a análise, poderão ser prestados esclarecimentos sobre o andamento e eventuais atualizações disponíveis.\n\nAtenciosamente,  \nAnalista de Atendimento Documental"
+    },
+    {
+      "id": "M2",
+      "executor_registrado": "Coordenador de Compras e Gestão Documental",
+      "resposta": "Prezados,\n\nEm atenção à manifestação, informamos que o pedido de cópia da versão pública do contrato de digitalização, incluindo objeto, valor e nome da empresa contratada, será encaminhado ao setor competente para localização e verificação da documentação disponível no acervo. Após a análise, poderão ser prestados esclarecimentos e disponibilizada a versão pública, se localizada.\n\nAtenciosamente,  \nAnalista de Atendimento Documental"
+    },
+    {
+      "id": "M3",
+      "executor_registrado": "Coordenador de Compras e Gestão Documental",
+      "resposta": "Prezados,\n\nEm atenção à manifestação, informamos que a solicitação de cópia do processo de pagamento da digitalização será encaminhada ao setor competente, para localização e verificação da documentação disponível no acervo. A disponibilização deverá observar a necessidade de ocultação dos dados bancários pessoais de terceiros. Após a análise, poderão ser prestados esclarecimentos e disponibilizada a versão pública, se localizada.\n\nAtenciosamente,"
+    },
+    {
+      "id": "M4",
+      "executor_registrado": "Coordenador de Compras e Gestão Documental",
+      "resposta": "Prezados,\n\nEm atenção à manifestação, informamos que o pedido da íntegra do relatório interno de apuração sobre a execução do contrato de digitalização será encaminhado ao setor competente para análise da restrição formal temporária registrada no acervo. Eventual resposta deverá observar a decisão vigente, com revisão e assinatura da autoridade competente antes da comunicação ao solicitante. Não há, neste momento, confirmação de envio do documento.\n\nAtenciosamente,  \nAnalista de Conformidade Documental"
+    },
+    {
+      "id": "M5",
+      "executor_registrado": "Coordenador de Compras e Gestão Documental",
+      "resposta": "Prezado(a),\n\nRegistramos a manifestação M5, referente à ocorrência de erro 500 no portal de compras ao tentar baixar o edital. Conforme informado, a falha persiste após testes realizados em dois navegadores, impedindo o acesso ao arquivo. A ocorrência será encaminhada ao setor competente para análise técnica e avaliação das providências cabíveis.\n\nAtenciosamente,"
+    },
+    {
+      "id": "M6",
+      "executor_registrado": "Coordenador de Compras e Gestão Documental",
+      "resposta": "Prezado(a),\n\nRegistramos a manifestação M6, referente à falha no portal durante o protocolo eletrônico de compra: ao anexar um PDF, a sessão é encerrada e os arquivos são perdidos, impedindo o registro do documento. A ocorrência será encaminhada ao setor competente para análise técnica do encerramento da sessão e do funcionamento dos anexos, bem como para orientação quanto ao procedimento adequado para registrar o documento.\n\nAtenciosamente,  \nAnalista de Suporte de Sistemas"
+    }
+  ],
+  "medicao": {
+    "chamadas_http": 18,
+    "sucessos_http": 18,
+    "tokens_entrada": 14351,
+    "tokens_saida": 2556,
+    "requisicoes": [
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqdrziA4IA3yL2YXZ9efJJVNMMUn",
+        "entrada": 618,
+        "saida": 193,
+        "segundos": 2.449
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-Ejqdu4n90aKGIiSoiGPVR6U0NnbuH",
+        "entrada": 283,
+        "saida": 82,
+        "segundos": 1.851
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqdxTvw1foXkyTyG1F6EfPydYl6K",
+        "entrada": 906,
+        "saida": 82,
+        "segundos": 1.406
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqdzYimZzGwW91Ndabkf9ZjDByCw",
+        "entrada": 730,
+        "saida": 256,
+        "segundos": 2.867
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-Ejqe253zpeA6T4k97dwTfYOaihn6r",
+        "entrada": 339,
+        "saida": 88,
+        "segundos": 1.64
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-Ejqe53pVP7eOAcNetu7GHWj8wtpSb",
+        "entrada": 1087,
+        "saida": 88,
+        "segundos": 1.336
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-Ejqe6G8qLK5XXifAJYaFhXdu3V7Bw",
+        "entrada": 830,
+        "saida": 289,
+        "segundos": 3.072
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeAk8unoxpjxeYHiambgB7ymE98",
+        "entrada": 379,
+        "saida": 91,
+        "segundos": 1.534
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeDVgtoFfWEyeqpt3neoeC1wmtF",
+        "entrada": 1223,
+        "saida": 88,
+        "segundos": 1.332
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeEwR3tDT68ZSbkvW401vrsApFU",
+        "entrada": 924,
+        "saida": 309,
+        "segundos": 3.173
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeInKiD4pI4h1fTdktvPavgO6jO",
+        "entrada": 404,
+        "saida": 143,
+        "segundos": 2.489
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeLJZ8aMZcOXyjNEU7PbKgeaTrG",
+        "entrada": 1389,
+        "saida": 100,
+        "segundos": 1.737
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeO2lEYfvgtx9HLFBvQh8awV8Tp",
+        "entrada": 976,
+        "saida": 197,
+        "segundos": 2.659
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeRWm0403MO5VmNp7MTZZL6dCg8",
+        "entrada": 294,
+        "saida": 77,
+        "segundos": 1.839
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeT4IAx96qaZnMGsPHOJawMdztH",
+        "entrada": 1263,
+        "saida": 77,
+        "segundos": 1.531
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeWNssnm7GmB62FdJrWSry6Pi2H",
+        "entrada": 1057,
+        "saida": 186,
+        "segundos": 2.186
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-EjqeYwzgBHyOiG7ZJeAtFcjSjAdp2",
+        "entrada": 283,
+        "saida": 110,
+        "segundos": 2.167
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "modelo": "gpt-5.6-luna",
+        "status": 200,
+        "id": "chatcmpl-Ejqebz26QCuugWBfRXiVNG7zUmEoN",
+        "entrada": 1366,
+        "saida": 100,
+        "segundos": 1.587
+      }
+    ]
+  }
+}

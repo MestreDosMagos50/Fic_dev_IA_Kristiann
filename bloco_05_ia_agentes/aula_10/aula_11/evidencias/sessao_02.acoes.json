@@ -1,0 +1,9 @@
+{
+  "pedido": "Prepare uma minuta de resposta ao cidadão sobre o andamento do protocolo PROT-2026-0381.",
+  "esperado": "Carregar a skill, consultar o protocolo, ler o manual e gravar uma minuta.",
+  "codigo_saida": 124,
+  "concluida": false,
+  "acoes": [],
+  "erros_eventos": [],
+  "resposta": []
+}

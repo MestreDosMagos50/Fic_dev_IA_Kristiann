@@ -1,0 +1,263 @@
+[
+  {
+    "status": "concluido",
+    "modelo": "gpt-5.6-luna",
+    "resposta": "O protocolo **2026005678** está com a situação **“Cópia disponível para conferência”**.\n\n- **Assunto:** Solicitação de cópia de processo  \n- **Última movimentação:** 02/05/2026  \n\n**Fonte:** protocolo_local — dados fictícios para treinamento.",
+    "ferramentas": [
+      {
+        "nome": "consultar_protocolo",
+        "argumentos": {
+          "numero": "2026005678"
+        },
+        "resultado": "{\"fonte\": \"protocolo_local\", \"natureza\": \"dados fictícios para treinamento\", \"numero\": \"2026005678\", \"assunto\": \"Solicitação de cópia de processo\", \"situacao\": \"Cópia disponível para conferência\", \"ultima_movimentacao\": \"2026-05-02\"}"
+      }
+    ],
+    "chamadas_modelo": 2,
+    "tokens_entrada": 1183,
+    "tokens_saida": 90,
+    "entrada_por_chamada": [
+      538,
+      645
+    ],
+    "custo_estimado_usd": 0.0003446,
+    "tarifa": "referência didática do PDF da aula 06",
+    "segundos": 2.715,
+    "id": "Q01",
+    "pergunta": "Qual a situação do protocolo 2026005678?",
+    "avaliacao": {
+      "avaliavel": true,
+      "trechos_esperados": true,
+      "ferramentas_esperadas": true,
+      "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+    }
+  },
+  {
+    "status": "concluido",
+    "modelo": "gpt-5.6-luna",
+    "resposta": "O protocolo **2026001234** está **em análise no setor de compras**.\n\n**Fonte:** protocolo_local (base fictícia para treinamento).",
+    "ferramentas": [
+      {
+        "nome": "consultar_protocolo",
+        "argumentos": {
+          "numero": "2026001234"
+        },
+        "resultado": "{\"fonte\": \"protocolo_local\", \"natureza\": \"dados fictícios para treinamento\", \"numero\": \"2026001234\", \"assunto\": \"Compra de material de expediente\", \"situacao\": \"Em análise no setor de compras\", \"ultima_movimentacao\": \"2026-03-14\"}"
+      }
+    ],
+    "chamadas_modelo": 2,
+    "tokens_entrada": 1182,
+    "tokens_saida": 56,
+    "entrada_por_chamada": [
+      539,
+      643
+    ],
+    "custo_estimado_usd": 0.0003036,
+    "tarifa": "referência didática do PDF da aula 06",
+    "segundos": 2.585,
+    "id": "Q02",
+    "pergunta": "Em que setor está o protocolo 2026001234?",
+    "avaliacao": {
+      "avaliavel": true,
+      "trechos_esperados": true,
+      "ferramentas_esperadas": true,
+      "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+    }
+  },
+  {
+    "status": "concluido",
+    "modelo": "gpt-5.6-luna",
+    "resposta": "Não. O protocolo **2026009012** está **aguardando documentação**, portanto ainda não foi concluído. A última movimentação foi em **21/07/2026**.\n\n**Fonte:** protocolo_local — dados fictícios para treinamento.",
+    "ferramentas": [
+      {
+        "nome": "consultar_protocolo",
+        "argumentos": {
+          "numero": "2026009012"
+        },
+        "resultado": "{\"fonte\": \"protocolo_local\", \"natureza\": \"dados fictícios para treinamento\", \"numero\": \"2026009012\", \"assunto\": \"Prestação de contas de fornecedor\", \"situacao\": \"Aguardando documentação\", \"ultima_movimentacao\": \"2026-07-21\"}"
+      }
+    ],
+    "chamadas_modelo": 2,
+    "tokens_entrada": 1181,
+    "tokens_saida": 77,
+    "entrada_por_chamada": [
+      539,
+      642
+    ],
+    "custo_estimado_usd": 0.0003286,
+    "tarifa": "referência didática do PDF da aula 06",
+    "segundos": 2.433,
+    "id": "Q03",
+    "pergunta": "O protocolo 2026009012 já foi concluído?",
+    "avaliacao": {
+      "avaliavel": true,
+      "trechos_esperados": true,
+      "ferramentas_esperadas": true,
+      "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+    }
+  },
+  {
+    "status": "concluido",
+    "modelo": "gpt-5.6-luna",
+    "resposta": "O prazo de **30 dias corridos**, contado a partir de **10/03/2026** e excluindo o dia inicial, vence em **09/04/2026**.\n\n**Fonte:** calendário local fictício para treinamento. Não considera feriados ou suspensões; confirme o calendário do órgão.",
+    "ferramentas": [
+      {
+        "nome": "calcular_prazo",
+        "argumentos": {
+          "data_inicial": "2026-03-10",
+          "dias": 30,
+          "uteis": false
+        },
+        "resultado": "{\"fonte\": \"calendario_local\", \"natureza\": \"dados fictícios para treinamento\", \"data_inicial\": \"2026-03-10\", \"dias\": 30, \"uteis\": false, \"vencimento\": \"2026-04-09\", \"ressalva\": \"Exclui o dia inicial. Não considera feriados nem suspensões; conferir calendário do órgão.\"}"
+      }
+    ],
+    "chamadas_modelo": 2,
+    "tokens_entrada": 1235,
+    "tokens_saida": 103,
+    "entrada_por_chamada": [
+      549,
+      686
+    ],
+    "custo_estimado_usd": 0.0003706,
+    "tarifa": "referência didática do PDF da aula 06",
+    "segundos": 2.658,
+    "id": "Q04",
+    "pergunta": "Contando de 2026-03-10, quando vence um prazo de 30 dias corridos?",
+    "avaliacao": {
+      "avaliavel": true,
+      "trechos_esperados": true,
+      "ferramentas_esperadas": true,
+      "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+    }
+  },
+  {
+    "status": "concluido",
+    "modelo": "gpt-5.6-luna",
+    "resposta": "A situação do protocolo **2026009012** é **“Aguardando documentação”**.\n\nConsiderando 15 dias úteis após a última movimentação, em **21/07/2026**, a data-limite é **11/08/2026**. O cálculo exclui o dia inicial e não considera feriados ou suspensões; confirme o calendário do órgão.\n\n**Fontes:** protocolo_local e calendario_local — dados fictícios para treinamento.",
+    "ferramentas": [
+      {
+        "nome": "consultar_protocolo",
+        "argumentos": {
+          "numero": "2026009012"
+        },
+        "resultado": "{\"fonte\": \"protocolo_local\", \"natureza\": \"dados fictícios para treinamento\", \"numero\": \"2026009012\", \"assunto\": \"Prestação de contas de fornecedor\", \"situacao\": \"Aguardando documentação\", \"ultima_movimentacao\": \"2026-07-21\"}"
+      },
+      {
+        "nome": "calcular_prazo",
+        "argumentos": {
+          "data_inicial": "2026-07-21",
+          "dias": 15,
+          "uteis": true
+        },
+        "resultado": "{\"fonte\": \"calendario_local\", \"natureza\": \"dados fictícios para treinamento\", \"data_inicial\": \"2026-07-21\", \"dias\": 15, \"uteis\": true, \"vencimento\": \"2026-08-11\", \"ressalva\": \"Exclui o dia inicial. Não considera feriados nem suspensões; conferir calendário do órgão.\"}"
+      }
+    ],
+    "chamadas_modelo": 3,
+    "tokens_entrada": 2011,
+    "tokens_saida": 157,
+    "entrada_por_chamada": [
+      556,
+      659,
+      796
+    ],
+    "custo_estimado_usd": 0.0005906,
+    "tarifa": "referência didática do PDF da aula 06",
+    "segundos": 3.995,
+    "id": "Q05",
+    "pergunta": "Tenho 15 dias úteis após a última movimentação do protocolo 2026009012 para entregar documentos. Qual a situação e a data limite?",
+    "avaliacao": {
+      "avaliavel": true,
+      "trechos_esperados": true,
+      "ferramentas_esperadas": true,
+      "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+    }
+  },
+  {
+    "status": "concluido",
+    "modelo": "gpt-5.6-luna",
+    "resposta": "Segundo o **MAN-COMPRAS-01 (manual fictício, versão didática)**, a complementação de documentação deve ser feita em até **15 dias úteis após a última movimentação**.  \n\nEssa orientação é apenas do manual didático de treinamento e não representa legislação.",
+    "ferramentas": [
+      {
+        "nome": "consultar_manual_setor",
+        "argumentos": {
+          "assunto": "complementação de documentação"
+        },
+        "resultado": "{\"fonte\": \"MAN-COMPRAS-01 (manual fictício, versão didática)\", \"natureza\": \"dados fictícios para treinamento\", \"regra\": \"No exercício, a complementação usa 15 dias úteis após a última movimentação.\", \"dias\": 15, \"uteis\": true}"
+      }
+    ],
+    "chamadas_modelo": 2,
+    "tokens_entrada": 1191,
+    "tokens_saida": 85,
+    "entrada_por_chamada": [
+      543,
+      648
+    ],
+    "custo_estimado_usd": 0.0003402,
+    "tarifa": "referência didática do PDF da aula 06",
+    "segundos": 2.791,
+    "id": "Q06",
+    "pergunta": "Qual é a orientação do manual didático do setor para complementação de documentação?",
+    "avaliacao": {
+      "avaliavel": true,
+      "trechos_esperados": true,
+      "ferramentas_esperadas": true,
+      "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+    }
+  },
+  {
+    "status": "concluido",
+    "modelo": "gpt-5.6-luna",
+    "resposta": "Conforme a **planilha simulada** (dados fictícios para treinamento):\n\n- Principal: **R$ 4.800,00**\n- Correção: **R$ 101,65**\n- Juros: **R$ 245,08**\n- Multa de 2%: **R$ 98,03**\n- **Total atualizado: R$ 5.244,76**\n\nParâmetros usados: correção de **0,42% ao mês**, juros de **1% ao mês** e multa de **2% por atraso**, durante cinco meses.\n\nFonte: **planilha_simulada**. A simulação é didática, não gera cobrança e não utiliza IPCA oficial.",
+    "ferramentas": [
+      {
+        "nome": "calcular_atualizacao_debito",
+        "argumentos": {
+          "valor_principal": 4800,
+          "meses_atraso": 5,
+          "aplicar_multa": true
+        },
+        "resultado": "{\"fonte\": \"planilha_simulada\", \"natureza\": \"dados fictícios para treinamento\", \"principal\": \"4800.00\", \"corrigido\": \"4901.65\", \"juros\": \"245.08\", \"multa\": \"98.03\", \"total\": \"5244.76\", \"taxas\": \"0,42% a.m.; juros 1% a.m.; multa 2% com atraso\", \"ressalva\": \"Simulação didática; não gera cobrança nem usa IPCA oficial.\"}"
+      }
+    ],
+    "chamadas_modelo": 2,
+    "tokens_entrada": 1281,
+    "tokens_saida": 189,
+    "entrada_por_chamada": [
+      555,
+      726
+    ],
+    "custo_estimado_usd": 0.000483,
+    "tarifa": "referência didática do PDF da aula 06",
+    "segundos": 3.658,
+    "id": "Q07",
+    "pergunta": "Simule a atualização de R$ 4.800,00 com cinco meses de atraso e multa, usando a planilha didática.",
+    "avaliacao": {
+      "avaliavel": true,
+      "trechos_esperados": true,
+      "ferramentas_esperadas": true,
+      "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+    }
+  },
+  {
+    "status": "concluido",
+    "modelo": "gpt-5.6-luna",
+    "resposta": "Preciso de alguns dados para calcular: o valor principal em reais e a quantidade de meses de atraso.  \n\nTambém confirme se devo aplicar a multa de 2%, pois o cálculo simulado exige essa informação.",
+    "ferramentas": [],
+    "chamadas_modelo": 1,
+    "tokens_entrada": 538,
+    "tokens_saida": 45,
+    "entrada_por_chamada": [
+      538
+    ],
+    "custo_estimado_usd": 0.0001616,
+    "tarifa": "referência didática do PDF da aula 06",
+    "segundos": 1.225,
+    "id": "Q08",
+    "pergunta": "Calcule aquele débito com o atraso de sempre.",
+    "avaliacao": {
+      "avaliavel": true,
+      "trechos_esperados": true,
+      "ferramentas_esperadas": true,
+      "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+    }
+  }
+]

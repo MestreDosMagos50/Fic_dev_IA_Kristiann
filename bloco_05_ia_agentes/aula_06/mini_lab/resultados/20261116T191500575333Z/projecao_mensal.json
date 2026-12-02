@@ -1,0 +1,8 @@
+{
+  "volume_diario_hipotetico": 200,
+  "dias_mes_hipoteticos": 22,
+  "amostras_validas": 8,
+  "custo_medio_usd": 0.00036535,
+  "custo_mensal_estimado_usd": 1.6075400000000002,
+  "ressalva": "Projeção apenas das execuções concluídas com consumo e tarifa conhecidos; não inclui falhas nem tributos."
+}

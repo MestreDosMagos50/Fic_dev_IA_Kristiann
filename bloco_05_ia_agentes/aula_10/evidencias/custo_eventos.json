@@ -1,0 +1,332 @@
+{
+  "observacao": "Estimativas do OpenCode, sem conferência com fatura. Inclui tentativas iniciadas na pasta pessoal; stats --project filtra o projeto. Eventos deduplicados por id.",
+  "total_usd": 0.19120067,
+  "por_arquivo_usd": {
+    "build_final.txt": 0.01273833,
+    "build_opencode.txt": 0.0542842,
+    "init_continuacao.txt": 0.00346852,
+    "init_opencode.txt": 0.00774247,
+    "plano_final.txt": 0.002168,
+    "plano_opencode.txt": 0.0438716,
+    "regras.txt": 0.0296876,
+    "regras_final.txt": 0.00191915,
+    "regras_reteste.txt": 0.0353208
+  },
+  "etapas": {
+    "prt_20ec27a31001XipaQ2SmzVhmcP": {
+      "sessao": "ses_df13da04bffeH2scSJpSP3obk9",
+      "custo": 0.00198295,
+      "tokens": {
+        "total": 7218,
+        "input": 3,
+        "output": 145,
+        "reasoning": 43,
+        "cache": {
+          "write": 7027,
+          "read": 0
+        }
+      },
+      "arquivo": "build_final.txt"
+    },
+    "prt_20ec2825e0011EoGzDo6Fc0UbP": {
+      "sessao": "ses_df13da04bffeH2scSJpSP3obk9",
+      "custo": 0.00041504,
+      "tokens": {
+        "total": 7510,
+        "input": 3,
+        "output": 162,
+        "reasoning": 0,
+        "cache": {
+          "write": 318,
+          "read": 7027
+        }
+      },
+      "arquivo": "build_final.txt"
+    },
+    "prt_20ec2b119001Fw645iTIZzlS06": {
+      "sessao": "ses_df13da04bffeH2scSJpSP3obk9",
+      "custo": 0.0031881,
+      "tokens": {
+        "total": 15243,
+        "input": 3,
+        "output": 165,
+        "reasoning": 958,
+        "cache": {
+          "write": 6772,
+          "read": 7345
+        }
+      },
+      "arquivo": "build_final.txt"
+    },
+    "prt_20ec2edf800179XYKqZdu5501L": {
+      "sessao": "ses_df13da04bffeH2scSJpSP3obk9",
+      "custo": 0.00348459,
+      "tokens": {
+        "total": 17780,
+        "input": 3,
+        "output": 2407,
+        "reasoning": 0,
+        "cache": {
+          "write": 1253,
+          "read": 14117
+        }
+      },
+      "arquivo": "build_final.txt"
+    },
+    "prt_20ec305d8001iyx6ELglt1c456": {
+      "sessao": "ses_df13da04bffeH2scSJpSP3obk9",
+      "custo": 0.0015004,
+      "tokens": {
+        "total": 18292,
+        "input": 3,
+        "output": 152,
+        "reasoning": 335,
+        "cache": {
+          "write": 2432,
+          "read": 15370
+        }
+      },
+      "arquivo": "build_final.txt"
+    },
+    "prt_20ec3168c001y4XY0OgBlcmSVB": {
+      "sessao": "ses_df13da04bffeH2scSJpSP3obk9",
+      "custo": 0.00150519,
+      "tokens": {
+        "total": 21035,
+        "input": 3,
+        "output": 97,
+        "reasoning": 262,
+        "cache": {
+          "write": 2871,
+          "read": 17802
+        }
+      },
+      "arquivo": "build_final.txt"
+    },
+    "prt_20ec3205f001fb3aTCtcotFIMH": {
+      "sessao": "ses_df13da04bffeH2scSJpSP3obk9",
+      "custo": 0.00066206,
+      "tokens": {
+        "total": 21269,
+        "input": 3,
+        "output": 105,
+        "reasoning": 0,
+        "cache": {
+          "write": 488,
+          "read": 20673
+        }
+      },
+      "arquivo": "build_final.txt"
+    },
+    "prt_20ebe3da6001cf33gvIku2NitB": {
+      "sessao": "ses_df141e7cfffe2nHzcokrBTRxEL",
+      "custo": 0.0363965,
+      "tokens": {
+        "total": 24008,
+        "input": 4499,
+        "output": 446,
+        "reasoning": 328,
+        "cache": {
+          "write": 6245,
+          "read": 12490
+        }
+      },
+      "arquivo": "build_opencode.txt"
+    },
+    "prt_20ebe5b4f001TKP8i4vnT71u8F": {
+      "sessao": "ses_df141e7cfffe2nHzcokrBTRxEL",
+      "custo": 0.0178877,
+      "tokens": {
+        "total": 25158,
+        "input": 1588,
+        "output": 367,
+        "reasoning": 406,
+        "cache": {
+          "write": 381,
+          "read": 22416
+        }
+      },
+      "arquivo": "build_opencode.txt"
+    },
+    "prt_20ec76380001LSsC5QR0i4A5W3": {
+      "sessao": "ses_df1399d8dffe8vdrVVNBnAVKpw",
+      "custo": 0.00197245,
+      "tokens": {
+        "total": 24678,
+        "input": 3,
+        "output": 911,
+        "reasoning": 98,
+        "cache": {
+          "write": 1251,
+          "read": 22415
+        }
+      },
+      "arquivo": "init_continuacao.txt"
+    },
+    "prt_20ec76aa7001o3MNjKe2D2Hxyd": {
+      "sessao": "ses_df1399d8dffe8vdrVVNBnAVKpw",
+      "custo": 0.00088607,
+      "tokens": {
+        "total": 24835,
+        "input": 3,
+        "output": 91,
+        "reasoning": 36,
+        "cache": {
+          "write": 1039,
+          "read": 23666
+        }
+      },
+      "arquivo": "init_continuacao.txt"
+    },
+    "prt_20ec770ea001KJ7psGtj1LgoLO": {
+      "sessao": "ses_df1399d8dffe8vdrVVNBnAVKpw",
+      "custo": 0.00061,
+      "tokens": {
+        "total": 25002,
+        "input": 3,
+        "output": 44,
+        "reasoning": 0,
+        "cache": {
+          "write": 250,
+          "read": 24705
+        }
+      },
+      "arquivo": "init_continuacao.txt"
+    },
+    "prt_20ec67091001ucWduatZsVgVrP": {
+      "sessao": "ses_df1399d8dffe8vdrVVNBnAVKpw",
+      "custo": 0.002066,
+      "tokens": {
+        "total": 7649,
+        "input": 3,
+        "output": 135,
+        "reasoning": 27,
+        "cache": {
+          "write": 7484,
+          "read": 0
+        }
+      },
+      "arquivo": "init_opencode.txt"
+    },
+    "prt_20ec678c5001Ln7doeY4BXvoBS": {
+      "sessao": "ses_df1399d8dffe8vdrVVNBnAVKpw",
+      "custo": 0.00040058,
+      "tokens": {
+        "total": 7922,
+        "input": 3,
+        "output": 149,
+        "reasoning": 0,
+        "cache": {
+          "write": 286,
+          "read": 7484
+        }
+      },
+      "arquivo": "init_opencode.txt"
+    },
+    "prt_20ec6888d001JpC7xXkWGv5ibG": {
+      "sessao": "ses_df1399d8dffe8vdrVVNBnAVKpw",
+      "custo": 0.0012218,
+      "tokens": {
+        "total": 10159,
+        "input": 3,
+        "output": 459,
+        "reasoning": 35,
+        "cache": {
+          "write": 1892,
+          "read": 7770
+        }
+      },
+      "arquivo": "init_opencode.txt"
+    },
+    "prt_20ec69d2b001zpjMtr4tLoGnnj": {
+      "sessao": "ses_df1399d8dffe8vdrVVNBnAVKpw",
+      "custo": 0.00405409,
+      "tokens": {
+        "total": 22978,
+        "input": 3,
+        "output": 428,
+        "reasoning": 132,
+        "cache": {
+          "write": 12753,
+          "read": 9662
+        }
+      },
+      "arquivo": "init_opencode.txt"
+    },
+    "prt_20ec787c60016SOCe0EEs6LBQk": {
+      "sessao": "ses_df1388c27ffeF9z0xGpMRKRtEF",
+      "custo": 0.002168,
+      "tokens": {
+        "total": 7202,
+        "input": 3,
+        "output": 185,
+        "reasoning": 202,
+        "cache": {
+          "write": 6812,
+          "read": 0
+        }
+      },
+      "arquivo": "plano_final.txt"
+    },
+    "prt_20ebd7158001QoD7if7kc9CoMs": {
+      "sessao": "ses_df142d8d5ffee4itZ6r6zqp6jm",
+      "custo": 0.0438716,
+      "tokens": {
+        "total": 25626,
+        "input": 11463,
+        "output": 833,
+        "reasoning": 702,
+        "cache": {
+          "write": 0,
+          "read": 12628
+        }
+      },
+      "arquivo": "plano_opencode.txt"
+    },
+    "prt_20ebd242e001ZntPrRgtJ6JoTE": {
+      "sessao": "ses_df14304baffeSfwIfQn57nf4fu",
+      "custo": 0.0296876,
+      "tokens": {
+        "total": 22327,
+        "input": 9843,
+        "output": 222,
+        "reasoning": 414,
+        "cache": {
+          "write": 0,
+          "read": 11848
+        }
+      },
+      "arquivo": "regras.txt"
+    },
+    "prt_20ec25caf001C1PNgFgBO44pLP": {
+      "sessao": "ses_df13db2d8ffeCmhxxX64JOs98U",
+      "custo": 0.00191915,
+      "tokens": {
+        "total": 6959,
+        "input": 3,
+        "output": 51,
+        "reasoning": 138,
+        "cache": {
+          "write": 6767,
+          "read": 0
+        }
+      },
+      "arquivo": "regras_final.txt"
+    },
+    "prt_20ebe97270015KsOVMZ4qmnsyZ": {
+      "sessao": "ses_df141a1c0ffedm1aWGZqJ4IYb6",
+      "custo": 0.0353208,
+      "tokens": {
+        "total": 22864,
+        "input": 9917,
+        "output": 140,
+        "reasoning": 953,
+        "cache": {
+          "write": 0,
+          "read": 11854
+        }
+      },
+      "arquivo": "regras_reteste.txt"
+    }
+  }
+}

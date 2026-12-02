@@ -1,0 +1,9 @@
+{
+  "linhas_AGENTS": 8,
+  "skill_descoberta": "resposta-ao-cidadao",
+  "regra_edit_dados_relativa": "deny",
+  "regra_edit_dados_absoluta": "deny",
+  "testes_regras_aprovados": 8,
+  "chave_copiada_para_projeto": false,
+  "transporte_mcp_validado": false
+}

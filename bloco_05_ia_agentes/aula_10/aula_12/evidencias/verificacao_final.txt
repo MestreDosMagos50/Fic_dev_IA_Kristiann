@@ -1,0 +1,19 @@
+test_agente_cache_raciocinio_e_contexto (test_minilab.Medicao.test_agente_cache_raciocinio_e_contexto) ... ok
+test_delegacoes_e_sessao_reutilizada_nao_duplica_consumo (test_minilab.Medicao.test_delegacoes_e_sessao_reutilizada_nao_duplica_consumo) ... ok
+test_exportacao_filha_ausente_invalida_total (test_minilab.Medicao.test_exportacao_filha_ausente_invalida_total) ... ok
+test_sem_uso_e_modelo_desconhecido_nao_viram_gratis (test_minilab.Medicao.test_sem_uso_e_modelo_desconhecido_nao_viram_gratis) ... ok
+test_argumentos_invalidos (test_minilab.Prazos.test_argumentos_invalidos) ... ok
+test_limites_de_urgencia (test_minilab.Prazos.test_limites_de_urgencia) ... ok
+test_quatro_vencimentos_incluindo_feriados (test_minilab.Prazos.test_quatro_vencimentos_incluindo_feriados) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+{
+  "valido": true,
+  "minutas": 4,
+  "erros": [],
+  "limite": "Checagem local não certifica LGPD, envio, autoria nem execução de subagentes."
+}
+Conferências locais concluídas. Para executar as rodadas com API: bash executar.sh --experimento

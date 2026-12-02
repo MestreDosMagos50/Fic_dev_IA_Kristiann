@@ -1,0 +1,16 @@
+=== EXPERIMENTO DO ITEM 9: ADULTERAÇÃO DE INDICADORES.JSON ===
+
+Indicadores íntegros: 53 valores autorizados -> 0 suspeitos.
+Modificação realizada: Removida a chave "requerem_resposta" (n=36, 51.4%) e percentual negativo (40.0%).
+Indicadores adulterados: 51 valores autorizados.
+
+Números reprovados pela guarda numérica no relatório:
+['36', '51,4']
+
+Comportamento da Guarda:
+A guarda bloqueia a publicação automática e impõe o cabeçalho de reprovação:
+> **REPROVADO NA CONFERÊNCIA AUTOMÁTICA.** Os valores ['40,0', '36', '51,4'] não foram localizados nos indicadores.
+Revisão humana obrigatória antes de qualquer uso.
+
+Este teste demonstra que qualquer alteração ou omissão na base matemática calculada é
+imediatamente barrada na fronteira entre a etapa de dados e a etapa de texto.

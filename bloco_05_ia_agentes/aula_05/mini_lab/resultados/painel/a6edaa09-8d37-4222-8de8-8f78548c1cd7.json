@@ -1,0 +1,62 @@
+{
+  "criado_em": "2026-11-13T19:08:49.860365+00:00",
+  "atualizado_em": "2026-11-13T19:09:30.490735+00:00",
+  "estado": {
+    "motor": "didatico",
+    "caso_id": "M4",
+    "texto": "Solicito a íntegra do relatório interno de apuração sobre a execução do contrato de digitalização. Há decisão formal de restrição temporária registrada no acervo, que exige revisão e assinatura da autoridade antes de responder.",
+    "documento": {
+      "publicavel": false,
+      "contem_dados_pessoais": false,
+      "restricao_formal": true
+    },
+    "protocolo": "DOC-a6edaa09",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "restrita",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "restrita",
+    "resposta": "DOC-a6edaa09 — MINUTA DIDÁTICA. O pedido será submetido à autoridade para conferência da restrição informada e de sua fundamentação. A restrição é temporária e o acesso poderá ser reavaliado. Orientação de revisão: Primeira minuta. Nenhuma resposta foi enviada.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "pendente",
+    "status": "aprovada_localmente",
+    "revisoes": 0,
+    "pareceres": [
+      {
+        "output": "DOC-a6edaa09 — MINUTA DIDÁTICA. O pedido será submetido à autoridade para conferência da restrição informada e de sua fundamentação. A restrição é temporária e o acesso poderá ser reavaliado. Orientação de revisão: Primeira minuta. Nenhuma resposta foi enviada.",
+        "feedback": "aprovada: Aprovo a minuta apresentada neste laboratório.",
+        "outcome": "aprovada",
+        "timestamp": "2026-11-13T15:09:30.456679",
+        "method_name": "redigir_restricao",
+        "metadata": {},
+        "origem": "pendente"
+      }
+    ],
+    "usos_equipe": [
+      {
+        "motor": "didatico",
+        "equipe_executada": false,
+        "successful_requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      }
+    ],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:restrita",
+      "redigir_restricao",
+      "confirmar_aprovacao",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "a6edaa09-8d37-4222-8de8-8f78548c1cd7"
+  },
+  "pendente": false,
+  "sqlite_conferido": true,
+  "historico_completo": true,
+  "requisicoes": [],
+  "chamadas_http": 0,
+  "modelo_real": false
+}

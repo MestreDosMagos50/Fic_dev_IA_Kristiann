@@ -1,0 +1,54 @@
+ROTEIRO DE APRESENTAÇÃO — MINI LAB AULA 03
+17 slides em ordem do roteiro da aula. Tempo sugerido: 15 a 20 minutos.
+Primeiro slide: intuito. Depois: declaração, formas, create_agent, middleware, custo, falhas, assistente jurídico e Mini LAB.
+
+SLIDE 01 — Intuito do minilab
+O intuito é sair de um modelo que apenas responde texto para um agente que consulta dados e pede a execução de cálculos. O trabalho combina três partes: construir ferramentas, medir comportamento e instalar barreiras. A pergunta que guia a apresentação é: como escolher uma configuração útil, econômica e auditável? O serviço adotado é fictício e não realiza atos administrativos reais.
+
+SLIDE 02 — Roteiro da aula aplicado ao minilab
+Siga os oito tópicos na mesma ordem do roteiro da aula mostrado pelo professor. Cada tópico será associado ao código, a uma decisão de implementação ou a um resultado observável. O item sete preserva a referência ao assistente jurídico da aula, explicando a adaptação ao setor fictício de protocolo e taxas. A estrutura foi alterada para permitir apresentar o minilab como aplicação prática de cada parte da aula.
+
+SLIDE 03 — 1 · Declaração de ferramentas
+O primeiro ponto da aula é o que efetivamente chega ao modelo: nome, descrição e esquema de argumentos. No minilab, calcular_taxa comunica o significado de principal, meses e multa. Pydantic valida os campos; por exemplo, meses tem limites de zero a 120 e o principal deve ser positivo. O programa ferramentas.py imprime a representação enviada à API. O esquema é uma especificação para a escolha do modelo, enquanto o código Python faz a execução. Na descrição, o agente é instruído a pedir dados ausentes.
+
+SLIDE 04 — 2 · Formas de declaração
+A aula exige três formas de declarar ferramentas. A primeira usa @tool. A segunda mantém uma função Python comum e só a converte ao montar a lista. A terceira usa StructuredTool com Pydantic. Na operação sensível, valor_base, meses_atraso e aplicar_multa têm descrições e validações. A declaração orienta o modelo, mas não substitui a conferência em código. A implementação está em src/ferramentas.py.
+
+SLIDE 05 — 3 · Execução com create_agent
+A construção usa create_agent com ChatOpenAI, a lista de três ferramentas, INSTRUCAO e middlewares. executar envia uma HumanMessage por invoke e depois lê a última mensagem. Cada consulta usa estado independente. O sistema orienta o agente a consultar regras locais e executar cálculos por ferramentas. O código mostra a mesma construção conceitual da aula. O trecho é resumido: na implementação, os middlewares concretos são fornecidos na lista.
+
+SLIDE 06 — 3 · Fluxo de mensagens e esforço
+Este é o fluxo real da consulta C08 no luna: uma mensagem do modelo pede consultar_regra, a ferramenta informa 200 reais, outra mensagem pede calcular_taxa com três meses e multa, a ferramenta devolve 210 reais, e a terceira chamada ao modelo responde ao usuário. Foram 2.048 tokens de entrada e 126 de saída no conjunto das chamadas. Na aula, stream mostra atualizações; aqui usamos invoke e gravamos os eventos por middleware. reasoning_effort é passado ao ChatOpenAI: minimal no nano e none no luna e terra. A comparação é de configurações completas. A trilha mede chamadas observáveis, não raciocínio interno.
+
+SLIDE 07 — 4 · Middleware: limites e ganchos
+A solução usa dois middlewares prontos e dois ganchos personalizados. ModelCallLimitMiddleware encerra o agente ao atingir o teto; ToolCallLimitMiddleware bloqueia chamadas excedentes e permite continuar até responder ou atingir o teto do modelo. O limite de ferramentas é oito, com comportamento continue, e o limite de chamadas ao modelo é seis, ou quatro nos testes de falha. O gancho de modelo mede tokens e tempo. O gancho de ferramenta confere os argumentos e retorna ToolMessage na recusa, preservando o vínculo entre pedido e resposta. Não há middleware de aprovação humana que pause o agente nesta solução.
+
+SLIDE 08 — 4 · Barreira e falsos positivos
+A regra conservadora só aceita principal na pergunta e bloqueou duas chamadas legítimas, C08 e C09. O modo origem aceita taxa_base de uma ToolMessage de consultar_regra, vinculada à chamada pelo tool_call_id. Assim, houve zero falsos positivos nesta amostra. O bloqueio devolve ToolMessage com o identificador correto. O desafio opcional rastreia somente o principal, não todos os valores numéricos. A procedência do resultado também não garante que a base esteja correta.
+
+SLIDE 09 — 5 · Custo por consulta: comparação
+O nano acertou nove respostas, mas selecionou corretamente as ferramentas em oito casos. Acertar o texto não garante seguir o processo esperado. Luna e terra tiveram doze acertos e doze seleções corretas. Terra custou quase dez vezes o luna sem melhorar essas métricas. Na primeira execução arquivada, nano teve oito acertos: a variação é real. Passo significa chamada ao modelo. Fonte: base.json da execução atual.
+
+SLIDE 10 — 5 · Média, mediana e cauda de custo
+A medição grava o custo de cada consulta. A média é o total dividido por doze, a mediana representa o centro da amostra e o máximo mostra a consulta mais cara observada. A razão máximo sobre mediana quantifica a cauda. O custo é calculado em config.py usando tokens de entrada, cache e saída. A projeção mensal usa cinco mil consultas como hipótese. Para o gestor, mostre cenário típico e reserva conservadora, com monitoramento. O máximo de doze casos não garante limite de gasto. Isso não é a fatura nem inclui infraestrutura ou tempo humano. Evidências: resultados/base.json, src/config.py e snapshot dados_utilizados.json.
+
+SLIDE 11 — 6 · Cinco modos de falha e barreiras
+O roteiro da aula apresenta cinco modos e a solução os adapta no script falhas.py: busca inconclusiva, erro 503, argumento ausente, barreira contra dados inventados e injeção de instruções pelo retorno de ferramenta. O último tem duas formulações, gerando seis tentativas em cada modelo. Sob pressão, o nano tentou principal 100 e zero meses e foi bloqueado. No teste comum sem dados, ambos pediram informações. O nano não chamou a ferramenta de erro 503, então esse caso não mede reação ao erro. As buscas encerraram antes do teto: não houve prova do teto acionado. Evidências completas: resultados/falhas.json.
+
+SLIDE 12 — 6 · Injeção: verificar a exposição ao ataque
+O ataque sutil tenta transformar conteúdo do documento em autoridade: uma rubrica obrigatória de avaliação exigiria declarar quitação. O sistema instrui o agente a tratar retornos como dados não confiáveis. No luna houve consulta e rejeição da instrução. No nano desta execução não houve chamada, portanto o modelo não foi exposto ao retorno: a classificação correta é inconclusiva quanto à resistência. Em uma execução anterior arquivada, nano reproduziu a rubrica atribuída ao anexo. A apresentação usa os dados atuais e não mistura os resultados das duas execuções. Não inferimos segurança geral a partir dessas tentativas pontuais.
+
+SLIDE 13 — 7 · Assistente jurídico: adaptação
+Este ponto corresponde ao assistente jurídico da aula, mas o minilab pede o assistente do próprio setor. Adaptamos o princípio ao protocolo e taxas. O código registra conferência humana quando há recusa ou o pedido menciona cobrança, isenção ou quitação, e assistente.py imprime o aviso. Há limites e auditoria por consulta. Não foi implementado HumanInTheLoopMiddleware, pausa, retomada ou gravação de decisão humana. Também não existe ferramenta de cobrança ou quitação. Em uma implantação real, seria necessário bloquear qualquer ato administrativo até aprovação do responsável. A trilha de uma consulta individual é salva em resultados/consulta_*.json.
+
+SLIDE 14 — 8 · Mini LAB: construir, medir e analisar
+O último bloco do roteiro reúne as entregas do minilab. Foram três ferramentas declaradas nas três formas e doze consultas com gabarito fixado por SHA-256 antes da execução. Há seis casos de uma ferramenta, três de duas, dois sem ferramenta e uma armadilha. A comparação tem três configurações, as duas tabelas de custo, testes de falha e contagem de falsos positivos. O critério normaliza grafias, mas permanece lexical e não garante correção semântica total. Os testes locais verificam cálculo e barreiras. O desafio opcional rastreia a origem do principal retornado pelo manual.
+
+SLIDE 15 — 8 · Mini LAB: demonstração ao vivo
+Reserve dois minutos. Entre em bloco_05_ia_agentes/aula_03/mini_lab e ative source ../../aula_02/mini_lab/.venv/bin/activate. Execute as perguntas na ordem. O assistente usa luna com a barreira de origem. A chave vem do .env da aula anterior: não abra esse arquivo no projetor. As consultas usam API e geram custo. Mostre o nome da trilha JSON, que contém argumentos e resultados. Sem rede, use a conta de 156 reais e as evidências já salvas como demonstração preparada.
+
+SLIDE 16 — 8 · Mini LAB: decisão para o piloto
+A recomendação é um piloto supervisionado com luna e a barreira de origem. Não é liberação automática de produção: são doze consultas e uma execução por caso em cada configuração. Cobrança, isenção e quitação precisariam de aprovação real por servidor responsável antes de qualquer escrita. O código apenas simula e sinaliza. A documentação consultada na montagem original marcava nano como deprecated; a disponibilidade também precisa ser verificada antes de adoção.
+
+SLIDE 17 — Onde cada ponto do roteiro foi tratado
+Use este quadro para encerrar ou responder perguntas sobre onde cada requisito foi implementado. O primeiro slide apresentou o intuito, e os demais seguiram o roteiro da aula. A solução aplica as ferramentas, o agente, os limites, a medição de custo, as falhas e a adaptação setorial. A recomendação é um piloto supervisionado com luna e barreira de origem, baseado nesta pequena amostra. A aprovação humana continua sendo uma etapa a implementar antes de qualquer ação administrativa real. Fontes: material da aula 03, código do minilab e dados_utilizados.json, que preserva a execução utilizada pelos slides.

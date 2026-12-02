@@ -1,0 +1,147 @@
+[
+  {
+    "arquivo": "empenho_01_valido.txt",
+    "numero_empenho": "2026NE00142",
+    "data_emissao": "14/03/2026",
+    "credor_nome": "PAPELARIA E DISTRIBUIDORA MATOGROSSENSE LTDA",
+    "credor_cnpj": "14.892.341/0001-23",
+    "tipo_empenho": "ordinario",
+    "modalidade_licitacao": "pregao_eletronico",
+    "valor_total_empenho": 6200.0,
+    "quantidade_itens": 4,
+    "situacao": "APROVADO",
+    "total_alertas": 0,
+    "alertas": [],
+    "dados_extraidos": {
+      "numero_empenho": "2026NE00142",
+      "data_emissao": "14/03/2026",
+      "unidade_gestora": "150101 - Secretaria de Estado de Educação",
+      "credor_nome": "PAPELARIA E DISTRIBUIDORA MATOGROSSENSE LTDA",
+      "credor_cnpj": "14.892.341/0001-23",
+      "tipo_empenho": "ordinario",
+      "modalidade_licitacao": "pregao_eletronico",
+      "itens": [
+        {
+          "numero_item": 1,
+          "descricao": "Resma de Papel A4 75g (caixa c/ 10 unidades)",
+          "quantidade": 50,
+          "valor_unitario": 32.0,
+          "valor_total": 1600.0
+        },
+        {
+          "numero_item": 2,
+          "descricao": "Caixa de Caneta Esferográfica Azul c/ 50 unidades",
+          "quantidade": 10,
+          "valor_unitario": 45.0,
+          "valor_total": 450.0
+        },
+        {
+          "numero_item": 3,
+          "descricao": "Caderno Universitário Capa Dura 100 Folhas",
+          "quantidade": 200,
+          "valor_unitario": 18.5,
+          "valor_total": 3700.0
+        },
+        {
+          "numero_item": 4,
+          "descricao": "Caixa de Giz Branco Antialérgico Escolar",
+          "quantidade": 15,
+          "valor_unitario": 30.0,
+          "valor_total": 450.0
+        }
+      ],
+      "valor_total_empenho": 6200.0,
+      "observacoes": "Despesa vinculada ao Programa Estadual de Apoio ao Material Escolar. Processo SEI nº 0042.2026.0019."
+    },
+    "status_processamento": "SUCESSO"
+  },
+  {
+    "arquivo": "empenho_02_erro_calculo.txt",
+    "numero_empenho": "2026NE00189",
+    "data_emissao": "20/04/2026",
+    "credor_nome": "INFOMAT TECNOLOGIA E EQUIPAMENTOS LTDA",
+    "credor_cnpj": "03.111.222/0001-70",
+    "tipo_empenho": "estimativo",
+    "modalidade_licitacao": "pregao_eletronico",
+    "valor_total_empenho": 14500.0,
+    "quantidade_itens": 3,
+    "situacao": "RETIDO",
+    "total_alertas": 1,
+    "alertas": [
+      "[REGRA 3 - ARITMÉTICA] Divergência Aritmética Contábil: A soma dos itens faturados (R$ 13,250.00) difere do total declarado na capa do empenho (R$ 14,500.00). Diferença apurada: R$ 1,250.00"
+    ],
+    "dados_extraidos": {
+      "numero_empenho": "2026NE00189",
+      "data_emissao": "20/04/2026",
+      "unidade_gestora": "150101 - Secretaria de Estado de Educação",
+      "credor_nome": "INFOMAT TECNOLOGIA E EQUIPAMENTOS LTDA",
+      "credor_cnpj": "03.111.222/0001-70",
+      "tipo_empenho": "estimativo",
+      "modalidade_licitacao": "pregao_eletronico",
+      "itens": [
+        {
+          "numero_item": 1,
+          "descricao": "Monitor LED 24 polegadas Full HD HDMI/DisplayPort",
+          "quantidade": 10,
+          "valor_unitario": 850.0,
+          "valor_total": 8500.0
+        },
+        {
+          "numero_item": 2,
+          "descricao": "Conjunto Teclado e Mouse USB ABNT2",
+          "quantidade": 15,
+          "valor_unitario": 90.0,
+          "valor_total": 1350.0
+        },
+        {
+          "numero_item": 3,
+          "descricao": "Nobreak Senoidal 1200VA Bivolt Automático",
+          "quantidade": 5,
+          "valor_unitario": 680.0,
+          "valor_total": 3400.0
+        }
+      ],
+      "valor_total_empenho": 14500.0,
+      "observacoes": "Aquisição para modernização dos laboratórios de informática escolar das unidades estaduais. Processo SEI 0055.2026.0102."
+    },
+    "status_processamento": "SUCESSO"
+  },
+  {
+    "arquivo": "empenho_03_cnpj_invalido_data.txt",
+    "numero_empenho": "2026NE00205",
+    "data_emissao": "2026-05-18",
+    "credor_nome": "SERVIÇOS DE LIMPEZA E CONSERVAÇÃO BRASIL LTDA",
+    "credor_cnpj": "12.345.678/0001-99",
+    "tipo_empenho": "global",
+    "modalidade_licitacao": "dispensa",
+    "valor_total_empenho": 8900.0,
+    "quantidade_itens": 1,
+    "situacao": "RETIDO",
+    "total_alertas": 2,
+    "alertas": [
+      "[REGRA 1 - CADASTRO] Dígito verificador 2 inconsistente no CNPJ '12.345.678/0001-99': obtido 9, esperado 5",
+      "[REGRA 2 - TEMPORALIDADE] Data fora do padrão cronológico brasileiro DD/MM/AAAA: '2026-05-18'"
+    ],
+    "dados_extraidos": {
+      "numero_empenho": "2026NE00205",
+      "data_emissao": "2026-05-18",
+      "unidade_gestora": "150101 - Secretaria de Estado de Educação",
+      "credor_nome": "SERVIÇOS DE LIMPEZA E CONSERVAÇÃO BRASIL LTDA",
+      "credor_cnpj": "12.345.678/0001-99",
+      "tipo_empenho": "global",
+      "modalidade_licitacao": "dispensa",
+      "itens": [
+        {
+          "numero_item": 1,
+          "descricao": "Prestação mensal de serviços contínuos de conservação, asseio e higienização predial",
+          "quantidade": 1,
+          "valor_unitario": 8900.0,
+          "valor_total": 8900.0
+        }
+      ],
+      "valor_total_empenho": 8900.0,
+      "observacoes": null
+    },
+    "status_processamento": "SUCESSO"
+  }
+]

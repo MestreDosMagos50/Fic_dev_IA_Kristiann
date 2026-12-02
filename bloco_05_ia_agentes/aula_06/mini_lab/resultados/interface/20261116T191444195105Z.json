@@ -1,0 +1,40 @@
+{
+  "titulo": "Atendimento OpenAI",
+  "quando": "2026-11-16T19:14:44.194466+00:00",
+  "status": "concluido",
+  "modelo": "gpt-5.6-luna",
+  "resposta": "- **Situação:** Aguardando documentação.\n- **Última movimentação:** 21/07/2026.\n- **Data limite:** **11/08/2026**, considerando 15 dias úteis e excluindo o dia da movimentação.\n\n**Fontes:** protocolo local e calendário local — dados fictícios para treinamento. O cálculo não considera feriados ou suspensões; confirme o calendário do órgão.",
+  "ferramentas": [
+    {
+      "nome": "consultar_protocolo",
+      "argumentos": {
+        "numero": "2026009012"
+      },
+      "resultado": "{\"fonte\": \"protocolo_local\", \"natureza\": \"dados fictícios para treinamento\", \"numero\": \"2026009012\", \"assunto\": \"Prestação de contas de fornecedor\", \"situacao\": \"Aguardando documentação\", \"ultima_movimentacao\": \"2026-07-21\"}"
+    },
+    {
+      "nome": "calcular_prazo",
+      "argumentos": {
+        "data_inicial": "2026-07-21",
+        "dias": 15,
+        "uteis": true
+      },
+      "resultado": "{\"fonte\": \"calendario_local\", \"natureza\": \"dados fictícios para treinamento\", \"data_inicial\": \"2026-07-21\", \"dias\": 15, \"uteis\": true, \"vencimento\": \"2026-08-11\", \"ressalva\": \"Exclui o dia inicial. Não considera feriados nem suspensões; conferir calendário do órgão.\"}"
+    }
+  ],
+  "chamadas_modelo": 3,
+  "tokens_entrada": 2011,
+  "tokens_saida": 147,
+  "entrada_por_chamada": [
+    556,
+    659,
+    796
+  ],
+  "custo_estimado_usd": 0.0005786,
+  "tarifa": "referência didática do PDF da aula 06",
+  "segundos": 4.68,
+  "modo": "openai",
+  "ia_executada": true,
+  "id": "Q05",
+  "pergunta": "Tenho 15 dias úteis após a última movimentação do protocolo 2026009012 para entregar documentos. Qual a situação e a data limite?"
+}

@@ -1,0 +1,42 @@
+{
+  "criado_em": "2026-11-13T18:38:04.021028+00:00",
+  "atualizado_em": "2026-11-13T18:38:04.934931+00:00",
+  "estado": {
+    "motor": "didatico",
+    "caso_id": "M2",
+    "texto": "Solicito cópia da versão pública do contrato de digitalização, com objeto, valor e nome da empresa contratada.",
+    "documento": {
+      "publicavel": true,
+      "contem_dados_pessoais": false,
+      "restricao_formal": false
+    },
+    "protocolo": "DOC-9389a874",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "publica",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "publica",
+    "resposta": "DOC-9389a874: minuta de encaminhamento para entrega da versão pública solicitada. Conferir a versão do acervo antes de disponibilizar.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "pendente",
+    "status": "minuta_preparada",
+    "revisoes": 0,
+    "pareceres": [],
+    "usos_equipe": [],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:publica",
+      "publica",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "9389a874-0b8e-4ef3-978d-dad26c7818ba"
+  },
+  "pendente": false,
+  "sqlite_conferido": true,
+  "historico_completo": true,
+  "requisicoes": [],
+  "chamadas_http": 0,
+  "modelo_real": false
+}

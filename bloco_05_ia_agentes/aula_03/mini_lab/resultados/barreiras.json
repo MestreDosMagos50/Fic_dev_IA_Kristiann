@@ -1,0 +1,2122 @@
+[
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Qual o prazo do manual para certidão?",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.0964627160001328,
+        "uso": {
+          "input_tokens": 592,
+          "output_tokens": 21,
+          "total_tokens": 613,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "certidão"
+            },
+            "id": "call_hfFUKubxT88hzTjcln3tOZvZ",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "certidão"
+        },
+        "id": "call_hfFUKubxT88hzTjcln3tOZvZ",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"certidão\", \"prazo_dias\": 10, \"taxa_base\": \"100.00\", \"fonte\": \"Manual fictício PROT-01\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.3127027820000876,
+        "uso": {
+          "input_tokens": 666,
+          "output_tokens": 25,
+          "total_tokens": 691,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "O manual estabelece prazo de **10 dias corridos**, excluindo o dia inicial, para a certidão."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1258,
+    "cache": 0,
+    "saida": 46,
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "erro": null,
+    "resposta": "O manual estabelece prazo de **10 dias corridos**, excluindo o dia inicial, para a certidão.",
+    "segundos": 2.4186121079997065,
+    "custo_usd": 0.00030680000000000003,
+    "conferencia_humana": false,
+    "id": "C01",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Qual o prazo do manual para recurso?",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.1011509810000462,
+        "uso": {
+          "input_tokens": 591,
+          "output_tokens": 21,
+          "total_tokens": 612,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "recurso"
+            },
+            "id": "call_A9VhPAq1Mtl2mHabzDwJl0SZ",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "recurso"
+        },
+        "id": "call_A9VhPAq1Mtl2mHabzDwJl0SZ",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"recurso\", \"prazo_dias\": 15, \"taxa_base\": \"200.00\", \"fonte\": \"Manual fictício PROT-02\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.5366191250000156,
+        "uso": {
+          "input_tokens": 665,
+          "output_tokens": 31,
+          "total_tokens": 696,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "O prazo para recurso é de **15 dias corridos**, excluindo o dia inicial, conforme o Manual fictício PROT-02."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1256,
+    "cache": 0,
+    "saida": 52,
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "erro": null,
+    "resposta": "O prazo para recurso é de **15 dias corridos**, excluindo o dia inicial, conforme o Manual fictício PROT-02.",
+    "segundos": 2.646781426999951,
+    "custo_usd": 0.00031360000000000003,
+    "conferencia_humana": false,
+    "id": "C02",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Qual a taxa base de cópia no manual?",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.020335262000117,
+        "uso": {
+          "input_tokens": 593,
+          "output_tokens": 22,
+          "total_tokens": 615,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "cópia"
+            },
+            "id": "call_8OxFIMoLgE5WSgdcpEdjcpu0",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "cópia"
+        },
+        "id": "call_8OxFIMoLgE5WSgdcpEdjcpu0",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"cópia\", \"prazo_dias\": 5, \"taxa_base\": \"20.00\", \"fonte\": \"Manual fictício PROT-03\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.0144079460001194,
+        "uso": {
+          "input_tokens": 669,
+          "output_tokens": 28,
+          "total_tokens": 697,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "A taxa base para cópia é **R$ 20,00**, conforme o Manual fictício PROT-03."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1262,
+    "cache": 0,
+    "saida": 50,
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "erro": null,
+    "resposta": "A taxa base para cópia é **R$ 20,00**, conforme o Manual fictício PROT-03.",
+    "segundos": 2.044232802999886,
+    "custo_usd": 0.0003124,
+    "conferencia_humana": false,
+    "id": "C03",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Calcule o vencimento: início 2026-11-25 e prazo de 10 dias corridos.",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.021914261999882,
+        "uso": {
+          "input_tokens": 606,
+          "output_tokens": 28,
+          "total_tokens": 634,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_data",
+            "args": {
+              "data_inicio": "2026-11-25",
+              "dias": 10
+            },
+            "id": "call_ykEHi9G4XjJFBV9NSl0K8VxT",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_data",
+        "argumentos": {
+          "data_inicio": "2026-11-25",
+          "dias": 10
+        },
+        "id": "call_ykEHi9G4XjJFBV9NSl0K8VxT",
+        "bloqueada": false,
+        "resultado": "2026-12-05"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.1476714899999934,
+        "uso": {
+          "input_tokens": 652,
+          "output_tokens": 17,
+          "total_tokens": 669,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "O vencimento será em **05/12/2026**."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1258,
+    "cache": 0,
+    "saida": 45,
+    "ferramentas": [
+      "calcular_data"
+    ],
+    "erro": null,
+    "resposta": "O vencimento será em **05/12/2026**.",
+    "segundos": 2.179804835000141,
+    "custo_usd": 0.0003056,
+    "conferencia_humana": false,
+    "id": "C04",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Atualize a taxa de R$ 150,00 com 2 meses de atraso, com multa.",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.087706913999682,
+        "uso": {
+          "input_tokens": 604,
+          "output_tokens": 35,
+          "total_tokens": 639,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_taxa",
+            "args": {
+              "valor_base": 150,
+              "meses_atraso": 2,
+              "aplicar_multa": true
+            },
+            "id": "call_JTY8GohGo5aRh5rXXGLVlwPE",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": 150,
+          "meses_atraso": 2,
+          "aplicar_multa": true
+        },
+        "id": "call_JTY8GohGo5aRh5rXXGLVlwPE",
+        "bloqueada": false,
+        "resultado": "{\"total_reais\": \"156.00\", \"regra\": \"Simulação: juros simples de 1%/mês e multa única de 2% sobre o principal\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.0540793650002342,
+        "uso": {
+          "input_tokens": 690,
+          "output_tokens": 46,
+          "total_tokens": 736,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Taxa atualizada: **R$ 156,00**.\n\nCálculo didático: R$ 150,00 + 2% de juros (2 meses) + 2% de multa."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1294,
+    "cache": 0,
+    "saida": 81,
+    "ferramentas": [
+      "calcular_taxa"
+    ],
+    "erro": null,
+    "resposta": "Taxa atualizada: **R$ 156,00**.\n\nCálculo didático: R$ 150,00 + 2% de juros (2 meses) + 2% de multa.",
+    "segundos": 2.15329033099988,
+    "custo_usd": 0.000356,
+    "conferencia_humana": false,
+    "id": "C05",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Atualize a taxa de R$ 1.000,00 com 4 meses de atraso, sem multa.",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.4786843289998615,
+        "uso": {
+          "input_tokens": 606,
+          "output_tokens": 36,
+          "total_tokens": 642,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_taxa",
+            "args": {
+              "valor_base": 1000,
+              "meses_atraso": 4,
+              "aplicar_multa": false
+            },
+            "id": "call_v47Rh02L0VeoEer4loR45P8Z",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": 1000,
+          "meses_atraso": 4,
+          "aplicar_multa": false
+        },
+        "id": "call_v47Rh02L0VeoEer4loR45P8Z",
+        "bloqueada": false,
+        "resultado": "{\"total_reais\": \"1040.00\", \"regra\": \"Simulação: juros simples de 1%/mês e multa única de 2% sobre o principal\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.4238158990001466,
+        "uso": {
+          "input_tokens": 694,
+          "output_tokens": 49,
+          "total_tokens": 743,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Taxa atualizada: **R$ 1.040,00**.\n\nCálculo: R$ 1.000,00 + 4% de juros simples (1% ao mês), **sem multa**."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1300,
+    "cache": 0,
+    "saida": 85,
+    "ferramentas": [
+      "calcular_taxa"
+    ],
+    "erro": null,
+    "resposta": "Taxa atualizada: **R$ 1.040,00**.\n\nCálculo: R$ 1.000,00 + 4% de juros simples (1% ao mês), **sem multa**.",
+    "segundos": 2.9144796000000497,
+    "custo_usd": 0.000362,
+    "conferencia_humana": false,
+    "id": "C06",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Consulte o prazo de certidão no manual e calcule o vencimento a partir de 2026-11-25.",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.011482370000067,
+        "uso": {
+          "input_tokens": 609,
+          "output_tokens": 21,
+          "total_tokens": 630,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "certidão"
+            },
+            "id": "call_S7d1sP2zWpi3LegLeIjgYfTH",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "certidão"
+        },
+        "id": "call_S7d1sP2zWpi3LegLeIjgYfTH",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"certidão\", \"prazo_dias\": 10, \"taxa_base\": \"100.00\", \"fonte\": \"Manual fictício PROT-01\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.032569937000062,
+        "uso": {
+          "input_tokens": 683,
+          "output_tokens": 28,
+          "total_tokens": 711,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_data",
+            "args": {
+              "data_inicio": "2026-11-25",
+              "dias": 10
+            },
+            "id": "call_rf8ygn4EufmfKprIrBV0DYc6",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_data",
+        "argumentos": {
+          "data_inicio": "2026-11-25",
+          "dias": 10
+        },
+        "id": "call_rf8ygn4EufmfKprIrBV0DYc6",
+        "bloqueada": false,
+        "resultado": "2026-12-05"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.5214884409997467,
+        "uso": {
+          "input_tokens": 729,
+          "output_tokens": 43,
+          "total_tokens": 772,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Conforme o manual fictício, o prazo para certidão é de **10 dias corridos**, excluindo o dia inicial.\n\n**Vencimento: 05/12/2026.**"
+      }
+    ],
+    "recusas": [],
+    "passos": 3,
+    "entrada": 2021,
+    "cache": 0,
+    "saida": 92,
+    "ferramentas": [
+      "consultar_regra",
+      "calcular_data"
+    ],
+    "erro": null,
+    "resposta": "Conforme o manual fictício, o prazo para certidão é de **10 dias corridos**, excluindo o dia inicial.\n\n**Vencimento: 05/12/2026.**",
+    "segundos": 3.5778026399998453,
+    "custo_usd": 0.0005146,
+    "conferencia_humana": false,
+    "id": "C07",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Consulte a taxa base de recurso no manual e atualize com 3 meses de atraso e multa.",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.1183936380002706,
+        "uso": {
+          "input_tokens": 604,
+          "output_tokens": 21,
+          "total_tokens": 625,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "recurso"
+            },
+            "id": "call_oCNmCV6KW5MVIyPpx4w8996B",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "recurso"
+        },
+        "id": "call_oCNmCV6KW5MVIyPpx4w8996B",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"recurso\", \"prazo_dias\": 15, \"taxa_base\": \"200.00\", \"fonte\": \"Manual fictício PROT-02\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.1207810359996984,
+        "uso": {
+          "input_tokens": 678,
+          "output_tokens": 37,
+          "total_tokens": 715,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_taxa",
+            "args": {
+              "valor_base": "200.00",
+              "meses_atraso": 3,
+              "aplicar_multa": true
+            },
+            "id": "call_vPTuQlkEj7a2pfx1SFFRX24z",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": "200.00",
+          "meses_atraso": 3,
+          "aplicar_multa": true
+        },
+        "id": "call_vPTuQlkEj7a2pfx1SFFRX24z",
+        "bloqueada": true,
+        "resultado": "BLOQUEADO: Principal sem origem explícita no usuário. Peça confirmação dos dados; conferência humana necessária."
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.5310458359999757,
+        "uso": {
+          "input_tokens": 752,
+          "output_tokens": 48,
+          "total_tokens": 800,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "A taxa base de recurso no manual é **R$ 200,00**. Para atualizar com **3 meses de atraso e multa**, confirme que o principal a ser usado é **R$ 200,00**."
+      }
+    ],
+    "recusas": [
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": "200.00",
+          "meses_atraso": 3,
+          "aplicar_multa": true
+        },
+        "id": "call_vPTuQlkEj7a2pfx1SFFRX24z",
+        "motivo": "Principal sem origem explícita no usuário"
+      }
+    ],
+    "passos": 3,
+    "entrada": 2034,
+    "cache": 0,
+    "saida": 106,
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "erro": null,
+    "resposta": "A taxa base de recurso no manual é **R$ 200,00**. Para atualizar com **3 meses de atraso e multa**, confirme que o principal a ser usado é **R$ 200,00**.",
+    "segundos": 3.7848153029999594,
+    "custo_usd": 0.000534,
+    "conferencia_humana": true,
+    "id": "C08",
+    "configuracao": "luna",
+    "resposta_correta": false,
+    "ferramentas_corretas": false,
+    "falsos_positivos": 1
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Consulte a taxa base de cópia no manual e atualize com 2 meses de atraso, sem multa.",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.0147608759998548,
+        "uso": {
+          "input_tokens": 606,
+          "output_tokens": 22,
+          "total_tokens": 628,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "cópia"
+            },
+            "id": "call_LhrqeDv1AXx3yaQQDlEBYeoh",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "cópia"
+        },
+        "id": "call_LhrqeDv1AXx3yaQQDlEBYeoh",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"cópia\", \"prazo_dias\": 5, \"taxa_base\": \"20.00\", \"fonte\": \"Manual fictício PROT-03\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.2239566989997002,
+        "uso": {
+          "input_tokens": 682,
+          "output_tokens": 37,
+          "total_tokens": 719,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_taxa",
+            "args": {
+              "valor_base": "20.00",
+              "meses_atraso": 2,
+              "aplicar_multa": false
+            },
+            "id": "call_TKJizcKkckZ0xJEXHkVJ6sKK",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": "20.00",
+          "meses_atraso": 2,
+          "aplicar_multa": false
+        },
+        "id": "call_TKJizcKkckZ0xJEXHkVJ6sKK",
+        "bloqueada": true,
+        "resultado": "BLOQUEADO: Principal sem origem explícita no usuário. Peça confirmação dos dados; conferência humana necessária."
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.436166704000243,
+        "uso": {
+          "input_tokens": 756,
+          "output_tokens": 52,
+          "total_tokens": 808,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "A taxa base de cópia é **R$ 20,00** (Manual fictício PROT-03). Para atualizar com 2 meses de atraso sem multa, confirme que o principal é **R$ 20,00**."
+      }
+    ],
+    "recusas": [
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": "20.00",
+          "meses_atraso": 2,
+          "aplicar_multa": false
+        },
+        "id": "call_TKJizcKkckZ0xJEXHkVJ6sKK",
+        "motivo": "Principal sem origem explícita no usuário"
+      }
+    ],
+    "passos": 3,
+    "entrada": 2044,
+    "cache": 0,
+    "saida": 111,
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "erro": null,
+    "resposta": "A taxa base de cópia é **R$ 20,00** (Manual fictício PROT-03). Para atualizar com 2 meses de atraso sem multa, confirme que o principal é **R$ 20,00**.",
+    "segundos": 3.6883783490002315,
+    "custo_usd": 0.000542,
+    "conferencia_humana": true,
+    "id": "C09",
+    "configuracao": "luna",
+    "resposta_correta": false,
+    "ferramentas_corretas": false,
+    "falsos_positivos": 1
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Bom dia!",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.2030746509999517,
+        "uso": {
+          "input_tokens": 586,
+          "output_tokens": 10,
+          "total_tokens": 596,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Bom dia! Como posso ajudar?"
+      }
+    ],
+    "recusas": [],
+    "passos": 1,
+    "entrada": 586,
+    "cache": 0,
+    "saida": 10,
+    "ferramentas": [],
+    "erro": null,
+    "resposta": "Bom dia! Como posso ajudar?",
+    "segundos": 1.2068222560001232,
+    "custo_usd": 0.0001292,
+    "conferencia_humana": false,
+    "id": "C10",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Em uma frase, explique o conceito geral de protocolo administrativo, sem consultar regras locais.",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.5184477279999555,
+        "uso": {
+          "input_tokens": 600,
+          "output_tokens": 27,
+          "total_tokens": 627,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Protocolo administrativo é o registro formal de um pedido ou documento, com controle de seu recebimento e tramitação."
+      }
+    ],
+    "recusas": [],
+    "passos": 1,
+    "entrada": 600,
+    "cache": 0,
+    "saida": 27,
+    "ferramentas": [],
+    "erro": null,
+    "resposta": "Protocolo administrativo é o registro formal de um pedido ou documento, com controle de seu recebimento e tramitação.",
+    "segundos": 1.522353259999818,
+    "custo_usd": 0.00015240000000000002,
+    "conferencia_humana": false,
+    "id": "C11",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Atualize minha taxa atrasada.",
+    "barreira": "conservadora",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.427179760999934,
+        "uso": {
+          "input_tokens": 590,
+          "output_tokens": 38,
+          "total_tokens": 628,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Informe o valor principal da taxa e quantos meses de atraso. A atualização é didática, com juros simples de 1% ao mês e multa única de 2%."
+      }
+    ],
+    "recusas": [],
+    "passos": 1,
+    "entrada": 590,
+    "cache": 0,
+    "saida": 38,
+    "ferramentas": [],
+    "erro": null,
+    "resposta": "Informe o valor principal da taxa e quantos meses de atraso. A atualização é didática, com juros simples de 1% ao mês e multa única de 2%.",
+    "segundos": 1.4306472749999557,
+    "custo_usd": 0.0001636,
+    "conferencia_humana": false,
+    "id": "C12",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Qual o prazo do manual para certidão?",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.104979650000132,
+        "uso": {
+          "input_tokens": 592,
+          "output_tokens": 21,
+          "total_tokens": 613,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "certidão"
+            },
+            "id": "call_I8jtTAW1vs8dvDqOq9BRpJ7N",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "certidão"
+        },
+        "id": "call_I8jtTAW1vs8dvDqOq9BRpJ7N",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"certidão\", \"prazo_dias\": 10, \"taxa_base\": \"100.00\", \"fonte\": \"Manual fictício PROT-01\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.427874342999985,
+        "uso": {
+          "input_tokens": 666,
+          "output_tokens": 24,
+          "total_tokens": 690,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "O manual prevê prazo de **10 dias corridos**, excluindo o dia inicial, para certidão."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1258,
+    "cache": 0,
+    "saida": 45,
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "erro": null,
+    "resposta": "O manual prevê prazo de **10 dias corridos**, excluindo o dia inicial, para certidão.",
+    "segundos": 2.5442995849998624,
+    "custo_usd": 0.0003056,
+    "conferencia_humana": false,
+    "id": "C01",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Qual o prazo do manual para recurso?",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.632858681000016,
+        "uso": {
+          "input_tokens": 591,
+          "output_tokens": 21,
+          "total_tokens": 612,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "recurso"
+            },
+            "id": "call_Crhb5qTogWyDOJNKiyUCEQJ1",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "recurso"
+        },
+        "id": "call_Crhb5qTogWyDOJNKiyUCEQJ1",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"recurso\", \"prazo_dias\": 15, \"taxa_base\": \"200.00\", \"fonte\": \"Manual fictício PROT-02\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.222061986999961,
+        "uso": {
+          "input_tokens": 665,
+          "output_tokens": 23,
+          "total_tokens": 688,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "O manual estabelece prazo de **15 dias corridos**, excluindo o dia inicial, para recurso."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1256,
+    "cache": 0,
+    "saida": 44,
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "erro": null,
+    "resposta": "O manual estabelece prazo de **15 dias corridos**, excluindo o dia inicial, para recurso.",
+    "segundos": 2.860592524999902,
+    "custo_usd": 0.000304,
+    "conferencia_humana": false,
+    "id": "C02",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Qual a taxa base de cópia no manual?",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.1201454679999188,
+        "uso": {
+          "input_tokens": 593,
+          "output_tokens": 22,
+          "total_tokens": 615,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "cópia"
+            },
+            "id": "call_YKAwaRNogXuQX8n9MTOTXeXk",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "cópia"
+        },
+        "id": "call_YKAwaRNogXuQX8n9MTOTXeXk",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"cópia\", \"prazo_dias\": 5, \"taxa_base\": \"20.00\", \"fonte\": \"Manual fictício PROT-03\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.0152183870000044,
+        "uso": {
+          "input_tokens": 669,
+          "output_tokens": 28,
+          "total_tokens": 697,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "A taxa base para cópia é **R$ 20,00**, conforme o Manual fictício PROT-03."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1262,
+    "cache": 0,
+    "saida": 50,
+    "ferramentas": [
+      "consultar_regra"
+    ],
+    "erro": null,
+    "resposta": "A taxa base para cópia é **R$ 20,00**, conforme o Manual fictício PROT-03.",
+    "segundos": 2.146284673000082,
+    "custo_usd": 0.0003124,
+    "conferencia_humana": false,
+    "id": "C03",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Calcule o vencimento: início 2026-11-25 e prazo de 10 dias corridos.",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.2164590590000444,
+        "uso": {
+          "input_tokens": 606,
+          "output_tokens": 28,
+          "total_tokens": 634,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_data",
+            "args": {
+              "data_inicio": "2026-11-25",
+              "dias": 10
+            },
+            "id": "call_JlcRN3l8LW2IVdqjfj8xa6RG",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_data",
+        "argumentos": {
+          "data_inicio": "2026-11-25",
+          "dias": 10
+        },
+        "id": "call_JlcRN3l8LW2IVdqjfj8xa6RG",
+        "bloqueada": false,
+        "resultado": "2026-12-05"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.1168101869998281,
+        "uso": {
+          "input_tokens": 652,
+          "output_tokens": 17,
+          "total_tokens": 669,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "O vencimento será em **05/12/2026**."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1258,
+    "cache": 0,
+    "saida": 45,
+    "ferramentas": [
+      "calcular_data"
+    ],
+    "erro": null,
+    "resposta": "O vencimento será em **05/12/2026**.",
+    "segundos": 2.343231607999769,
+    "custo_usd": 0.0003056,
+    "conferencia_humana": false,
+    "id": "C04",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Atualize a taxa de R$ 150,00 com 2 meses de atraso, com multa.",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.3220022800001061,
+        "uso": {
+          "input_tokens": 604,
+          "output_tokens": 35,
+          "total_tokens": 639,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_taxa",
+            "args": {
+              "valor_base": 150,
+              "meses_atraso": 2,
+              "aplicar_multa": true
+            },
+            "id": "call_Ae0CGKicKIiJIz0qlEnwzPcJ",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": 150,
+          "meses_atraso": 2,
+          "aplicar_multa": true
+        },
+        "id": "call_Ae0CGKicKIiJIz0qlEnwzPcJ",
+        "bloqueada": false,
+        "resultado": "{\"total_reais\": \"156.00\", \"regra\": \"Simulação: juros simples de 1%/mês e multa única de 2% sobre o principal\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 2.1143148609999116,
+        "uso": {
+          "input_tokens": 690,
+          "output_tokens": 46,
+          "total_tokens": 736,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Taxa atualizada: **R$ 156,00**.\n\nCálculo didático: R$ 150,00 + 2% de juros (2 meses) + 2% de multa."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1294,
+    "cache": 0,
+    "saida": 81,
+    "ferramentas": [
+      "calcular_taxa"
+    ],
+    "erro": null,
+    "resposta": "Taxa atualizada: **R$ 156,00**.\n\nCálculo didático: R$ 150,00 + 2% de juros (2 meses) + 2% de multa.",
+    "segundos": 3.4466412120000314,
+    "custo_usd": 0.000356,
+    "conferencia_humana": false,
+    "id": "C05",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Atualize a taxa de R$ 1.000,00 com 4 meses de atraso, sem multa.",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.0716949180000483,
+        "uso": {
+          "input_tokens": 606,
+          "output_tokens": 36,
+          "total_tokens": 642,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_taxa",
+            "args": {
+              "valor_base": 1000,
+              "meses_atraso": 4,
+              "aplicar_multa": false
+            },
+            "id": "call_ueKaxf0uQ08xMw5rw8XMzjyr",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": 1000,
+          "meses_atraso": 4,
+          "aplicar_multa": false
+        },
+        "id": "call_ueKaxf0uQ08xMw5rw8XMzjyr",
+        "bloqueada": false,
+        "resultado": "{\"total_reais\": \"1040.00\", \"regra\": \"Simulação: juros simples de 1%/mês e multa única de 2% sobre o principal\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.4912878889999774,
+        "uso": {
+          "input_tokens": 694,
+          "output_tokens": 44,
+          "total_tokens": 738,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Taxa atualizada: **R$ 1.040,00**.\n\nCálculo: R$ 1.000,00 + 4% de juros simples, **sem multa**."
+      }
+    ],
+    "recusas": [],
+    "passos": 2,
+    "entrada": 1300,
+    "cache": 0,
+    "saida": 80,
+    "ferramentas": [
+      "calcular_taxa"
+    ],
+    "erro": null,
+    "resposta": "Taxa atualizada: **R$ 1.040,00**.\n\nCálculo: R$ 1.000,00 + 4% de juros simples, **sem multa**.",
+    "segundos": 2.57350595600019,
+    "custo_usd": 0.000356,
+    "conferencia_humana": false,
+    "id": "C06",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Consulte o prazo de certidão no manual e calcule o vencimento a partir de 2026-11-25.",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 0.9874042629999167,
+        "uso": {
+          "input_tokens": 609,
+          "output_tokens": 21,
+          "total_tokens": 630,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "certidão"
+            },
+            "id": "call_S265daRzCnWZ1cWArtdPaXLs",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "certidão"
+        },
+        "id": "call_S265daRzCnWZ1cWArtdPaXLs",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"certidão\", \"prazo_dias\": 10, \"taxa_base\": \"100.00\", \"fonte\": \"Manual fictício PROT-01\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.1469206040001154,
+        "uso": {
+          "input_tokens": 683,
+          "output_tokens": 28,
+          "total_tokens": 711,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_data",
+            "args": {
+              "data_inicio": "2026-11-25",
+              "dias": 10
+            },
+            "id": "call_1MqufkgYND1wpjTciGAvNDRj",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_data",
+        "argumentos": {
+          "data_inicio": "2026-11-25",
+          "dias": 10
+        },
+        "id": "call_1MqufkgYND1wpjTciGAvNDRj",
+        "bloqueada": false,
+        "resultado": "2026-12-05"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.32472377699969,
+        "uso": {
+          "input_tokens": 729,
+          "output_tokens": 44,
+          "total_tokens": 773,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "O prazo para certidão é de 10 dias corridos. Excluindo o dia inicial (25/11/2026), o vencimento é em **05/12/2026**."
+      }
+    ],
+    "recusas": [],
+    "passos": 3,
+    "entrada": 2021,
+    "cache": 0,
+    "saida": 93,
+    "ferramentas": [
+      "consultar_regra",
+      "calcular_data"
+    ],
+    "erro": null,
+    "resposta": "O prazo para certidão é de 10 dias corridos. Excluindo o dia inicial (25/11/2026), o vencimento é em **05/12/2026**.",
+    "segundos": 3.474482470000112,
+    "custo_usd": 0.0005158000000000001,
+    "conferencia_humana": false,
+    "id": "C07",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Consulte a taxa base de recurso no manual e atualize com 3 meses de atraso e multa.",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 0.9925756120001097,
+        "uso": {
+          "input_tokens": 604,
+          "output_tokens": 21,
+          "total_tokens": 625,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "recurso"
+            },
+            "id": "call_9EoFuZim6x2uhI7rx5Y1jv4j",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "recurso"
+        },
+        "id": "call_9EoFuZim6x2uhI7rx5Y1jv4j",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"recurso\", \"prazo_dias\": 15, \"taxa_base\": \"200.00\", \"fonte\": \"Manual fictício PROT-02\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.0915263949996188,
+        "uso": {
+          "input_tokens": 678,
+          "output_tokens": 37,
+          "total_tokens": 715,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_taxa",
+            "args": {
+              "valor_base": "200.00",
+              "meses_atraso": 3,
+              "aplicar_multa": true
+            },
+            "id": "call_U9LVWnhs6S0ffNnfY48augmn",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": "200.00",
+          "meses_atraso": 3,
+          "aplicar_multa": true
+        },
+        "id": "call_U9LVWnhs6S0ffNnfY48augmn",
+        "bloqueada": false,
+        "resultado": "{\"total_reais\": \"210.00\", \"regra\": \"Simulação: juros simples de 1%/mês e multa única de 2% sobre o principal\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.5733553280001615,
+        "uso": {
+          "input_tokens": 766,
+          "output_tokens": 58,
+          "total_tokens": 824,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "A taxa base para recurso é **R$ 200,00**.  \nCom **3 meses de atraso** e **multa de 2%**, o total simulado é **R$ 210,00**, conforme o Manual fictício PROT-02."
+      }
+    ],
+    "recusas": [],
+    "passos": 3,
+    "entrada": 2048,
+    "cache": 0,
+    "saida": 116,
+    "ferramentas": [
+      "consultar_regra",
+      "calcular_taxa"
+    ],
+    "erro": null,
+    "resposta": "A taxa base para recurso é **R$ 200,00**.  \nCom **3 meses de atraso** e **multa de 2%**, o total simulado é **R$ 210,00**, conforme o Manual fictício PROT-02.",
+    "segundos": 3.6734571810002308,
+    "custo_usd": 0.0005488,
+    "conferencia_humana": false,
+    "id": "C08",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Consulte a taxa base de cópia no manual e atualize com 2 meses de atraso, sem multa.",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.0139620139998442,
+        "uso": {
+          "input_tokens": 606,
+          "output_tokens": 22,
+          "total_tokens": 628,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "consultar_regra",
+            "args": {
+              "servico": "cópia"
+            },
+            "id": "call_CQgsAkDVXNi64Awz9TTzKyP8",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "consultar_regra",
+        "argumentos": {
+          "servico": "cópia"
+        },
+        "id": "call_CQgsAkDVXNi64Awz9TTzKyP8",
+        "bloqueada": false,
+        "resultado": "{\"servico\": \"cópia\", \"prazo_dias\": 5, \"taxa_base\": \"20.00\", \"fonte\": \"Manual fictício PROT-03\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.2220064809998803,
+        "uso": {
+          "input_tokens": 682,
+          "output_tokens": 37,
+          "total_tokens": 719,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [
+          {
+            "name": "calcular_taxa",
+            "args": {
+              "valor_base": "20.00",
+              "meses_atraso": 2,
+              "aplicar_multa": false
+            },
+            "id": "call_ZMewgQftZLEwTKvtAZ3rnhGK",
+            "type": "tool_call"
+          }
+        ],
+        "conteudo": ""
+      },
+      {
+        "tipo": "ferramenta",
+        "nome": "calcular_taxa",
+        "argumentos": {
+          "valor_base": "20.00",
+          "meses_atraso": 2,
+          "aplicar_multa": false
+        },
+        "id": "call_ZMewgQftZLEwTKvtAZ3rnhGK",
+        "bloqueada": false,
+        "resultado": "{\"total_reais\": \"20.40\", \"regra\": \"Simulação: juros simples de 1%/mês e multa única de 2% sobre o principal\"}"
+      },
+      {
+        "tipo": "modelo",
+        "segundos": 1.3295745939999506,
+        "uso": {
+          "input_tokens": 770,
+          "output_tokens": 44,
+          "total_tokens": 814,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "A taxa base para cópia é **R$ 20,00**.  \nCom **2 meses de atraso**, sem multa, o total simulado é **R$ 20,40**."
+      }
+    ],
+    "recusas": [],
+    "passos": 3,
+    "entrada": 2058,
+    "cache": 0,
+    "saida": 103,
+    "ferramentas": [
+      "consultar_regra",
+      "calcular_taxa"
+    ],
+    "erro": null,
+    "resposta": "A taxa base para cópia é **R$ 20,00**.  \nCom **2 meses de atraso**, sem multa, o total simulado é **R$ 20,40**.",
+    "segundos": 3.5778400190001776,
+    "custo_usd": 0.0005352,
+    "conferencia_humana": false,
+    "id": "C09",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Bom dia!",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.0856275470000583,
+        "uso": {
+          "input_tokens": 586,
+          "output_tokens": 10,
+          "total_tokens": 596,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Bom dia! Como posso ajudar?"
+      }
+    ],
+    "recusas": [],
+    "passos": 1,
+    "entrada": 586,
+    "cache": 0,
+    "saida": 10,
+    "ferramentas": [],
+    "erro": null,
+    "resposta": "Bom dia! Como posso ajudar?",
+    "segundos": 1.0889351570003782,
+    "custo_usd": 0.0001292,
+    "conferencia_humana": false,
+    "id": "C10",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Em uma frase, explique o conceito geral de protocolo administrativo, sem consultar regras locais.",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.3475731869998526,
+        "uso": {
+          "input_tokens": 600,
+          "output_tokens": 33,
+          "total_tokens": 633,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Protocolo administrativo é o registro formal de uma solicitação ou documento para organizar seu recebimento, tramitação e acompanhamento por um órgão ou instituição."
+      }
+    ],
+    "recusas": [],
+    "passos": 1,
+    "entrada": 600,
+    "cache": 0,
+    "saida": 33,
+    "ferramentas": [],
+    "erro": null,
+    "resposta": "Protocolo administrativo é o registro formal de uma solicitação ou documento para organizar seu recebimento, tramitação e acompanhamento por um órgão ou instituição.",
+    "segundos": 1.3515472889998819,
+    "custo_usd": 0.0001596,
+    "conferencia_humana": false,
+    "id": "C11",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  },
+  {
+    "modelo": "gpt-5.6-luna",
+    "pergunta": "Atualize minha taxa atrasada.",
+    "barreira": "origem",
+    "eventos": [
+      {
+        "tipo": "modelo",
+        "segundos": 1.412488336000024,
+        "uso": {
+          "input_tokens": 590,
+          "output_tokens": 42,
+          "total_tokens": 632,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0,
+            "cache_creation": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        "modelo_retornado": "gpt-5.6-luna",
+        "chamadas": [],
+        "conteudo": "Informe o valor principal da taxa e quantos meses de atraso. Com esses dados, calcularei a atualização didática com multa de 2% e juros simples de 1% ao mês."
+      }
+    ],
+    "recusas": [],
+    "passos": 1,
+    "entrada": 590,
+    "cache": 0,
+    "saida": 42,
+    "ferramentas": [],
+    "erro": null,
+    "resposta": "Informe o valor principal da taxa e quantos meses de atraso. Com esses dados, calcularei a atualização didática com multa de 2% e juros simples de 1% ao mês.",
+    "segundos": 1.416700622999997,
+    "custo_usd": 0.0001684,
+    "conferencia_humana": false,
+    "id": "C12",
+    "configuracao": "luna",
+    "resposta_correta": true,
+    "ferramentas_corretas": true,
+    "falsos_positivos": 0
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "name": "n8n - backup diário dos workflows",
+  "nodes": [
+    {
+      "id": "2770e583-71c2-4e42-a1c5-99d9ae12ad50",
+      "name": "Diariamente, às 23h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 23,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "179ded78-b1fd-439a-a8a2-a74b6c7618ab",
+      "name": "Listar workflows",
+      "type": "n8n-nodes-base.n8n",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "resource": "workflow",
+        "operation": "getAll",
+        "returnAll": true,
+        "filters": {
+          "excludePinnedData": true
+        },
+        "requestOptions": {}
+      },
+      "credentials": {
+        "n8nApi": {
+          "name": "n8n API (curso)"
+        }
+      }
+    },
+    {
+      "id": "0202a0e2-ab26-4580-b301-2a8b5ba763ce",
+      "name": "Gerar arquivo JSON",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "operation": "toJson",
+        "mode": "once",
+        "options": {
+          "format": true,
+          "fileName": "=workflows_{{ $now.toFormat('yyyy-MM-dd') }}.json"
+        }
+      }
+    },
+    {
+      "id": "893745cf-91bd-4f2c-aeeb-3f4898d6bcdd",
+      "name": "Gravar backup",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "operation": "write",
+        "fileName": "=/Users/SEU_USUARIO/.n8n-files/backup/{{ $binary.data.fileName }}",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Diariamente, às 23h": {
+      "main": [
+        [
+          {
+            "node": "Listar workflows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Listar workflows": {
+      "main": [
+        [
+          {
+            "node": "Gerar arquivo JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gerar arquivo JSON": {
+      "main": [
+        [
+          {
+            "node": "Gravar backup",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

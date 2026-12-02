@@ -1,0 +1,34 @@
+{
+  "status": "concluido",
+  "modelo": "gpt-5.6-luna",
+  "resposta": "Conforme a **planilha simulada** (dados fictícios para treinamento):\n\n- Principal: **R$ 4.800,00**\n- Correção: **R$ 101,65**\n- Juros: **R$ 245,08**\n- Multa de 2%: **R$ 98,03**\n- **Total atualizado: R$ 5.244,76**\n\nParâmetros usados: correção de **0,42% ao mês**, juros de **1% ao mês** e multa de **2% por atraso**, durante cinco meses.\n\nFonte: **planilha_simulada**. A simulação é didática, não gera cobrança e não utiliza IPCA oficial.",
+  "ferramentas": [
+    {
+      "nome": "calcular_atualizacao_debito",
+      "argumentos": {
+        "valor_principal": 4800,
+        "meses_atraso": 5,
+        "aplicar_multa": true
+      },
+      "resultado": "{\"fonte\": \"planilha_simulada\", \"natureza\": \"dados fictícios para treinamento\", \"principal\": \"4800.00\", \"corrigido\": \"4901.65\", \"juros\": \"245.08\", \"multa\": \"98.03\", \"total\": \"5244.76\", \"taxas\": \"0,42% a.m.; juros 1% a.m.; multa 2% com atraso\", \"ressalva\": \"Simulação didática; não gera cobrança nem usa IPCA oficial.\"}"
+    }
+  ],
+  "chamadas_modelo": 2,
+  "tokens_entrada": 1281,
+  "tokens_saida": 189,
+  "entrada_por_chamada": [
+    555,
+    726
+  ],
+  "custo_estimado_usd": 0.000483,
+  "tarifa": "referência didática do PDF da aula 06",
+  "segundos": 3.658,
+  "id": "Q07",
+  "pergunta": "Simule a atualização de R$ 4.800,00 com cinco meses de atraso e multa, usando a planilha didática.",
+  "avaliacao": {
+    "avaliavel": true,
+    "trechos_esperados": true,
+    "ferramentas_esperadas": true,
+    "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+  }
+}

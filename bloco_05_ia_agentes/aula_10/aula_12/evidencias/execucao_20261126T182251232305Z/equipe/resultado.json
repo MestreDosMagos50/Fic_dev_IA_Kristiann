@@ -1,0 +1,377 @@
+{
+  "modo": "equipe",
+  "agente": "assessor",
+  "comando": "rotina-semanal",
+  "codigo_saida": 0,
+  "sessao": "ses_de6e767e0ffedbt47uHkb2zUGP",
+  "terminou": true,
+  "concluida": false,
+  "delegacoes": 15,
+  "erros_exportacao": [],
+  "erros_eventos": [],
+  "minutas": 4,
+  "validacao": {
+    "valido": true,
+    "minutas": 4,
+    "erros": [],
+    "limite": "Checagem local não certifica LGPD, envio, autoria nem execução de subagentes."
+  },
+  "medicao": {
+    "sessoes": [
+      {
+        "sessao": "ses_de6e767e0ffedbt47uHkb2zUGP",
+        "agente": "assessor",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 30,
+        "cache": 36878,
+        "escrita_cache": 7204,
+        "saida": 2990,
+        "raciocinio": 380,
+        "chamadas_modelo": 10,
+        "contexto_ultima_entrada": 7207,
+        "contexto_final_estimado": 7391,
+        "custo_usd": null,
+        "filhas": [
+          "ses_de6e747ccffeWVrs6vxfZ6VhTE",
+          "ses_de6e70513ffegKoN5v6GmadsUw",
+          "ses_de6e6caa5ffeeCIduFZO5PsL7w",
+          "ses_de6e68d7cffe0SFoS0f1Evb7Yu",
+          "ses_de6e64a10ffe4ZzZMDZfGmqk8n",
+          "ses_de6e6067fffeGqaFG8wGQbxd3s",
+          "ses_de6e60664ffeHpZ3ZIt0yQ1Ign",
+          "ses_de6e6065bffeMNvMLjhULy8om7",
+          "ses_de6e60653ffeeqyhPOYZ3sODa3",
+          "ses_de6e5ac4dffe5ot1tItjFQ3eWz",
+          "ses_de6e5ac44ffemGgRE3xmU2zxlv",
+          "ses_de6e5ac3bffeQJTvpWXiKm59FJ",
+          "ses_de6e57c44ffeSz6UIJuJUpdOQH",
+          "ses_de6e57c30ffeyvSQbYp7aEBoZA",
+          "ses_de6e57c25ffePkmzu9Xs6VBMCd"
+        ],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=2303, contexto=2306.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=456, contexto=2762.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=394, contexto=3156.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=292, contexto=3448.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=326, contexto=3774.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=288, contexto=4062.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=928, contexto=4990.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=836, contexto=5826.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=755, contexto=6581.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=626, contexto=7207."
+        ]
+      },
+      {
+        "sessao": "ses_de6e747ccffeWVrs6vxfZ6VhTE",
+        "agente": "conferente-prazos",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 18,
+        "cache": 15136,
+        "escrita_cache": 5513,
+        "saida": 1347,
+        "raciocinio": 278,
+        "chamadas_modelo": 6,
+        "contexto_ultima_entrada": 5516,
+        "contexto_final_estimado": 5888,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=2225, contexto=2228.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=186, contexto=2414.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=298, contexto=2712.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=271, contexto=2983.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1831, contexto=4814.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=702, contexto=5516."
+        ]
+      },
+      {
+        "sessao": "ses_de6e70513ffegKoN5v6GmadsUw",
+        "agente": "redator-oficios",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 3961,
+        "escrita_cache": 3312,
+        "saida": 1173,
+        "raciocinio": 511,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 3315,
+        "contexto_final_estimado": 3500,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1517, contexto=1520.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=927, contexto=2447.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=868, contexto=3315."
+        ]
+      },
+      {
+        "sessao": "ses_de6e6caa5ffeeCIduFZO5PsL7w",
+        "agente": "redator-oficios",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 4033,
+        "escrita_cache": 3466,
+        "saida": 1313,
+        "raciocinio": 498,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 3469,
+        "contexto_final_estimado": 3714,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1517, contexto=1520.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=999, contexto=2519.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=950, contexto=3469."
+        ]
+      },
+      {
+        "sessao": "ses_de6e68d7cffe0SFoS0f1Evb7Yu",
+        "agente": "redator-oficios",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 12,
+        "cache": 7192,
+        "escrita_cache": 3703,
+        "saida": 1435,
+        "raciocinio": 415,
+        "chamadas_modelo": 4,
+        "contexto_ultima_entrada": 3706,
+        "contexto_final_estimado": 3783,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1546, contexto=1549.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=864, contexto=2413.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=826, contexto=3239.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=467, contexto=3706."
+        ]
+      },
+      {
+        "sessao": "ses_de6e64a10ffe4ZzZMDZfGmqk8n",
+        "agente": "redator-oficios",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 3863,
+        "escrita_cache": 3481,
+        "saida": 1316,
+        "raciocinio": 512,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 3484,
+        "contexto_final_estimado": 3552,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1517, contexto=1520.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=829, contexto=2349.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1135, contexto=3484."
+        ]
+      },
+      {
+        "sessao": "ses_de6e6067fffeGqaFG8wGQbxd3s",
+        "agente": "revisor-lgpd",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 2376,
+        "escrita_cache": 2769,
+        "saida": 900,
+        "raciocinio": 546,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 2772,
+        "contexto_final_estimado": 3369,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1041, contexto=1044.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=294, contexto=1338.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1434, contexto=2772."
+        ]
+      },
+      {
+        "sessao": "ses_de6e60664ffeHpZ3ZIt0yQ1Ign",
+        "agente": "revisor-lgpd",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 15,
+        "cache": 8423,
+        "escrita_cache": 3870,
+        "saida": 1694,
+        "raciocinio": 1197,
+        "chamadas_modelo": 5,
+        "contexto_ultima_entrada": 3873,
+        "contexto_final_estimado": 4845,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1041, contexto=1044.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=748, contexto=1792.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=726, contexto=2518.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=563, contexto=3081.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=792, contexto=3873."
+        ]
+      },
+      {
+        "sessao": "ses_de6e6065bffeMNvMLjhULy8om7",
+        "agente": "revisor-lgpd",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 3650,
+        "escrita_cache": 3534,
+        "saida": 1323,
+        "raciocinio": 895,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 3537,
+        "contexto_final_estimado": 4129,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1041, contexto=1044.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1568, contexto=2612.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=925, contexto=3537."
+        ]
+      },
+      {
+        "sessao": "ses_de6e60653ffeeqyhPOYZ3sODa3",
+        "agente": "revisor-lgpd",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 3505,
+        "escrita_cache": 2852,
+        "saida": 899,
+        "raciocinio": 551,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 2855,
+        "contexto_final_estimado": 3448,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1041, contexto=1044.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1423, contexto=2467.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=388, contexto=2855."
+        ]
+      },
+      {
+        "sessao": "ses_de6e5ac4dffe5ot1tItjFQ3eWz",
+        "agente": "redator-oficios",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 4007,
+        "escrita_cache": 3071,
+        "saida": 811,
+        "raciocinio": 284,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 3074,
+        "contexto_final_estimado": 3165,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1486, contexto=1489.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1035, contexto=2524.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=550, contexto=3074."
+        ]
+      },
+      {
+        "sessao": "ses_de6e5ac44ffemGgRE3xmU2zxlv",
+        "agente": "redator-oficios",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 4126,
+        "escrita_cache": 3203,
+        "saida": 782,
+        "raciocinio": 263,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 3206,
+        "contexto_final_estimado": 3290,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1459, contexto=1462.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1208, contexto=2670.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=536, contexto=3206."
+        ]
+      },
+      {
+        "sessao": "ses_de6e5ac3bffeQJTvpWXiKm59FJ",
+        "agente": "redator-oficios",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 4105,
+        "escrita_cache": 3186,
+        "saida": 821,
+        "raciocinio": 279,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 3189,
+        "contexto_final_estimado": 3323,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1463, contexto=1466.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1179, contexto=2645.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=544, contexto=3189."
+        ]
+      },
+      {
+        "sessao": "ses_de6e57c44ffeSz6UIJuJUpdOQH",
+        "agente": "revisor-lgpd",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 2682,
+        "escrita_cache": 2990,
+        "saida": 936,
+        "raciocinio": 547,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 2993,
+        "contexto_final_estimado": 3626,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1043, contexto=1046.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=596, contexto=1642.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1351, contexto=2993."
+        ]
+      },
+      {
+        "sessao": "ses_de6e57c30ffeyvSQbYp7aEBoZA",
+        "agente": "revisor-lgpd",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 15,
+        "cache": 9107,
+        "escrita_cache": 4490,
+        "saida": 1438,
+        "raciocinio": 694,
+        "chamadas_modelo": 5,
+        "contexto_ultima_entrada": 4493,
+        "contexto_final_estimado": 5033,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1043, contexto=1046.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=757, contexto=1803.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1009, contexto=2812.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=646, contexto=3458.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1035, contexto=4493."
+        ]
+      },
+      {
+        "sessao": "ses_de6e57c25ffePkmzu9Xs6VBMCd",
+        "agente": "revisor-lgpd",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 9,
+        "cache": 2390,
+        "escrita_cache": 2889,
+        "saida": 820,
+        "raciocinio": 455,
+        "chamadas_modelo": 3,
+        "contexto_ultima_entrada": 2892,
+        "contexto_final_estimado": 3401,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1043, contexto=1046.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=304, contexto=1350.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=1542, contexto=2892."
+        ]
+      }
+    ],
+    "erros": [],
+    "medicao_completa": false,
+    "total_usd": null
+  }
+}

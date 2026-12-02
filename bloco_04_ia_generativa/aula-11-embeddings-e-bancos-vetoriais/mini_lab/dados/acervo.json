@@ -1,0 +1,98 @@
+[
+  {
+    "id": "N01",
+    "tipo": "portaria",
+    "numero": "101",
+    "ano": 2026,
+    "assunto": "pessoal",
+    "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas."
+  },
+  {
+    "id": "N02",
+    "tipo": "portaria",
+    "numero": "102",
+    "ano": 2026,
+    "assunto": "pessoal",
+    "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas."
+  },
+  {
+    "id": "N03",
+    "tipo": "portaria",
+    "numero": "103",
+    "ano": 2026,
+    "assunto": "pessoal",
+    "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas."
+  },
+  {
+    "id": "N04",
+    "tipo": "portaria",
+    "numero": "104",
+    "ano": 2026,
+    "assunto": "pessoal",
+    "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem."
+  },
+  {
+    "id": "N05",
+    "tipo": "resolucao",
+    "numero": "201",
+    "ano": 2026,
+    "assunto": "tecnologia",
+    "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança."
+  },
+  {
+    "id": "N06",
+    "tipo": "resolucao",
+    "numero": "202",
+    "ano": 2026,
+    "assunto": "tecnologia",
+    "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica."
+  },
+  {
+    "id": "N07",
+    "tipo": "resolucao",
+    "numero": "203",
+    "ano": 2026,
+    "assunto": "tecnologia",
+    "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção."
+  },
+  {
+    "id": "N08",
+    "tipo": "resolucao",
+    "numero": "204",
+    "ano": 2026,
+    "assunto": "tecnologia",
+    "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto."
+  },
+  {
+    "id": "N09",
+    "tipo": "instrucao_normativa",
+    "numero": "301",
+    "ano": 2026,
+    "assunto": "compras",
+    "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo."
+  },
+  {
+    "id": "N10",
+    "tipo": "instrucao_normativa",
+    "numero": "302",
+    "ano": 2026,
+    "assunto": "compras",
+    "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento."
+  },
+  {
+    "id": "N11",
+    "tipo": "instrucao_normativa",
+    "numero": "303",
+    "ano": 2026,
+    "assunto": "compras",
+    "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa."
+  },
+  {
+    "id": "N12",
+    "tipo": "portaria",
+    "numero": "401",
+    "ano": 2026,
+    "assunto": "transparencia",
+    "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados."
+  }
+]

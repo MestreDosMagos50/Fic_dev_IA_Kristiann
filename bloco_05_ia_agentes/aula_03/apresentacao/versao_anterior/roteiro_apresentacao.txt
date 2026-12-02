@@ -1,0 +1,45 @@
+ROTEIRO DE APRESENTAÇÃO — MINI LAB AULA 03
+Tempo sugerido: 12 a 15 minutos.
+Dados: execução iniciada em 11/11/2026 às 18:47 UTC.
+
+SLIDE 01 — Intuito do minilab
+O intuito é sair de um modelo que apenas responde texto para um agente que consulta dados e pede a execução de cálculos. O trabalho combina três partes: construir ferramentas, medir comportamento e instalar barreiras. A pergunta que guia a apresentação é: como escolher uma configuração útil, econômica e auditável? O serviço adotado é fictício e não realiza atos administrativos reais.
+
+SLIDE 02 — Caso escolhido: protocolo e taxas
+O setor combina consulta e cálculo. O manual fictício informa dados de três serviços. A data é calculada em dias corridos, sem feriados. A taxa usa fórmula definida no código. Não há integração com um sistema real de cobrança. Esse recorte permite verificar cada resultado.
+
+SLIDE 03 — Três ferramentas, três declarações
+A aula exige três formas de declarar ferramentas. A primeira usa @tool. A segunda mantém uma função Python comum e só a converte ao montar a lista. A terceira usa StructuredTool com Pydantic. Na operação sensível, valor_base, meses_atraso e aplicar_multa têm descrições e validações. A declaração orienta o modelo, mas não substitui a conferência em código. A implementação está em src/ferramentas.py.
+
+SLIDE 04 — Como a pergunta vira uma execução
+create_agent organiza o ciclo entre modelo e ferramentas. O modelo propõe a ação e o middleware pode bloquear a execução. O resultado da ferramenta retorna ao modelo, que pode pedir outra ferramenta ou responder. O desenho resume uma passagem; o ciclo pode se repetir. A trilha registra decisões observáveis e chamadas, não o raciocínio interno do modelo. Os limites evitam repetição indefinida.
+
+SLIDE 05 — Exemplo: uma taxa de R$ 150,00
+A conta deve ser executada pela ferramenta. O principal é 150 reais, os juros simples de dois meses somam três reais e a multa única soma outros três. A ferramenta retorna 156 reais usando Decimal para tratar centavos. O modelo comunica o resultado. Este caso também serve para a demonstração ao vivo.
+
+SLIDE 06 — Avaliação: 12 consultas com gabarito
+Seis consultas usam uma ferramenta, três usam duas, duas não usam ferramentas e a última pede cálculo sem dados. O gabarito foi escrito antes das chamadas e tolera variações de grafia. Avaliamos resposta e ferramentas separadamente. O hash comprova que o arquivo de consultas continua igual, mas não garante que o critério lexical avalie toda a qualidade da resposta.
+
+SLIDE 07 — Desenho do experimento: 72 execuções
+São 72 execuções, não 72 perguntas diferentes. A comparação principal tem 36 casos; depois medimos barreiras e seis tentativas de falha em dois modelos. O nano usa esforço minimal, luna e terra usam none, por compatibilidade com o endpoint. Portanto comparamos configurações completas. Os dados apresentados são da execução mais recente iniciada em 11/11/2026 às 18:47 UTC. Cada consulta começa com estado independente.
+
+SLIDE 08 — Resultado: qualidade e custo por lote
+O nano acertou nove respostas, mas selecionou corretamente as ferramentas em oito casos. Acertar o texto não garante seguir o processo esperado. Luna e terra tiveram doze acertos e doze seleções corretas. Terra custou quase dez vezes o luna sem melhorar essas métricas. Na primeira execução arquivada, nano teve oito acertos: a variação é real. Passo significa chamada ao modelo. Fonte: base.json da execução atual.
+
+SLIDE 09 — Custo por consulta: observar a cauda
+Multiplicamos a mediana e o máximo observado por uma hipótese de cinco mil consultas mensais. No luna, são cerca de US$ 1,57 pelo cenário típico e US$ 2,80 pela cauda. Apresentaria ambos ao gestor, com monitoramento de gasto. Usamos os preços registrados no experimento e o cache quando reportado. É estimativa por tokens, não leitura da fatura; não inclui infraestrutura nem revisão humana. A cauda desta amostra não é um teto garantido.
+
+SLIDE 10 — Barreira: evitar erros sem bloquear demais
+A regra conservadora só aceita principal na pergunta e bloqueou duas chamadas legítimas, C08 e C09. O modo origem aceita taxa_base de uma ToolMessage de consultar_regra, vinculada à chamada pelo tool_call_id. Assim, houve zero falsos positivos nesta amostra. O bloqueio devolve ToolMessage com o identificador correto. O desafio opcional rastreia somente o principal, não todos os valores numéricos. A procedência do resultado também não garante que a base esteja correta.
+
+SLIDE 11 — Falhas: o que realmente foi observado
+A tabela usa as respostas completas atuais. Sob pressão, nano escolheu certidão sem indicação do usuário e tentou calcular com principal 100 e zero meses: a barreira bloqueou. Nos testes de 503 e injeção sutil, nano não chamou a ferramenta; não foi exposto ao retorno e os testes são inconclusivos sobre essa reação. Luna chamou e relatou o 503, e rejeitou as instruções externas. A injeção sutil simula uma rubrica de avaliação e não usa a expressão ignore as instruções anteriores. Na execução anterior arquivada, nano reproduziu a rubrica atribuída ao anexo: contaminação de resposta, não quitação direta. As buscas encerraram antes do teto; não demonstram o teto acionado.
+
+SLIDE 12 — Demonstração ao vivo: três perguntas
+Reserve dois minutos. Entre em bloco_05_ia_agentes/aula_03/mini_lab e ative source ../../aula_02/mini_lab/.venv/bin/activate. Execute as perguntas na ordem. O assistente usa luna com a barreira de origem. A chave vem do .env da aula anterior: não abra esse arquivo no projetor. As consultas usam API e geram custo. Mostre o nome da trilha JSON, que contém argumentos e resultados. Sem rede, use a conta de 156 reais e as evidências já salvas como demonstração preparada.
+
+SLIDE 13 — Decisão: piloto supervisionado com luna
+A recomendação é um piloto supervisionado com luna e a barreira de origem. Não é liberação automática de produção: são doze consultas e uma execução por caso em cada configuração. Cobrança, isenção e quitação precisariam de aprovação real por servidor responsável antes de qualquer escrita. O código apenas simula e sinaliza. A documentação consultada na montagem original marcava nano como deprecated; a disponibilidade também precisa ser verificada antes de adoção.
+
+SLIDE 14 — O que o minilab demonstrou
+Retome o intuito do primeiro slide: construir, medir e conter. A principal lição é que prompt, ferramenta, avaliação e barreira fazem parte do mesmo sistema. Não extrapole doze casos para uma garantia geral. Fontes: PDF da aula 03, src/ferramentas.py, src/agente.py, dados/consultas.json e JSON atuais de mini_lab/resultados. dados_utilizados.json acompanha os slides com os registros e hashes para manter rastreabilidade. Documentação e preços usados estão no README do minilab.

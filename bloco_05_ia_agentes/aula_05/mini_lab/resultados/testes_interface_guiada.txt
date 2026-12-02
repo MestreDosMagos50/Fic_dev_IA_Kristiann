@@ -1,0 +1,13 @@
+a primeira tela tem uma ação principal, explica o exercício e não pede configuração
+começar deixa o exemplo completo selecionado sem exigir que a pessoa preencha campos
+o caminho guiado explica uma etapa por vez e leva até a resposta
+um ajuste vazio recebe orientação na própria tela e não altera o pedido
+a pessoa consegue pedir uma nova versão e aprovar usando os botões visíveis
+os outros dois exemplos mostram a resposta sem pedir uma aprovação que não existe
+Meus atendimentos permite retomar uma resposta pendente sem criar outro pedido
+o painel conectado usa a demonstração gratuita por padrão e mantém os dados no computador
+a IA real só é solicitada depois da escolha explícita da pessoa
+falha da IA recebe explicação compreensível e preserva o pedido selecionado
+a área opcional conserva os exemplos e a comparação do desafio
+
+OK

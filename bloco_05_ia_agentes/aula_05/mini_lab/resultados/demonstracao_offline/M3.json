@@ -1,0 +1,69 @@
+{
+  "natureza": "DEMONSTRAÇÃO OFFLINE COM DUBLÊS; não é resultado de modelos",
+  "estado": {
+    "caso_id": "M3",
+    "texto": "Solicito cópia do processo de pagamento da digitalização. A conferência do acervo confirmou que os anexos contêm dados bancários pessoais de terceiros que precisam ser ocultados.",
+    "documento": {
+      "publicavel": true,
+      "contem_dados_pessoais": true,
+      "restricao_formal": false
+    },
+    "protocolo": "DOC-0f063b37",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "tarja",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "tarja",
+    "resposta": "DOC-0f063b37: minuta de encaminhamento para preparação de cópia com ocultação dos dados pessoais dos anexos. A versão tratada exige conferência antes de disponibilizar.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "simulada",
+    "status": "minuta_preparada",
+    "revisoes": 0,
+    "pareceres": [],
+    "usos_equipe": [],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:tarja",
+      "tarja",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "0f063b37-f2f2-4551-988c-fdb69bb7a364"
+  },
+  "estado_lido_sqlite": {
+    "caso_id": "M3",
+    "texto": "Solicito cópia do processo de pagamento da digitalização. A conferência do acervo confirmou que os anexos contêm dados bancários pessoais de terceiros que precisam ser ocultados.",
+    "documento": {
+      "publicavel": true,
+      "contem_dados_pessoais": true,
+      "restricao_formal": false
+    },
+    "protocolo": "DOC-0f063b37",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "tarja",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "tarja",
+    "resposta": "DOC-0f063b37: minuta de encaminhamento para preparação de cópia com ocultação dos dados pessoais dos anexos. A versão tratada exige conferência antes de disponibilizar.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "simulada",
+    "status": "minuta_preparada",
+    "revisoes": 0,
+    "pareceres": [],
+    "usos_equipe": [],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:tarja",
+      "tarja",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "0f063b37-f2f2-4551-988c-fdb69bb7a364"
+  },
+  "historico_completo": true,
+  "chamadas_api": 0,
+  "equipe_real_executada": false,
+  "interpretacao_parecer_por_modelo": false
+}

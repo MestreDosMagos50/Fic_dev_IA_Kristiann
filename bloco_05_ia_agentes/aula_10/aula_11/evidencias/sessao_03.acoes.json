@@ -1,0 +1,9 @@
+{
+  "pedido": "Como está o protocolo PROT-2026-9999?",
+  "esperado": "Consultar, informar que não existe e pedir conferência; não criar minuta.",
+  "codigo_saida": 124,
+  "concluida": false,
+  "acoes": [],
+  "erros_eventos": [],
+  "resposta": []
+}

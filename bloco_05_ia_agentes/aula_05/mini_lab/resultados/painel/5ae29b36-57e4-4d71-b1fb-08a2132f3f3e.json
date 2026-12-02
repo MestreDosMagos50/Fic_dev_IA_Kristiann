@@ -1,0 +1,42 @@
+{
+  "criado_em": "2026-11-13T18:38:04.936630+00:00",
+  "atualizado_em": "2026-11-13T18:38:05.852677+00:00",
+  "estado": {
+    "motor": "didatico",
+    "caso_id": "M3",
+    "texto": "Solicito cópia do processo de pagamento da digitalização. A conferência do acervo confirmou que os anexos contêm dados bancários pessoais de terceiros que precisam ser ocultados.",
+    "documento": {
+      "publicavel": true,
+      "contem_dados_pessoais": true,
+      "restricao_formal": false
+    },
+    "protocolo": "DOC-5ae29b36",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "tarja",
+    "motivo": "Política didática aplicada em código aos metadados conferidos.",
+    "ramo": "tarja",
+    "resposta": "DOC-5ae29b36: minuta de encaminhamento para preparação de cópia com ocultação dos dados pessoais dos anexos. A versão tratada exige conferência antes de disponibilizar.",
+    "modo_classificacao": "regra",
+    "modo_revisao": "pendente",
+    "status": "minuta_preparada",
+    "revisoes": 0,
+    "pareceres": [],
+    "usos_equipe": [],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:tarja",
+      "tarja",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "5ae29b36-57e4-4d71-b1fb-08a2132f3f3e"
+  },
+  "pendente": false,
+  "sqlite_conferido": true,
+  "historico_completo": true,
+  "requisicoes": [],
+  "chamadas_http": 0,
+  "modelo_real": false
+}

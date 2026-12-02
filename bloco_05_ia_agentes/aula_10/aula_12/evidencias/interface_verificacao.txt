@@ -1,0 +1,8 @@
+test_nao_exporta_entradas_brutas_ou_credenciais (__main__.InterfaceAula12.test_nao_exporta_entradas_brutas_ou_credenciais) ... ok
+test_origens_separadas_e_delegacoes_da_execucao_real (__main__.InterfaceAula12.test_origens_separadas_e_delegacoes_da_execucao_real) ... ok
+test_snapshot_preserva_nulos_e_nao_permite_fechar_script (__main__.InterfaceAula12.test_snapshot_preserva_nulos_e_nao_permite_fechar_script) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK

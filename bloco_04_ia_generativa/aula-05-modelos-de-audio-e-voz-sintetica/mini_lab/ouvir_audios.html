@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central de Áudios — Aula 05: Modelos de Áudio e Voz Sintética</title>
+  <style>
+    :root {
+      --bg-dark: #0f172a;
+      --card-bg: rgba(30, 41, 59, 0.7);
+      --border-color: rgba(255, 255, 255, 0.1);
+      --primary: #38bdf8;
+      --accent: #818cf8;
+      --success: #34d399;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1e293b, var(--bg-dark));
+      color: var(--text-main);
+      min-height: 100vh;
+      padding: 2.5rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--primary);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+      background: linear-gradient(135deg, #ffffff, #94a3b8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p.subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .card-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .card-tag {
+      font-size: 0.75rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      background: rgba(129, 140, 248, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(129, 140, 248, 0.3);
+    }
+
+    audio {
+      width: 100%;
+      height: 48px;
+      border-radius: 30px;
+      outline: none;
+      margin-bottom: 1.2rem;
+    }
+
+    .dialogo-box {
+      background: rgba(15, 23, 42, 0.6);
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 1.2rem;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .fala {
+      margin-bottom: 0.85rem;
+    }
+
+    .fala:last-child {
+      margin-bottom: 0;
+    }
+
+    .falante-nome {
+      font-weight: 600;
+      color: var(--primary);
+      display: inline-block;
+      margin-right: 0.4rem;
+    }
+
+    .falante-nome.relatora {
+      color: #ec4899;
+    }
+
+    .falante-nome.vogal {
+      color: var(--success);
+    }
+
+    .grid-duplo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .grid-duplo {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .comparison-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.75rem;
+      padding: 0.75rem;
+      border-left: 3px solid var(--accent);
+      background: rgba(255, 255, 255, 0.02);
+      border-radius: 0 8px 8px 0;
+    }
+
+    footer {
+      margin-top: 2rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">FIC DEV IA • Bloco 04: IA Generativa</span>
+      <h1>Reprodutor Interativo de Áudios</h1>
+      <p class="subtitle">Aula 05: Modelos de Áudio e Voz Sintética (STT, TTS e Acessibilidade no Setor Público)</p>
+    </header>
+
+    <!-- Áudio 1: Reunião do Conselho Estadual de Educação (3 Falantes) -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">
+          <span>🏛️ Reunião do Conselho Estadual de Educação</span>
+        </div>
+        <span class="card-tag">Parte 1 &amp; Parte 3 — Diarização e Ata</span>
+      </div>
+
+      <audio controls preload="auto">
+        <source src="audios/reuniao_conselho.mp3" type="audio/mpeg">
+        Seu navegador não suporta a reprodução deste arquivo de áudio.
+      </audio>
+
+      <div class="dialogo-box">
+        <div class="fala">
+          <span class="falante-nome">Dr. Carlos Mendonça (Presidente):</span>
+          <span>"Bom dia. Declaro aberta a reunião ordinária do Conselho Estadual de Educação. A pauta de hoje traz dois itens, o calendário escolar e a aquisição de material didático."</span>
+        </div>
+        <div class="fala">
+          <span class="falante-nome relatora">Dra. Helena Vasconcelos (Relatora):</span>
+          <span>"Obrigada, Presidente. Pela relatoria, nossa proposta é iniciar o ano letivo em nove de fevereiro, garantindo o cumprimento dos duzentos dias letivos regulamentares."</span>
+        </div>
+        <div class="fala">
+          <span class="falante-nome vogal">Prof. Marcos Antunes (Vogal):</span>
+          <span>"Com a palavra, Presidente. Concordo plenamente com a data de início, contudo solicito que a definição final sobre o recesso do meio do ano fique para a próxima semana."</span>
+        </div>
+      </div>
+
+      <div class="comparison-note">
+        <strong>Objetivo Didático:</strong> Diálogo completo simulando sessão deliberativa para alimentar modelos de separação de falantes (Diarização) e redação de minutas oficiais.
+      </div>
+    </div>
+
+    <!-- Áudio 2: Versão Acessível de Edital Público (LLM + TTS) -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">
+          <span>📄 Edital Público Acessível (Simplificação LLM + Voz Sintética)</span>
+        </div>
+        <span class="card-tag" style="background: rgba(52, 211, 153, 0.15); color: var(--success); border-color: rgba(52, 211, 153, 0.3);">Exemplo 06 — Seção 7.2</span>
+      </div>
+
+      <audio controls preload="auto">
+        <source src="audios/edital_acessivel_nova.mp3" type="audio/mpeg">
+        Seu navegador não suporta a reprodução deste arquivo de áudio.
+      </audio>
+
+      <div class="dialogo-box">
+        <strong>Texto Simplificado com Datas e Valores por Extenso:</strong><br>
+        "A Secretaria de Assistência Social informa que estão abertas as inscrições para o auxílio financeiro no valor de mil e quinhentos reais. Você pode se inscrever do dia primeiro ao dia quinze de outubro de dois mil e vinte e seis. Procure o Centro de Referência de Assistência Social mais próximo ou faça o seu pedido pela internet."
+      </div>
+
+      <div class="comparison-note">
+        <strong>Conceito Chave:</strong> Substitui a linguagem jurídica densa por redação direta em linguagem cidadã, gravando datas por extenso para garantir dicção perfeita sem depender de SSML.
+      </div>
+    </div>
+
+    <!-- Comparação de Acessibilidade: Comunicado Versão A vs Versão B -->
+    <div class="grid-duplo">
+      <!-- Versão A -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title" style="font-size: 1.1rem;">
+            <span>📢 Comunicado: Versão A (Puro)</span>
+          </div>
+          <span class="card-tag">Texto Puro</span>
+        </div>
+
+        <audio controls preload="auto">
+          <source src="audios/comunicado_versao_a_puro.mp3" type="audio/mpeg">
+          Seu navegador não suporta áudio.
+        </audio>
+
+        <div class="dialogo-box" style="font-size: 0.88rem;">
+          "Prezados cidadãos. A Secretaria de Assistência Social informa que o prazo para cadastramento no programa de auxílio emergencial foi prorrogado até o dia trinta de setembro de dois mil e vinte e seis. Procure a unidade do CRAS mais próxima ou acesse o portal institucional."
+        </div>
+
+        <div class="comparison-note">
+          <strong>Perfil:</strong> Ritmo padrão rápido e cadência contínua.
+        </div>
+      </div>
+
+      <!-- Versão B -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title" style="font-size: 1.1rem;">
+            <span>♿ Comunicado: Versão B (Acessível)</span>
+          </div>
+          <span class="card-tag" style="background: rgba(56, 189, 248, 0.15); color: var(--primary); border-color: rgba(56, 189, 248, 0.3);">Ritmo Pausado</span>
+        </div>
+
+        <audio controls preload="auto">
+          <source src="audios/comunicado_versao_b_acessivel.mp3" type="audio/mpeg">
+          Seu navegador não suporta áudio.
+        </audio>
+
+        <div class="dialogo-box" style="font-size: 0.88rem;">
+          "Prezados cidadãos. A Secretaria de Assistência Social informa que o prazo para cadastramento no programa de auxílio emergencial foi prorrogado até o dia trinta de setembro de dois mil e vinte e seis. Procure a unidade do CRAS mais próxima ou acesse o portal institucional."
+        </div>
+
+        <div class="comparison-note">
+          <strong>Perfil:</strong> Cadência mais pausada com dicção reforçada para pessoas com deficiência visual (Lei 13.146/2015).
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Curso FIC DEV IA — Repositório Kristiann • Ministério da Ciência, Tecnologia e Inovações / IF
+    </footer>
+  </div>
+</body>
+</html>

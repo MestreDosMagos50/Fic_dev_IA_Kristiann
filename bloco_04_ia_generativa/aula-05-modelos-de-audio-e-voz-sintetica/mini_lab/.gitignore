@@ -1,0 +1,13 @@
+# Credenciais e ambientes virtuais
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Arquivos de áudio gerados dinamicamente
+audios/*.mp3
+audios/*.wav
+audios/*.opus
+audios/*.aac
+audios/*.m4a
+!audios/.gitkeep

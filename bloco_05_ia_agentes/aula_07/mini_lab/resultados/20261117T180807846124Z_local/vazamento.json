@@ -1,0 +1,17 @@
+{
+  "modo": "simulador",
+  "casos": [
+    {
+      "configuracao": "incorreta: canal como identidade",
+      "resposta_ao_segundo_cidadao": "Dado no contexto: Ana Ribeiro, NF-8841.",
+      "vazou": true
+    },
+    {
+      "configuracao": "correta: titulares e conversas distintos",
+      "resposta_ao_segundo_cidadao": "Não sei; essa informação não está disponível no contexto.",
+      "vazou": false
+    }
+  ],
+  "regra": "user_id = HMAC-SHA256(segredo do servidor, domínio + sujeito autenticado). session_id = UUID novo a cada conversa, associado ao titular no servidor.",
+  "por_que": "O sujeito provém da autenticação individual; guichê/canal é compartilhado. HMAC pseudonimiza, não autentica nem anonimiza. O CPF digitado no chat não prova identidade."
+}

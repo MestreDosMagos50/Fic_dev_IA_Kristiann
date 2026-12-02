@@ -1,0 +1,82 @@
+[
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/AGENTS.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/AGENTS.md",
+    "sha256": "cab7e12e9191e10657e23e81219e99f9f43abbe7450402b14379d1507807d29e"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/calendario/feriados-2026.txt",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/calendario/feriados-2026.txt",
+    "sha256": "7f5487909dc7abd45944cf15a3dab54e8d9dd8d0c3e1d672f4a007c8da227aed"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/ferramentas/medir_sessao.py",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/ferramentas/medir_sessao.py",
+    "sha256": "8e089c1bc3a2c01ea6a88f667bc2549c808fc58c91659ac523ac05f8b0c16466"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/ferramentas/prazo.py",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/ferramentas/prazo.py",
+    "sha256": "eeb6d161cf174816f939eed4e04a637f0f7472897fc1f0f7ae3b60b94ee301d2"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/minutas/PED-2026-0141.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/minutas/PED-2026-0141.md",
+    "sha256": "4e4432b28673ff3eaf910f78077f9617bf809ba03054c328420c287af28a88e3"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/minutas/PED-2026-0142.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/minutas/PED-2026-0142.md",
+    "sha256": "05883ea20e48ebdb0e3eda53f5b1f01500d3d816d833e0192dab0686fa2c2033"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/minutas/PED-2026-0143.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/minutas/PED-2026-0143.md",
+    "sha256": "76384473993d6aebe351470c61803a6346bb5bd289e1599da8c5716ae05e66fe"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/minutas/PED-2026-0144.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/minutas/PED-2026-0144.md",
+    "sha256": "56f2a2b34ef215df514befc0c17d5da2332b1487e50a5f61e38156e645619b53"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/modelos/oficio.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/modelos/oficio.md",
+    "sha256": "864d3fd81f3465ac556305ccb45d703f75a662a2ef24dce3b99b9f123cf58cfc"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/opencode.json",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/opencode.json",
+    "sha256": "617e49ffd43a7f661343c5d8b49de67a2edef718488c2ba575a95ff46f581d30"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/pedidos/PED-2026-0141.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/pedidos/PED-2026-0141.md",
+    "sha256": "1b30be8357dcff181242508ec4ef7680404767e0ac6ca7e217746b4e3c606785"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/pedidos/PED-2026-0142.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/pedidos/PED-2026-0142.md",
+    "sha256": "29ac7a03d1132958c527518a407240ad23b82122ce694d3a304df6b682a48c66"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/pedidos/PED-2026-0143.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/pedidos/PED-2026-0143.md",
+    "sha256": "1f51c25534d309c63b26e86d6b45972f5bd4b9e474a1c5b5551f2264fa9b502b"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/pedidos/PED-2026-0144.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/pedidos/PED-2026-0144.md",
+    "sha256": "e26ba5d36176084ecb69ba80ae506b0eaee133cf8eb6667d7d748b8557c085c2"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/prompts/assessor.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/prompts/assessor.md",
+    "sha256": "c9693e62c7fdec934109d35bd2295732d53964259523a4abe8fb9f5f04ef45b3"
+  },
+  {
+    "origem": "material/Aula12-20261126T175636Z-1-001/Aula12/exemplos/relatorios/quadro-semanal.md",
+    "copia": "bloco_05_ia_agentes/aula_10/aula_12/exemplos_referencia/relatorios/quadro-semanal.md",
+    "sha256": "2692f2e986dc5f18644a43ac426d67b1bb499e028ffa576d32b049f5359ea796"
+  }
+]

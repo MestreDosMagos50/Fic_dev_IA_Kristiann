@@ -1,0 +1,6 @@
+{
+  "testes_unitarios": 6,
+  "passaram": true,
+  "consulta_real": "teste_tutor_opencode.json",
+  "observacao": "As seis verificações unitárias usam eventos simulados. A consulta real foi feita separadamente com o próprio OpenCode."
+}

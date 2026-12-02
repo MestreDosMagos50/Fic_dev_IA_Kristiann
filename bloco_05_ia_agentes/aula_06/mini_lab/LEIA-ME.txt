@@ -1,0 +1,72 @@
+AULA 06 — MINILAB GUIADO — BLOCO 05
+
+1. ABRA UM TERMINAL E ENTRE NA PASTA
+
+cd /home/ficdevia-16-tarde/projetos/Fic_dev_IA_Kristiann/bloco_05_ia_agentes/aula_06/mini_lab
+
+2. INICIE A INTERFACE
+
+bash abrir_painel.sh
+
+As dependências da interface já estão instaladas neste computador.
+Em outro computador, o script cria o ambiente e instala as dependências da
+tela se necessário; essa primeira instalação precisa de internet.
+
+3. ABRA O NAVEGADOR
+
+http://127.0.0.1:8506
+
+Mantenha o terminal aberto enquanto usa a interface.
+
+4. SIGA O EXEMPLO GUIADO
+
+Deixe o modo "Demonstração sem API" selecionado.
+Clique em "Começar exemplo guiado" e depois em "Próxima etapa".
+Observe de onde vem a data e como ela é usada no cálculo do prazo.
+No final, salve a demonstração e visite "5 · Resultados".
+
+5. EXPLORE AS OUTRAS PARTES
+
+"1 · Fontes e ferramentas": consulte processos, prazos, manual e débitos.
+"3 · Verificações": entenda ordem, descrição das funções, CPF e falhas.
+"4 · Revisor de minutas": selecione M1, M2 ou M3 e clique em
+"Carregar minuta de exemplo". Depois clique em "Revisar".
+Leia as pendências, ajuste o texto e marque a conferência para baixar.
+Use a lista de faltas esperadas para registrar o que a sugestão apontou.
+
+A demonstração usa dados fictícios e funções Python. As sugestões de redação
+foram preparadas para o exercício; não são respostas novas de um modelo.
+
+6. PARA EXECUTAR COM OPENAI
+
+Abra outro terminal, entre na mesma pasta do passo 1 e execute:
+
+.venv/bin/python -m pip install -r requirements.txt
+
+Volte à interface e selecione "OpenAI" na barra lateral.
+A chave é lida automaticamente do .env da aula 02 do bloco 05.
+Não é necessário copiar ou colar a chave na tela.
+Esse modo precisa de internet, Agno instalado e acesso ao modelo configurado;
+as chamadas podem consumir créditos da API.
+Os experimentos completos ficam na seção "3 · Verificações".
+
+Para executar todos os experimentos pelo terminal:
+
+.venv/bin/python executar.py --etapa todas
+
+Para rodar os testes locais:
+
+.venv/bin/python -m unittest -v testes testes_painel
+
+7. PARA ENCERRAR
+
+No terminal em que a interface está aberta, pressione Ctrl+C.
+
+SE A PORTA 8506 JÁ ESTIVER OCUPADA
+
+PORTA_AULA06=8507 bash abrir_painel.sh
+
+Depois abra http://127.0.0.1:8507.
+
+Os resultados ficam na pasta resultados/. As conferências e demonstrações da
+interface ficam em resultados/interface/, identificadas pelo modo de execução.

@@ -1,0 +1,14 @@
+configuracao,rubrica,fidelidade,utilidade,chamadas,tokens,segundos,usd_producao_estimado,usd_juiz_estimado
+delegacao_false,6/6,5,5,3,5397,14.822,0.002858,0.005636
+delegacao_true,6/6,5,5,3,6232,14.36,0.002928,0.005686
+desafio_agente_unico,6/6,5,5,3,6561,16.802,0.003341,0.006136
+falha_com_guardrail,6/6,5,5,4,8423,23.366,0.004480,0.005632
+falha_sem_guardrail,6/6,2,3,3,6439,19.084,0.003640,0.005922
+rodada1_chamada_unica,6/6,5,5,1,1053,5.529,0.000752,0.005348
+rodada1_equipe_com_backstory,6/6,5,5,3,6543,18.358,0.003648,0.005574
+rodada1_equipe_estruturada,6/6,5,5,3,6832,17.456,0.003455,0.005744
+rodada1_equipe_sem_backstory,6/6,5,5,3,5982,19.382,0.003158,0.004982
+rodada2_chamada_unica,6/6,5,5,1,1046,5.136,0.000743,0.005082
+rodada2_equipe_com_backstory,6/6,5,5,3,6049,16.709,0.003169,0.005138
+rodada2_equipe_estruturada,6/6,5,5,3,7164,20.904,0.003714,0.005922
+rodada2_equipe_sem_backstory,6/6,5,5,3,6192,18.663,0.003299,0.005130

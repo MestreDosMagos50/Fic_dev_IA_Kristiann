@@ -1,0 +1,52 @@
+{
+  "iniciado_utc": "2026-11-12T18:10:27.070073+00:00",
+  "rubrica_definida_antes_da_execucao": true,
+  "hashes": {
+    "dados/dossie_projeto.md": "2057d2f21419ec3cef01507ddabcd57096eaed9a9e99d488c6b7650491836c71",
+    "dados/fonte_publica.html": "833f914cfcbf580e622817c57f8a2b80beac32197a59453aec8b1971ff22cd62",
+    "dados/proveniencia.json": "e188d5fc82b0d0b3e757d15f6f192e5d1b4dfb5bb86170fbf4d19697dd8caab1",
+    "dados/referencia.json": "7d23bf865e8d969abb5dd5c57fb2661b1c13c87c446c1cff57e3415897ce3857",
+    "dados/rubrica.json": "7deabd9878fed05f7b95c053657c7c428d9d8ef10abaafe79ebd43f87e5a1b9f",
+    "src/avaliacao.py": "d5ecc360ecd46691451603da7672173ae1918ec3d0f4643331e3eead94b79f30",
+    "src/config.py": "4398246c46a74375ef750592d494ccc94a8e15bc974b4e45c2b678438cb13c18",
+    "src/equipe.py": "d8fd264df1c127bc3ca7cfe73f7f4a56f01bd709363b7c410920f670f3fbdd7d",
+    "src/esquemas.py": "ae806804b0879f8b82e4810088efc34fd42f35d965b6038fd8d704eb9570ade4",
+    "src/executar.py": "9af47ebcfc6ce4c9732c7de73a14b70109a5fbe0ccdc69f1af8faa2ad1d242f2",
+    "src/medicao.py": "1f3f9b600e27352c0ce73d04992d9078991ca1b3f86b9640e6330dfb310b444b",
+    "src/relatorio.py": "6ce6cc2c05fe0ab6c7278f15035a6e33ab093ad16d9383d4701d84cf1caa3af7",
+    "src/testes.py": "474298ffed165b7be560d6e61354a9dde831d87515cf1aa33fc33f80e60d0617"
+  },
+  "modelo": "gpt-5.6-luna",
+  "juiz": "gpt-5.6-terra",
+  "temperatura": 1,
+  "reasoning_effort": "none",
+  "python": "3.13.18",
+  "versoes": {
+    "crewai": "1.15.40",
+    "openai": "2.54.0",
+    "pydantic": "2.12.5",
+    "python-dotenv": "1.2.4"
+  },
+  "tarifas_usd_milhao_estimadas": {
+    "gpt-5.6-luna": [
+      0.2,
+      0.02,
+      1.2
+    ],
+    "gpt-5.6-terra": [
+      2.0,
+      0.2,
+      12.0
+    ]
+  },
+  "origem_tarifas": "Referência do curso/aula 03; não comprovante de faturamento",
+  "desenho": "Mesma entrada, instrução principal, modelo e limite; duas rodadas, ordem invertida na segunda.",
+  "orcamento_agentes": {
+    "max_iter": 4,
+    "max_rpm": 20,
+    "max_execution_time": 180,
+    "max_retry_limit": 0,
+    "respect_context_window": false
+  },
+  "limite_saida_tokens": 1800
+}

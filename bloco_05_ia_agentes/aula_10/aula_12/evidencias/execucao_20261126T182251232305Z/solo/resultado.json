@@ -1,0 +1,55 @@
+{
+  "modo": "solo",
+  "agente": "build",
+  "comando": "rotina-solo",
+  "codigo_saida": 0,
+  "sessao": "ses_de6e4f43dffeOBu7FoRLvFQC5b",
+  "terminou": true,
+  "concluida": false,
+  "delegacoes": 0,
+  "erros_exportacao": [],
+  "erros_eventos": [],
+  "minutas": 4,
+  "validacao": {
+    "valido": false,
+    "minutas": 4,
+    "erros": [
+      "PED-2026-0141.md: estrutura incompleta ([a preencher]).",
+      "PED-2026-0142.md: estrutura incompleta ([a preencher]).",
+      "PED-2026-0143.md: estrutura incompleta ([a preencher]).",
+      "PED-2026-0144.md: estrutura incompleta ([a preencher])."
+    ],
+    "limite": "Checagem local não certifica LGPD, envio, autoria nem execução de subagentes."
+  },
+  "medicao": {
+    "sessoes": [
+      {
+        "sessao": "ses_de6e4f43dffeOBu7FoRLvFQC5b",
+        "agente": "build",
+        "modelo": "gpt-5.6-luna",
+        "entrada": 21,
+        "cache": 48013,
+        "escrita_cache": 14214,
+        "saida": 4584,
+        "raciocinio": 800,
+        "chamadas_modelo": 7,
+        "contexto_ultima_entrada": 14217,
+        "contexto_final_estimado": 14567,
+        "custo_usd": null,
+        "filhas": [],
+        "avisos": [
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=4364, contexto=4367.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=2753, contexto=7120.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=515, contexto=7635.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=672, contexto=8307.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=795, contexto=9102.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=2398, contexto=11500.",
+          "Custo indisponível para modelo=gpt-5.6-luna, escrita_cache=2717, contexto=14217."
+        ]
+      }
+    ],
+    "erros": [],
+    "medicao_completa": false,
+    "total_usd": null
+  }
+}

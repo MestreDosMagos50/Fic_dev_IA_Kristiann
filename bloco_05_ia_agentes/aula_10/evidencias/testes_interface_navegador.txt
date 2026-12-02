@@ -1,0 +1,73 @@
+{
+  "testes": [
+    {
+      "nome": "Conversa inicial e cinco etapas",
+      "passou": true
+    },
+    {
+      "nome": "Sem carregamentos externos",
+      "passou": true
+    },
+    {
+      "nome": "Avançar mostra regras",
+      "passou": true
+    },
+    {
+      "nome": "Trilha e conferência completas",
+      "passou": true
+    },
+    {
+      "nome": "Totais reais no painel",
+      "passou": true
+    },
+    {
+      "nome": "Diagnósticos reais sem nomes de servidores",
+      "passou": true
+    },
+    {
+      "nome": "Pergunta livre sobre custo",
+      "passou": true
+    },
+    {
+      "nome": "Resposta fora do roteiro explicita o limite",
+      "passou": true
+    },
+    {
+      "nome": "Perguntas são texto, sem injeção HTML",
+      "passou": true
+    },
+    {
+      "nome": "Links de evidências existem no projeto",
+      "passou": true
+    },
+    {
+      "nome": "Abas navegáveis por teclado",
+      "passou": true
+    },
+    {
+      "nome": "Reiniciar limpa trilha e perguntas",
+      "passou": true
+    },
+    {
+      "nome": "Celular sem rolagem horizontal",
+      "passou": true
+    },
+    {
+      "nome": "Exportações de conversa e resumo disponíveis",
+      "passou": true
+    },
+    {
+      "nome": "Servidor seleciona perguntas livres pelo OpenCode",
+      "passou": true
+    },
+    {
+      "nome": "Pergunta livre passa pelo servidor e identifica IA",
+      "passou": true
+    },
+    {
+      "nome": "Sem exceções JavaScript",
+      "passou": true
+    }
+  ],
+  "erros": []
+}

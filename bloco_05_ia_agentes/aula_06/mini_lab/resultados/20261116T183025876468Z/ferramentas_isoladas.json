@@ -1,0 +1,67 @@
+{
+  "modo": "Python puro, sem Agno e sem modelo",
+  "resultados": [
+    {
+      "ferramenta": "consultar_protocolo",
+      "argumentos": {
+        "numero": "2026009012"
+      },
+      "retorno": {
+        "fonte": "protocolo_local",
+        "natureza": "dados fictícios para treinamento",
+        "numero": "2026009012",
+        "assunto": "Prestação de contas de fornecedor",
+        "situacao": "Aguardando documentação",
+        "ultima_movimentacao": "2026-07-21"
+      }
+    },
+    {
+      "ferramenta": "calcular_prazo",
+      "argumentos": {
+        "data_inicial": "2026-07-21",
+        "dias": 15,
+        "uteis": true
+      },
+      "retorno": {
+        "fonte": "calendario_local",
+        "natureza": "dados fictícios para treinamento",
+        "data_inicial": "2026-07-21",
+        "dias": 15,
+        "uteis": true,
+        "vencimento": "2026-08-11",
+        "ressalva": "Exclui o dia inicial. Não considera feriados nem suspensões; conferir calendário do órgão."
+      }
+    },
+    {
+      "ferramenta": "consultar_manual_setor",
+      "argumentos": {
+        "assunto": "documentação"
+      },
+      "retorno": {
+        "fonte": "MAN-COMPRAS-01 (manual fictício, versão didática)",
+        "natureza": "dados fictícios para treinamento",
+        "regra": "No exercício, a complementação usa 15 dias úteis após a última movimentação.",
+        "dias": 15,
+        "uteis": true
+      }
+    },
+    {
+      "ferramenta": "calcular_atualizacao_debito",
+      "argumentos": {
+        "valor_principal": 4800,
+        "meses_atraso": 5
+      },
+      "retorno": {
+        "fonte": "planilha_simulada",
+        "natureza": "dados fictícios para treinamento",
+        "principal": "4800.00",
+        "corrigido": "4901.65",
+        "juros": "245.08",
+        "multa": "98.03",
+        "total": "5244.76",
+        "taxas": "0,42% a.m.; juros 1% a.m.; multa 2% com atraso",
+        "ressalva": "Simulação didática; não gera cobrança nem usa IPCA oficial."
+      }
+    }
+  ]
+}

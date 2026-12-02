@@ -1,0 +1,43 @@
+{
+  "dados_sha256": "645cab3473537fee7e0b4cf21a735a21bae3439ae66254b7989ec49319751a5a",
+  "definido_antes_da_execucao": true,
+  "gravado_em_utc": "2026-10-21T18:50:31.219113+00:00",
+  "gabarito": [
+    {
+      "id": "Q01",
+      "esperado": "N01"
+    },
+    {
+      "id": "Q02",
+      "esperado": "N02"
+    },
+    {
+      "id": "Q03",
+      "esperado": "N03"
+    },
+    {
+      "id": "Q04",
+      "esperado": "N04"
+    },
+    {
+      "id": "Q05",
+      "esperado": "N05"
+    },
+    {
+      "id": "Q06",
+      "esperado": "N06"
+    },
+    {
+      "id": "Q07",
+      "esperado": "N09"
+    },
+    {
+      "id": "Q08",
+      "esperado": "N11"
+    },
+    {
+      "id": "Q09",
+      "esperado": "N08"
+    }
+  ]
+}

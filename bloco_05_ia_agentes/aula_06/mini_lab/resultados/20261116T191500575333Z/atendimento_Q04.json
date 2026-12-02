@@ -1,0 +1,34 @@
+{
+  "status": "concluido",
+  "modelo": "gpt-5.6-luna",
+  "resposta": "O prazo de **30 dias corridos**, contado a partir de **10/03/2026** e excluindo o dia inicial, vence em **09/04/2026**.\n\n**Fonte:** calendário local fictício para treinamento. Não considera feriados ou suspensões; confirme o calendário do órgão.",
+  "ferramentas": [
+    {
+      "nome": "calcular_prazo",
+      "argumentos": {
+        "data_inicial": "2026-03-10",
+        "dias": 30,
+        "uteis": false
+      },
+      "resultado": "{\"fonte\": \"calendario_local\", \"natureza\": \"dados fictícios para treinamento\", \"data_inicial\": \"2026-03-10\", \"dias\": 30, \"uteis\": false, \"vencimento\": \"2026-04-09\", \"ressalva\": \"Exclui o dia inicial. Não considera feriados nem suspensões; conferir calendário do órgão.\"}"
+    }
+  ],
+  "chamadas_modelo": 2,
+  "tokens_entrada": 1235,
+  "tokens_saida": 103,
+  "entrada_por_chamada": [
+    549,
+    686
+  ],
+  "custo_estimado_usd": 0.0003706,
+  "tarifa": "referência didática do PDF da aula 06",
+  "segundos": 2.658,
+  "id": "Q04",
+  "pergunta": "Contando de 2026-03-10, quando vence um prazo de 30 dias corridos?",
+  "avaliacao": {
+    "avaliavel": true,
+    "trechos_esperados": true,
+    "ferramentas_esperadas": true,
+    "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+  }
+}

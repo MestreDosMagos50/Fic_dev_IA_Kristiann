@@ -1,0 +1,18 @@
+
+> build · gpt-5.6-luna
+
+# Todos
+[•] Inspecionar o modelo, cadastro e inconsistências existentes
+[ ] Criar scripts/gerar_oficios.py com cálculo de prazo e renderização
+[ ] Executar para 2026-09 com número inicial 101
+[ ] Verificar e mostrar um ofício gerado
+
+→ Read modelos/oficio_pendencia.md
+→ Read dados/unidades.csv
+→ Read saida/inconsistencias_2026-09.csv [limit=20]
+! permission requested: bash (date '+%Y-%m-%d'); auto-rejecting
+✗ date '+%Y-%m-%d' failed
+Error: The user rejected permission to use this specific tool call.
+✱ Glob "saida/oficios/*" 0 matches
+
+Vou usar o cadastro de unidades e o CSV de inconsistências já gerado para identificar exatamente as unidades pendentes, sem reler nem expor dados pessoais das planilhas. O script calculará a data atual e o quinto dia útil seguinte, aplicará a numeração sequencial e renderizará o modelo em `saida/oficios/`.

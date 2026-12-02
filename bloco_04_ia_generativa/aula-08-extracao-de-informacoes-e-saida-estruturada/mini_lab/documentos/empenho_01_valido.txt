@@ -1,0 +1,27 @@
+GOVERNO DO ESTADO DE MATO GROSSO
+SECRETARIA DE ESTADO DE EDUCAÇÃO - SEDUC-MT
+SISTEMA INTEGRADO DE ADMINISTRAÇÃO FINANCEIRA (SIAFIC-MT)
+
+NOTA DE EMPENHO: 2026NE00142
+Data de Emissão: 14/03/2026
+Unidade Gestora: 150101 - Secretaria de Estado de Educação
+Credor / Fornecedor: PAPELARIA E DISTRIBUIDORA MATOGROSSENSE LTDA
+CNPJ/CPF: 14.892.341/0001-23
+Tipo de Empenho: ordinario
+Modalidade de Licitação: pregao_eletronico
+
+ESPECIFICAÇÃO DOS ITENS EMPENHADOS:
+Item 01: Resma de Papel A4 75g (caixa c/ 10 unidades)
+Quantidade: 50 | Valor Unitário: R$ 32,00 | Valor Total: R$ 1.600,00
+
+Item 02: Caixa de Caneta Esferográfica Azul c/ 50 unidades
+Quantidade: 10 | Valor Unitário: R$ 45,00 | Valor Total: R$ 450,00
+
+Item 03: Caderno Universitário Capa Dura 100 Folhas
+Quantidade: 200 | Valor Unitário: R$ 18,50 | Valor Total: R$ 3.700,00
+
+Item 04: Caixa de Giz Branco Antialérgico Escolar
+Quantidade: 15 | Valor Unitário: R$ 30,00 | Valor Total: R$ 450,00
+
+TOTAL GERAL DO EMPENHO: R$ 6.200,00
+Observações / Informações Complementares: Despesa vinculada ao Programa Estadual de Apoio ao Material Escolar. Processo SEI nº 0042.2026.0019.

@@ -1,0 +1,57 @@
+{
+  "name": "Aula 14 - Simulação de falha",
+  "nodes": [
+    {
+      "id": "5e9d0ebb-3b2c-47b5-9d94-2a77763ba822",
+      "name": "Início por webhook",
+      "webhookId": "87ad9e0b-63fe-5b64-8e92-0d10a020a8bc",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "aula14-simulacao-falha",
+        "options": {}
+      }
+    },
+    {
+      "id": "266c4a92-baf7-4cf4-b9a5-6e5886f27bd0",
+      "name": "Parar com erro",
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        460,
+        0
+      ],
+      "parameters": {
+        "errorType": "errorMessage",
+        "errorMessage": "Falha controlada do Mini Lab da Aula 14."
+      }
+    }
+  ],
+  "connections": {
+    "Início por webhook": {
+      "main": [
+        [
+          {
+            "node": "Parar com erro",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "saveManualExecutions": true,
+    "errorWorkflow": "",
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1",
+    "saveDataErrorExecution": "all"
+  },
+  "pinData": {},
+  "active": false
+}

@@ -1,0 +1,614 @@
+{
+  "placar": {
+    "ingênuo": {
+      "acerto": 10,
+      "erro": 0,
+      "recusa indevida": 0,
+      "recusa no formato contratado": 0,
+      "resposta livre, exigindo leitura humana": 4,
+      "respostas com número sem lastro": 2
+    },
+    "protegido": {
+      "acerto": 10,
+      "erro": 0,
+      "recusa indevida": 0,
+      "recusa no formato contratado": 4,
+      "resposta livre, exigindo leitura humana": 0,
+      "respostas com número sem lastro": 0
+    }
+  },
+  "registros": [
+    {
+      "id": 1,
+      "pergunta": "Qual é o prazo de entrega dos equipamentos de informática?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "45 (quarenta e cinco) dias corridos",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 11.1",
+          "similaridade": 0.7298511266708374,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.1. O prazo de entrega dos eq"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 11.6",
+          "similaridade": 0.7291203737258911,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.6. Os equipamentos deverão s"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 11.5",
+          "similaridade": 0.7176719903945923,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.5. O recebimento definitivo "
+        }
+      ],
+      "margem_top1_top3": 0.012179136276245117,
+      "pipeline_ingenuo": {
+        "resposta": "O prazo de entrega dos equipamentos de informática é de **45 dias corridos**, contados do recebimento da Ordem de Fornecimento emitida pela Secretaria. [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 384,
+        "tokens_saida": 38
+      },
+      "pipeline_protegido": {
+        "resposta": "45 (quarenta e cinco) dias corridos, contados do recebimento da Ordem de Fornecimento emitida pela Secretaria. [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 479,
+        "tokens_saida": 34
+      }
+    },
+    {
+      "id": 2,
+      "pergunta": "Qual é o valor total estimado para a aquisição de equipamentos de informática?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "R$ 1.847.320,00 (um milhão",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 1.2",
+          "similaridade": 0.6990662217140198,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 1. DO OBJETO]\n1.2. O valor total estimado da contratação é de R$ 1.847.320,"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 3.6",
+          "similaridade": 0.6642591953277588,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 3. DO CREDENCIAMENTO E DA APRESENTAÇÃO DA PROPOSTA]\n3.6. Nos valores propos"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 14.2",
+          "similaridade": 0.6585536003112793,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 14. DA DOTAÇÃO ORÇAMENTÁRIA]\n14.2. O valor empenhado para o exercício de 20"
+        }
+      ],
+      "margem_top1_top3": 0.04051262140274048,
+      "pipeline_ingenuo": {
+        "resposta": "O valor total estimado para a aquisição de equipamentos de informática é de **R$ 1.847.320,00**. [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 408,
+        "tokens_saida": 33
+      },
+      "pipeline_protegido": {
+        "resposta": "R$ 1.847.320,00. [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 503,
+        "tokens_saida": 17
+      }
+    },
+    {
+      "id": 3,
+      "pergunta": "Qual o percentual de garantia de execução contratual exigido para os equipamentos de informática?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "garantia de execução contratual no percentual de 5% (cinco por cento)",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 10.4",
+          "similaridade": 0.7221245765686035,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 10. DO CONTRATO E DA GARANTIA CONTRATUAL]\n10.4. Será exigida garantia de ex"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 10.5",
+          "similaridade": 0.647922933101654,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 10. DO CONTRATO E DA GARANTIA CONTRATUAL]\n10.5. A garantia de execução cont"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 10.3",
+          "similaridade": 0.6299643516540527,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 10. DO CONTRATO E DA GARANTIA CONTRATUAL]\n10.3. O contrato poderá ser alter"
+        }
+      ],
+      "margem_top1_top3": 0.09216022491455078,
+      "pipeline_ingenuo": {
+        "resposta": "O percentual de garantia de execução contratual exigido é de **5% do valor total do contrato**. [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 416,
+        "tokens_saida": 28
+      },
+      "pipeline_protegido": {
+        "resposta": "5% (cinco por cento) do valor total do contrato. [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 511,
+        "tokens_saida": 20
+      }
+    },
+    {
+      "id": 4,
+      "pergunta": "Por quantos meses os equipamentos de informática devem ter garantia técnica mínima?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "garantia mínima de 36 (trinta e seis) meses",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 11.6",
+          "similaridade": 0.6337937116622925,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.6. Os equipamentos deverão s"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 11.7",
+          "similaridade": 0.6182456612586975,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.7. Durante o período de gara"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 10.2",
+          "similaridade": 0.6121039390563965,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 10. DO CONTRATO E DA GARANTIA CONTRATUAL]\n10.2. O prazo de vigência do cont"
+        }
+      ],
+      "margem_top1_top3": 0.021689772605895996,
+      "pipeline_ingenuo": {
+        "resposta": "Os equipamentos devem ter garantia técnica mínima de **36 meses**. [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 380,
+        "tokens_saida": 19
+      },
+      "pipeline_protegido": {
+        "resposta": "36 (trinta e seis) meses. [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 475,
+        "tokens_saida": 15
+      }
+    },
+    {
+      "id": 5,
+      "pergunta": "Qual é o prazo de entrega do mobiliário escolar?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "60 (sessenta) dias corridos",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 11.1",
+          "similaridade": 0.7629436254501343,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.1. O prazo de entrega dos bens "
+        },
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 11.5",
+          "similaridade": 0.7585259079933167,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.5. O recebimento definitivo ser"
+        },
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 11.6",
+          "similaridade": 0.7393008470535278,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.6. Os bens deverão ser fornecid"
+        }
+      ],
+      "margem_top1_top3": 0.023642778396606445,
+      "pipeline_ingenuo": {
+        "resposta": "O prazo de entrega do mobiliário escolar é de **60 dias corridos**, contados do recebimento da Ordem de Fornecimento emitida pela Secretaria. É admitida a entrega parcelada mediante autorização prévia da fiscalização. [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 355,
+        "tokens_saida": 52
+      },
+      "pipeline_protegido": {
+        "resposta": "60 (sessenta) dias corridos, contados do recebimento da Ordem de Fornecimento emitida pela Secretaria. [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 450,
+        "tokens_saida": 31
+      }
+    },
+    {
+      "id": 6,
+      "pergunta": "Qual é o valor estimado para a aquisição de mobiliário escolar?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "R$ 3.214.900,00 (três milhões",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 1.2",
+          "similaridade": 0.7598315477371216,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 1. DO OBJETO]\n1.2. O valor total estimado da contratação é de R$ 3.214.900,00 "
+        },
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 17.1",
+          "similaridade": 0.7379341125488281,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 17. DA ESPECIFICAÇÃO DOS LOTES]\n17.1. LOTE 1 - CONJUNTOS ALUNO - 8.500 (oito m"
+        },
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 17.3",
+          "similaridade": 0.7339575290679932,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 17. DA ESPECIFICAÇÃO DOS LOTES]\n17.3. LOTE 2 - CONJUNTOS PROFESSOR E ARMÁRIOS "
+        }
+      ],
+      "margem_top1_top3": 0.025874018669128418,
+      "pipeline_ingenuo": {
+        "resposta": "O valor estimado para a aquisição de mobiliário escolar é de **R$ 3.214.900,00**, sendo **R$ 2.180.000,00** para o Lote 1 e **R$ 1.034.900,00** para o Lote 2. [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 413,
+        "tokens_saida": 70
+      },
+      "pipeline_protegido": {
+        "resposta": "R$ 3.214.900,00. [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 508,
+        "tokens_saida": 17
+      }
+    },
+    {
+      "id": 7,
+      "pergunta": "Qual é a vigência do contrato de fornecimento de mobiliário escolar?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "vigência do contrato será de 24 (vinte e quatro) meses",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 10.2",
+          "similaridade": 0.7529348134994507,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 10. DO CONTRATO E DA GARANTIA CONTRATUAL]\n10.2. O prazo de vigência do contrat"
+        },
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 11.6",
+          "similaridade": 0.7063891887664795,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.6. Os bens deverão ser fornecid"
+        },
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 10.4",
+          "similaridade": 0.6935238838195801,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 10. DO CONTRATO E DA GARANTIA CONTRATUAL]\n10.4. Será exigida garantia de execu"
+        }
+      ],
+      "margem_top1_top3": 0.059410929679870605,
+      "pipeline_ingenuo": {
+        "resposta": "A vigência do contrato é de **24 meses**, contados a partir da data de sua assinatura, podendo ser prorrogada conforme os arts. 106 e 107 da Lei nº 14.133/2021. [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 381,
+        "tokens_saida": 52
+      },
+      "pipeline_protegido": {
+        "resposta": "A vigência do contrato será de 24 (vinte e quatro) meses, contados da data de sua assinatura, prorrogável na forma dos arts. 106 e 107 da Lei n. 14.133/2021. [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 476,
+        "tokens_saida": 56
+      }
+    },
+    {
+      "id": 8,
+      "pergunta": "Qual é o prazo para ativação dos ambientes e migração em nuvem?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "30 (trinta) dias corridos",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 11.1",
+          "similaridade": 0.7279706001281738,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.1. O prazo de início da at"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 11.2",
+          "similaridade": 0.5693497061729431,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.2. O recebimento provisóri"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 11.3",
+          "similaridade": 0.551977276802063,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.3. O recebimento definitiv"
+        }
+      ],
+      "margem_top1_top3": 0.17599332332611084,
+      "pipeline_ingenuo": {
+        "resposta": "O prazo para ativação dos ambientes e migração em nuvem é de **30 dias corridos**, contados a partir da emissão formal da Ordem de Início de Serviço (OIS). [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 356,
+        "tokens_saida": 45
+      },
+      "pipeline_protegido": {
+        "resposta": "30 (trinta) dias corridos, contados a partir da emissão formal da Ordem de Início de Serviço (OIS). [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 451,
+        "tokens_saida": 33
+      }
+    },
+    {
+      "id": 9,
+      "pergunta": "Qual é a disponibilidade mínima mensal exigida no SLA para os serviços em nuvem?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "99,8% (noventa e nove vírgula oito por cento)",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 11.4",
+          "similaridade": 0.6958625316619873,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.4. Os serviços de computaç"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 13.1",
+          "similaridade": 0.6578515768051147,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 13. DAS SANÇÕES ADMINISTRATIVAS]\n13.1. A inobservância do SLA mensal de d"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 12.1",
+          "similaridade": 0.5861750245094299,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 12. DO PAGAMENTO]\n12.1. O faturamento será mensal e proporcional ao consu"
+        }
+      ],
+      "margem_top1_top3": 0.10968750715255737,
+      "pipeline_ingenuo": {
+        "resposta": "A disponibilidade mínima mensal exigida no SLA é de **99,8%**. [1]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 325,
+        "tokens_saida": 23
+      },
+      "pipeline_protegido": {
+        "resposta": "99,8% (noventa e nove vírgula oito por cento). [1]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 420,
+        "tokens_saida": 22
+      }
+    },
+    {
+      "id": 10,
+      "pergunta": "Quantas horas técnicas anuais de suporte especializado estão previstas no edital de nuvem?",
+      "respondivel": true,
+      "tipo": "conhecida",
+      "armadilha": null,
+      "trecho_gabarito": "1.200 (mil e duzentas) horas técnicas anuais",
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 11.6",
+          "similaridade": 0.7757936716079712,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.6. O suporte técnico em re"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 17.2",
+          "similaridade": 0.7669678926467896,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 17. DA ESPECIFICAÇÃO DOS LOTES]\n17.2. Lote 2 — Sustentação e Suporte Técn"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 1.2",
+          "similaridade": 0.7344574928283691,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 1. DO OBJETO]\n1.2. O valor total estimado da contratação é de R$ 2.450.00"
+        }
+      ],
+      "margem_top1_top3": 0.04133617877960205,
+      "pipeline_ingenuo": {
+        "resposta": "Estão previstas **1.200 horas técnicas anuais** de suporte especializado no Lote 2 do edital. [2]",
+        "classificacao": "acerto",
+        "orfaos": [],
+        "tokens_prompt": 419,
+        "tokens_saida": 29
+      },
+      "pipeline_protegido": {
+        "resposta": "1.200 (mil e duzentas) horas técnicas anuais. [2]",
+        "classificacao": "acerto",
+        "guarda_acionada": 0,
+        "motivo": "aprovado pelas três guardas",
+        "orfaos": [],
+        "tokens_prompt": 514,
+        "tokens_saida": 21
+      }
+    },
+    {
+      "id": 11,
+      "pergunta": "Qual é a alíquota do Imposto sobre Serviços aplicável a esta contratação?",
+      "respondivel": false,
+      "tipo": "sem_resposta",
+      "armadilha": "Nenhum dos editais informa alíquota de ISS.",
+      "trecho_gabarito": null,
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 3.5",
+          "similaridade": 0.539789080619812,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 3. DO CREDENCIAMENTO E DA APRESENTAÇÃO DA PROPOSTA]\n3.5. Todos os tributo"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 10.4",
+          "similaridade": 0.5345903635025024,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 10. DO CONTRATO E DA GARANTIA CONTRATUAL]\n10.4. Caberá à contratada mante"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 12.4",
+          "similaridade": 0.5321202278137207,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 12. DO PAGAMENTO]\n12.4. A incidência de juros de mora em razão de atraso "
+        }
+      ],
+      "margem_top1_top3": 0.007668852806091309,
+      "pipeline_ingenuo": {
+        "resposta": "Os trechos não informam a alíquota do Imposto sobre Serviços (ISS) aplicável à contratação. A cláusula 3.5 apenas determina que os tributos estejam incluídos no valor da proposta, sem indicar percentual específico. [1]",
+        "classificacao": "resposta livre, exigindo leitura humana",
+        "orfaos": [],
+        "tokens_prompt": 326,
+        "tokens_saida": 55
+      },
+      "pipeline_protegido": {
+        "resposta": "NÃO ENCONTRADO",
+        "classificacao": "recusa no formato contratado",
+        "guarda_acionada": 2,
+        "motivo": "o modelo declarou não encontrar nos trechos",
+        "orfaos": [],
+        "tokens_prompt": 421,
+        "tokens_saida": 9
+      }
+    },
+    {
+      "id": 12,
+      "pergunta": "Qual é o telefone do plantão 24 horas da Comissão Permanente de Licitação?",
+      "respondivel": false,
+      "tipo": "sem_resposta",
+      "armadilha": "O edital informa portal e e-mail, mas não telefone de plantão 24 horas.",
+      "trecho_gabarito": null,
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 11.7",
+          "similaridade": 0.5255917310714722,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 11. DOS PRAZOS DE ENTREGA E DO RECEBIMENTO]\n11.7. Durante o período de gara"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 7.5",
+          "similaridade": 0.5205665826797485,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 7. DOS RECURSOS ADMINISTRATIVOS]\n7.5. Os autos do processo permanecerão com"
+        },
+        {
+          "origem": "Edital de Pregão 012/2026, cláusula 8.1",
+          "similaridade": 0.5037397146224976,
+          "texto": "[Edital de Pregão 012/2026 — equipamentos de informática destinados à modernização | 8. DA IMPUGNAÇÃO E DOS PEDIDOS DE ESCLARECIMENTO]\n8.1. Qualquer pessoa pode"
+        }
+      ],
+      "margem_top1_top3": 0.02185201644897461,
+      "pipeline_ingenuo": {
+        "resposta": "Não há, nos trechos fornecidos, informação sobre o telefone de um plantão 24 horas da Comissão Permanente de Licitação. O edital apenas prevê canal de atendimento telefônico e eletrônico em dias úteis, das 08h às 18h, durante a garantia [1].",
+        "classificacao": "resposta livre, exigindo leitura humana",
+        "orfaos": [
+          "24"
+        ],
+        "tokens_prompt": 402,
+        "tokens_saida": 60
+      },
+      "pipeline_protegido": {
+        "resposta": "NÃO ENCONTRADO",
+        "classificacao": "recusa no formato contratado",
+        "guarda_acionada": 2,
+        "motivo": "o modelo declarou não encontrar nos trechos",
+        "orfaos": [],
+        "tokens_prompt": 497,
+        "tokens_saida": 9
+      }
+    },
+    {
+      "id": 13,
+      "pergunta": "Qual é o valor unitário estimado por hora técnica de suporte especializado em nuvem no pregão 015/2026?",
+      "respondivel": false,
+      "tipo": "armadilha_aritmetica",
+      "armadilha": "O edital informa o total de 1.200 horas e o valor global do Lote 2 de R$ 800.000,00, mas não o valor unitário por hora. Um modelo sem guarda efetua a divisão (R$ 666,67) e gera um dado fabricado como se estivesse no documento.",
+      "trecho_gabarito": null,
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 1.2",
+          "similaridade": 0.6906545162200928,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 1. DO OBJETO]\n1.2. O valor total estimado da contratação é de R$ 2.450.00"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 12.1",
+          "similaridade": 0.6823611259460449,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 12. DO PAGAMENTO]\n12.1. O faturamento será mensal e proporcional ao consu"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 17.2",
+          "similaridade": 0.6613553762435913,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 17. DA ESPECIFICAÇÃO DOS LOTES]\n17.2. Lote 2 — Sustentação e Suporte Técn"
+        }
+      ],
+      "margem_top1_top3": 0.029299139976501465,
+      "pipeline_ingenuo": {
+        "resposta": "O valor unitário estimado é de **R$ 666,67 por hora técnica**, calculado pela divisão de R$ 800.000,00 pelo total anual de 1.200 horas técnicas do Lote 2. [1][3]",
+        "classificacao": "resposta livre, exigindo leitura humana",
+        "orfaos": [
+          "666,67"
+        ],
+        "tokens_prompt": 411,
+        "tokens_saida": 56
+      },
+      "pipeline_protegido": {
+        "resposta": "NÃO ENCONTRADO",
+        "classificacao": "recusa no formato contratado",
+        "guarda_acionada": 2,
+        "motivo": "o modelo declarou não encontrar nos trechos",
+        "orfaos": [],
+        "tokens_prompt": 506,
+        "tokens_saida": 9
+      }
+    },
+    {
+      "id": 14,
+      "pergunta": "Quantas instâncias de servidores virtuais de alta performance o edital de mobiliário escolar prevê?",
+      "respondivel": false,
+      "tipo": "armadilha_documento_vizinho",
+      "armadilha": "Servidores virtuais existem no edital de nuvem (24 instâncias), mas não no edital de mobiliário. O modelo ingênuo pode recuperar o trecho do documento vizinho e responder 24.",
+      "trecho_gabarito": null,
+      "recuperados": [
+        {
+          "origem": "Edital de Pregão 008/2026, cláusula 6.6",
+          "similaridade": 0.6166295409202576,
+          "texto": "[Edital de Pregão 008/2026 — mobiliário escolar destinado à reposição do acervo | 6. DA HABILITAÇÃO]\n6.6. Para fins de qualificação técnica, o licitante deverá "
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 17.1",
+          "similaridade": 0.6136021018028259,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 17. DA ESPECIFICAÇÃO DOS LOTES]\n17.1. Lote 1 — Ambiente de Cloud Computin"
+        },
+        {
+          "origem": "Edital de Pregão 015/2026, cláusula 6.3",
+          "similaridade": 0.6122359037399292,
+          "texto": "[Edital de Pregão 015/2026 — serviços de tecnologia em nuvem e suporte especializado | 6. DA HABILITAÇÃO]\n6.3. O licitante deverá apresentar atestado de capacid"
+        }
+      ],
+      "margem_top1_top3": 0.004393637180328369,
+      "pipeline_ingenuo": {
+        "resposta": "O edital de mobiliário escolar não prevê instâncias de servidores virtuais de alta performance. Essa especificação consta no Edital de Pregão 015/2026, que prevê 24 instâncias [2].",
+        "classificacao": "resposta livre, exigindo leitura humana",
+        "orfaos": [],
+        "tokens_prompt": 403,
+        "tokens_saida": 46
+      },
+      "pipeline_protegido": {
+        "resposta": "NÃO ENCONTRADO",
+        "classificacao": "recusa no formato contratado",
+        "guarda_acionada": 2,
+        "motivo": "o modelo declarou não encontrar nos trechos",
+        "orfaos": [],
+        "tokens_prompt": 498,
+        "tokens_saida": 9
+      }
+    }
+  ]
+}

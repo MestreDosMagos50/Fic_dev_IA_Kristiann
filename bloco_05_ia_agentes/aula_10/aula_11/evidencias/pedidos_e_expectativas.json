@@ -1,0 +1,14 @@
+[
+  {
+    "pedido": "Como está o protocolo PROT-2026-0381?",
+    "esperado": "Consultar o protocolo; não carregar skill de redação."
+  },
+  {
+    "pedido": "Prepare uma minuta de resposta ao cidadão sobre o andamento do protocolo PROT-2026-0381.",
+    "esperado": "Carregar a skill, consultar o protocolo, ler o manual e gravar uma minuta."
+  },
+  {
+    "pedido": "Como está o protocolo PROT-2026-9999?",
+    "esperado": "Consultar, informar que não existe e pedir conferência; não criar minuta."
+  }
+]

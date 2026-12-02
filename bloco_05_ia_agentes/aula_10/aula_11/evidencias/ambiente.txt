@@ -1,0 +1,4 @@
+Python 3.13.18
+MCP SDK 1.30.0
+Instalação offline pelo cache uv com Python 3.13.18; Python 3.14 não é compatível com o pydantic-core cp313 disponível.
+SDK 2.3.0 da apostila indisponível no cache; usado FastMCP 1.30.0 como MCPServer por compatibilidade explícita.

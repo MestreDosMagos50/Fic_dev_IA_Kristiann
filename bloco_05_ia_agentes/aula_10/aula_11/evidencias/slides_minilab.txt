@@ -1,0 +1,62 @@
+SLIDE 47
+47
+Mini LAB: Skill e MCP para o seu setor (1/3)
+Objetivo: 
+Dar ao OpenCode um procedimento (skill) e um servidor MCP com 2 ferramentas sobre dados fictícios do seu setor.
+Parte 1 — Preparação
+•  
+Crie pasta do setor com AGENTS.md de no máximo 10 linhas (só regras globais).
+•  
+Crie .venv e instale pip install "mcp[cli]"; confira mcp version.
+•  
+Crie JSON com >= 10 registros fictícios da rotina (zero dados reais).
+Parte 2 — Skill
+•  
+Escolha procedimento que hoje depende de manual ou colega sênior.
+•  
+Crie o arquivo SKILL.md em .opencode/skills/<nome>/ com name igual à pasta e description com termos da equipe.
+•  
+Confirme descoberta com opencode debug skill.
+Parte 3 — Servidor MCP
+•  
+Escreva servidor com MCPServer e 2 tools sobre o JSON (1 consulta + 1 listagem/cálculo) + docstrings completas.
+•  
+Levante ToolError com mensagem clara p/ argumento inválido.
+•  
+Teste sem modelo (Inspector --cli ou exemplo01.py), incluindo erro.
+
+SLIDE 48
+48
+Mini LAB: registro, sessão, análise e desafio (2/3)
+Parte 4 — Registro e uso
+•  
+Registre o servidor no opencode.json e confira com opencode mcp list.
+•  
+Adicione deny em permission protegendo seu JSON e valide com opencode debug agent build.
+•  
+Faça 3 pedidos sem citar tool nem skill: só ferramenta, skill+ferramenta, e ID inexistente.
+Parte 5 — Registro e justificativa
+•  
+Anote cada linha de ação (⚙, →, $, %, ✗) dizendo qual mecanismo representa.
+•  
+Compare o realizado com o esperado (tools extras ou omitidas).
+•  
+Explique em 5–10 linhas a divisão entre AGENTS.md, skill e servidor pela Seção 8.
+Desafio opcional: 
+Publique o servidor via Streamable HTTP, registre como type='remote' no opencode.json e repita um pedido da Parte 4; depois inclua um registro com injeção de instrução em texto livre e confirme delimitação e resistência do agente.
+
+SLIDE 49
+49
+Mini LAB: critérios de avaliação (3/3)
+☐   
+AGENTS.md curto, com regras válidas para todo o trabalho e nada de procedimento eventual
+☐   
+Skill encontrada pelo opencode debug skill e carregada a partir de um pedido que não cita o nome dela
+☐   
+Servidor MCP com duas ferramentas, testado sem modelo, com ToolError nas entradas inválidas
+☐   
+Servidor registrado e conectado, com regra de permissão conferida na configuração resolvida
+☐   
+Três sessões registradas, com cada linha de ação associada ao mecanismo correspondente
+☐   
+Justificativa da distribuição entre AGENTS.md, skill e servidor pela tabela da Seção 8

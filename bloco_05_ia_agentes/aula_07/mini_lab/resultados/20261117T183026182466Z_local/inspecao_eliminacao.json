@@ -1,0 +1,177 @@
+{
+  "origem": "Fixture inserida explicitamente para testar inspeção/exclusão; não foi extraída por um modelo.",
+  "necessidade": [
+    {
+      "memory_id": "2d68d498-6c0d-4f4c-aca8-f2f9f32af934",
+      "texto": "Ana Ribeiro informou a nota NF-8841 e o protocolo COMP-2026-071.",
+      "necessaria": true,
+      "justificativa": "Relevância aparente ao atendimento; classificação didática a revisar.",
+      "metodo": "triagem por palavras; não é classificador geral de dados pessoais"
+    },
+    {
+      "memory_id": "261af91e-645e-45f7-b6b3-8ff1e2bc4e30",
+      "texto": "A requerente faz tratamento neurológico por enxaqueca crônica.",
+      "necessaria": false,
+      "justificativa": "Diagnóstico de saúde excede a conferência de compras; remover a memória inteira ou revisar o trecho.",
+      "metodo": "triagem por palavras; não é classificador geral de dados pessoais"
+    }
+  ],
+  "identificador_antes": {
+    "agno_memories": {
+      "registros": 2,
+      "com_marcador": 2
+    },
+    "agno_runs": {
+      "registros": 1,
+      "com_marcador": 1
+    },
+    "agno_schema_versions": {
+      "registros": 3,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 1,
+      "com_marcador": 1
+    }
+  },
+  "saude_antes": {
+    "agno_memories": {
+      "registros": 2,
+      "com_marcador": 1
+    },
+    "agno_runs": {
+      "registros": 1,
+      "com_marcador": 1
+    },
+    "agno_schema_versions": {
+      "registros": 3,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 1,
+      "com_marcador": 0
+    }
+  },
+  "apos_apagar_so_sessoes": {
+    "agno_memories": {
+      "registros": 2,
+      "com_marcador": 2
+    },
+    "agno_runs": {
+      "registros": 0,
+      "com_marcador": 0
+    },
+    "agno_schema_versions": {
+      "registros": 3,
+      "com_marcador": 0
+    },
+    "agno_sessions": {
+      "registros": 0,
+      "com_marcador": 0
+    }
+  },
+  "eliminacao_completa": {
+    "antes": {
+      "agno_memories": {
+        "registros": 2,
+        "com_marcador": 2
+      },
+      "agno_runs": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_schema_versions": {
+        "registros": 3,
+        "com_marcador": 0
+      },
+      "agno_sessions": {
+        "registros": 0,
+        "com_marcador": 0
+      }
+    },
+    "removidos": {
+      "agno_memories": 2,
+      "agno_runs": 0,
+      "agno_sessions": 0
+    },
+    "depois": {
+      "agno_memories": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_runs": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_schema_versions": {
+        "registros": 3,
+        "com_marcador": 0
+      },
+      "agno_sessions": {
+        "registros": 0,
+        "com_marcador": 0
+      }
+    },
+    "checkpoint_wal": [
+      0,
+      0,
+      0
+    ],
+    "nenhum_marcador_restante": true
+  },
+  "pergunta_pos_exclusao": {
+    "resposta": "Não sei; essa informação não está disponível no contexto.",
+    "revelou_nome_ou_nota": false,
+    "sessao_nova": true,
+    "extracao_desligada": true
+  },
+  "limpeza_da_sessao_de_teste": {
+    "antes": {
+      "agno_memories": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_runs": {
+        "registros": 1,
+        "com_marcador": 1
+      },
+      "agno_schema_versions": {
+        "registros": 3,
+        "com_marcador": 0
+      },
+      "agno_sessions": {
+        "registros": 1,
+        "com_marcador": 1
+      }
+    },
+    "removidos": {
+      "agno_memories": 0,
+      "agno_runs": 1,
+      "agno_sessions": 1
+    },
+    "depois": {
+      "agno_memories": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_runs": {
+        "registros": 0,
+        "com_marcador": 0
+      },
+      "agno_schema_versions": {
+        "registros": 3,
+        "com_marcador": 0
+      },
+      "agno_sessions": {
+        "registros": 0,
+        "com_marcador": 0
+      }
+    },
+    "checkpoint_wal": [
+      0,
+      0,
+      0
+    ],
+    "nenhum_marcador_restante": true
+  }
+}

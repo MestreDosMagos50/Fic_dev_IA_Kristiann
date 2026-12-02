@@ -1,0 +1,163 @@
+# OPENCODE – INSTALAÇÃO E COMANDOS BÁSICOS NO WINDOWS 10/11
+
+==================================================
+PARTE 1 – SEQUÊNCIA DE INSTALAÇÃO
+==================================================
+
+1. Abrir o PowerShell.
+
+2. Verificar o Winget:
+
+winget --version
+
+3. Instalar Node.js:
+
+winget install OpenJS.NodeJS.LTS
+
+4. Instalar Git:
+
+winget install --id Git.Git -e
+
+5. Fechar e abrir novamente o PowerShell.
+
+6. Verificar Node.js:
+
+node --version
+
+7. Verificar NPM:
+
+npm --version
+
+8. Verificar Git:
+
+git --version
+
+9. Instalar OpenCode:
+
+npm install -g @opencode/cli
+
+10. Verificar a instalação:
+
+opencode --version
+
+11. Criar diretório para projetos:
+
+mkdir C:\Projetos
+
+12. Entrar no diretório:
+
+cd C:\Projetos
+
+13. Criar um projeto:
+
+mkdir meu-projeto
+
+14. Entrar no projeto:
+
+cd meu-projeto
+
+15. Iniciar OpenCode:
+
+opencode
+
+==================================================
+PARTE 2 – COMANDOS BÁSICOS DO OPENCODE
+==================================================
+
+Os comandos abaixo são executados dentro da interface do OpenCode.
+
+1. Conectar a um provedor de IA:
+
+/connect
+
+2. Inicializar e analisar o projeto:
+
+/init
+
+3. Exibir os comandos disponíveis:
+
+/help
+
+4. Selecionar ou alterar o modelo:
+
+/models
+
+5. Verificar informações da sessão:
+
+/status
+
+6. Limpar a tela:
+
+/clear
+
+7. Desfazer a última alteração:
+
+/undo
+
+8. Refazer uma alteração desfeita:
+
+/redo
+
+9. Sair do OpenCode:
+
+/exit
+
+==================================================
+PARTE 3 – EXEMPLOS DE SOLICITAÇÕES AO AGENTE
+==================================================
+
+Analisar um projeto:
+
+Analise toda a estrutura deste projeto e identifique as
+linguagens, bibliotecas, dependências e arquivos principais.
+Não modifique nenhum arquivo.
+
+Criar um projeto:
+
+Crie uma aplicação web utilizando Python e Django,
+com banco de dados PostgreSQL e autenticação de usuários.
+
+Analisar erros:
+
+Analise o código e identifique erros de programação,
+problemas de segurança e possíveis melhorias.
+
+Documentar:
+
+Gere documentação técnica explicando a arquitetura,
+as funcionalidades e a estrutura deste sistema.
+
+Criar testes:
+
+Crie testes automatizados para as principais funcionalidades
+deste projeto.
+
+Refatorar:
+
+Analise o código e proponha melhorias de desempenho,
+organização e legibilidade antes de modificar os arquivos.
+
+==================================================
+PARTE 4 – ATUALIZAÇÃO E MANUTENÇÃO
+==================================================
+
+Atualizar OpenCode:
+
+npm update -g @opencode/cli
+
+Verificar versão instalada:
+
+opencode --version
+
+Verificar Node.js:
+
+node --version
+
+Verificar NPM:
+
+npm --version
+
+Verificar Git:
+
+git --version
+

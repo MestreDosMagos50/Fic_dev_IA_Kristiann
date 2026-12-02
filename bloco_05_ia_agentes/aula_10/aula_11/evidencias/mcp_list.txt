@@ -1,0 +1,9 @@
+[0m
+┌  MCP Servers
+│
+●  ✗ protocolo [90mfailed
+│      Operation timed out after 30000ms
+│      [90m.venv/bin/python servidor_protocolo.py
+│
+└  1 server(s)
+

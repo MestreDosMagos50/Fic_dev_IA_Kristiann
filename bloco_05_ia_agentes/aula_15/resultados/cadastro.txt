@@ -1,0 +1,20 @@
+GET /api/v1/data-tables 200 
+POST /api/v1/data-tables 201 
+criada: frequencia_unidades (PZdqYw4w6tzLIekO)
+GET /api/v1/data-tables 200 
+POST /api/v1/data-tables 201 
+criada: frequencia_mensal (aHqUTYJIUUbGoOW6)
+GET /api/v1/data-tables 200 
+POST /api/v1/data-tables 201 
+criada: frequencia_pendencias (Ji5PMgdGOQSeBp9O)
+GET /api/v1/data-tables/PZdqYw4w6tzLIekO/rows 200 
+POST /api/v1/data-tables/PZdqYw4w6tzLIekO/rows 200 
+unidades carregadas: 5
+GET /api/v1/data-tables 200 
+já existe: frequencia_unidades (PZdqYw4w6tzLIekO)
+GET /api/v1/data-tables 200 
+já existe: frequencia_mensal (aHqUTYJIUUbGoOW6)
+GET /api/v1/data-tables 200 
+já existe: frequencia_pendencias (Ji5PMgdGOQSeBp9O)
+GET /api/v1/data-tables/PZdqYw4w6tzLIekO/rows 200 
+cadastro de unidades já carregado

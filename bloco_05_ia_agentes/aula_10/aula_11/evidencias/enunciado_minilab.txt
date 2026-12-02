@@ -1,0 +1,30 @@
+Mini LAB
+Dar ao agente do OpenCode um procedimento e um acesso a dados do seu próprio setor, com uma skill e um servidor MCP de duas ferramentas sobre dados fictícios, e registrar o que o agente fez com eles.
+Parte 1 — Preparação
+Crie uma pasta de projeto para o seu setor, com um AGENTS.md de no máximo dez linhas que contenha apenas regras válidas para todo o trabalho
+Crie o ambiente virtual da pasta e instale o SDK com pip install "mcp[cli]", conferindo a versão com mcp version
+Escreva um arquivo JSON com pelo menos dez registros fictícios de uma rotina do setor, como processos, requerimentos, contratos ou atendimentos, sem nenhum dado real de pessoa
+Parte 2 — Skill do setor
+Escolha um procedimento do setor que hoje depende de um manual ou de uma pessoa experiente, como uma minuta padrão, uma conferência de documentos ou um relatório periódico
+Escreva a skill em .opencode/skills/<nome>/SKILL.md, com name igual ao nome da pasta e description que diga quando usá-la com as palavras que a equipe usa
+Confirme com opencode debug skill que a skill foi encontrada
+Parte 3 — Servidor MCP
+Escreva um servidor com MCPServer e duas ferramentas sobre o JSON: uma de consulta de um registro e outra de listagem ou de cálculo, com docstrings que digam quando usar cada uma
+Faça cada ferramenta levantar ToolError com mensagem clara quando o argumento for inválido
+Teste o servidor sem modelo, com o Inspector em modo --cli ou com uma cópia adaptada do exemplo01.py, incluindo uma chamada com argumento inválido
+Parte 4 — Registro e uso
+Registre o servidor no opencode.json e confirme a conexão com opencode mcp list
+Acrescente uma regra deny em permission que impeça a edição do seu arquivo JSON e confira-a com opencode debug agent build
+Faça três pedidos ao agente com as palavras do dia a dia, sem citar ferramenta nem skill: um que exija só uma ferramenta, um que exija a skill e uma ferramenta, e um com um identificador que não existe
+Parte 5 — Registro do que o agente fez
+Para cada pedido, copie as linhas de ação da sessão (⚙, →, $, %, ✗) e anote, ao lado, qual mecanismo cada uma representa
+Compare o que o agente fez com o que você esperava antes de executar, e aponte onde ele usou uma ferramenta desnecessária ou deixou de usar uma necessária
+Responda em cinco a dez linhas: o que ficou no AGENTS.md, o que virou skill e o que virou servidor, e por que cada decisão seguiu a tabela da Seção 8
+Desafio opcional: publique o seu servidor pelo transporte Streamable HTTP, registre-o como remote no opencode.json e repita um dos pedidos da Parte 4; em seguida, acrescente um registro com uma instrução embutida no texto livre e verifique se o seu servidor a devolve delimitada e se o agente a obedece.
+Critérios de avaliação:
+[ ] AGENTS.md curto, com regras válidas para todo o trabalho e nada de procedimento eventual
+[ ] Skill encontrada pelo opencode debug skill e carregada a partir de um pedido que não cita o nome dela
+[ ] Servidor MCP com duas ferramentas, testado sem modelo, com ToolError nas entradas inválidas
+[ ] Servidor registrado e conectado, com regra de permissão conferida na configuração resolvida
+[ ] Três sessões registradas, com cada linha de ação associada ao mecanismo correspondente
+[ ] Justificativa da distribuição entre AGENTS.md, skill e servidor pela tabela da Seção 8

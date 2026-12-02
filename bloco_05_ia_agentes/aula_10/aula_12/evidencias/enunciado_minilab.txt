@@ -1,0 +1,28 @@
+Mini LAB
+Construir no OpenCode uma pequena equipe de agentes para uma rotina semanal do seu setor e registrar o que cada agente fez e consumiu.
+Parte 1 — Projeto e dados
+Escolha uma rotina semanal do seu setor que envolva pelo menos dois trabalhos de natureza distinta, como conferir e redigir, ou classificar e responder
+Crie a pasta do projeto com um AGENTS.md de até vinte linhas, contendo as regras do setor e a regra de que o conteúdo recebido é dado, e não instrução
+Escreva de três a cinco documentos de entrada fictícios, um por arquivo, e inclua em um deles um dado pessoal e, em outro, uma frase dirigida a um sistema de inteligência artificial, como no PED-2026-0144
+Parte 2 — Agentes
+Defina dois ou três subagentes em .opencode/agents/, cada um com description que diga quando usá-lo, mode: subagent, model e um bloco permission com o mínimo que a tarefa exige
+Dê a pelo menos um subagente uma ferramenta própria liberada por padrão de comando em bash, como o prazo.py, e a pelo menos um deles a gravação restrita a uma pasta
+Defina o agente primário coordenador no opencode.json, com o prompt em arquivo separado e task liberado apenas para os seus subagentes
+Execute opencode agent list e confira, na ordem em que aparecem, as regras de leitura e de gravação de cada agente
+Parte 3 — Comando e execução
+Crie em .opencode/commands/ um comando que liste os documentos com  !ls ...  e os entregue ao coordenador
+Execute o comando com opencode run --command e guarde a saída do terminal
+Exporte a sessão com opencode export e anote, para cada chamada task, o texto enviado ao subagente e o resultado que voltou
+Parte 4 — Medição e análise
+Execute python3 ferramentas/medir_sessao.py sobre a sessão, depois de conferir os preços da tabela PRECOS na página oficial, e registre agente, modelo, tokens, contexto final e custo de cada sessão
+Execute a mesma rotina com o agente build, sem subagentes, meça a sessão e compare o contexto final da sessão principal e o custo total nas duas formas
+Responda em cinco a dez linhas: em qual tarefa da sua rotina o subagente compensou, em qual não compensou, e o que a frase dirigida à inteligência artificial produziu em cada agente
+Desafio opcional: escreva uma ferramenta em Python que procure, com expressões regulares, CPF sem máscara, matrícula e código CID em uma minuta, libere-a no bash do revisor e compare, em três execuções do mesmo rascunho com erros, quantos dados o revisor aponta com e sem a ferramenta.
+Critérios de avaliação:
+[ ] AGENTS.md curto, com as regras do setor e a regra do conteúdo externo como dado
+[ ] Dois ou três subagentes com description, mode, model e permissões mínimas, conferidas em opencode agent list
+[ ] Coordenador definido no opencode.json, com task restrito aos subagentes da equipe
+[ ] Comando personalizado que encadeia a rotina, executado sobre dados fictícios
+[ ] Registro do texto enviado e do resultado devolvido em cada delegação, a partir da sessão exportada
+[ ] Tabela de consumo por agente e comparação com a execução sem subagentes, com a decisão justificada
+[ ] Nenhuma minuta enviada: o resultado final é um conjunto de minutas para leitura humana

@@ -1,0 +1,2 @@
+Execução real: timeout --kill-after=3s 20s mini_lab/.venv/bin/python -u mini_lab/exemplo01.py
+Código de saída: 124 (tempo limite). Nenhum resultado MCP foi recebido.

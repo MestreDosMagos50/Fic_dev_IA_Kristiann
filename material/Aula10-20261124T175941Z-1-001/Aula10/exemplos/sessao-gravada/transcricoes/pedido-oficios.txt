@@ -1,0 +1,8 @@
+Conferi o relatório e registrei o script no Git. Agora faça o item 8: crie scripts/gerar_oficios.py, que gera um ofício de pendência para cada unidade que não enviou a planilha ou que enviou com inconsistência, preenchendo modelos/oficio_pendencia.md.
+
+- Um arquivo por unidade em saida/oficios/, no formato oficio_<codigo da unidade>.md
+- Numeração sequencial a partir de um número inicial informado na linha de comando (--numero-inicial), no ano corrente
+- Data do ofício: a data de hoje, por extenso; prazo: cinco dias úteis após a data do ofício, descontados os feriados nacionais
+- Nas pendências, descreva cada inconsistência com o arquivo, a linha e o motivo, sem nomes de servidores
+
+Execute com o mês 2026-09 e número inicial 101 e mostre o ofício de uma das unidades.

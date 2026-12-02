@@ -1,0 +1,4 @@
+Ofícios gerados: 3
+saida/oficios/oficio_sinop.md
+saida/oficios/oficio_caceres.md
+saida/oficios/oficio_barra_do_garcas.md

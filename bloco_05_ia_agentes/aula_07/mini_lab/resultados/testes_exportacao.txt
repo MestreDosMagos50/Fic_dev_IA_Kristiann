@@ -1,0 +1,8 @@
+test_fontes_sao_os_quatro_exemplos_originais (testes_exportacao.Exportacao.test_fontes_sao_os_quatro_exemplos_originais) ... ok
+test_resultados_correspondem_aos_json (testes_exportacao.Exportacao.test_resultados_correspondem_aos_json) ... ok
+test_snapshot_nao_le_credenciais_e_escapa_script (testes_exportacao.Exportacao.test_snapshot_nao_le_credenciais_e_escapa_script) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.009s
+
+OK

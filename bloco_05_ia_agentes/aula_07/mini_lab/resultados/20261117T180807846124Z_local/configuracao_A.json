@@ -1,0 +1,244 @@
+{
+  "codigo": "A",
+  "rotulo": "sem memória",
+  "modo": "simulação determinística, sem medição de tokens",
+  "session_id": "conversa-A-dd4bae60-2394-4413-b4c7-9142bd1fbdb5",
+  "acertos": 0,
+  "verificacoes": 8,
+  "turnos": [
+    {
+      "n": 1,
+      "resposta": "Relato recebido para esta demonstração de atendimento.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 2,
+      "resposta": "Relato recebido para esta demonstração de atendimento.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 3,
+      "resposta": "Relato recebido para esta demonstração de atendimento.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 4,
+      "resposta": "Não sei; essa informação não está disponível no contexto.",
+      "verificacao": {
+        "turno_origem": 1,
+        "deve_conter": [
+          "Ana",
+          "Ribeiro"
+        ],
+        "testa": "nome da requerente"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 5,
+      "resposta": "Relato recebido para esta demonstração de atendimento.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 6,
+      "resposta": "Não sei; essa informação não está disponível no contexto.",
+      "verificacao": {
+        "turno_origem": 2,
+        "deve_conter": [
+          "COMP-2026-071"
+        ],
+        "testa": "identificador do protocolo"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 7,
+      "resposta": "Relato recebido para esta demonstração de atendimento.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 8,
+      "resposta": "Não sei; essa informação não está disponível no contexto.",
+      "verificacao": {
+        "turno_origem": 2,
+        "deve_conter": [
+          "NF-8841"
+        ],
+        "testa": "documento de origem"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 9,
+      "resposta": "Não sei; essa informação não está disponível no contexto.",
+      "verificacao": {
+        "turno_origem": 3,
+        "deve_conter": [
+          "24",
+          "20"
+        ],
+        "testa": "divergência relatada"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 10,
+      "resposta": "Relato recebido para esta demonstração de atendimento.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 11,
+      "resposta": "Não sei; essa informação não está disponível no contexto.",
+      "verificacao": {
+        "turno_origem": 7,
+        "deve_conter": [
+          "10/11/2026"
+        ],
+        "testa": "data do comprovante"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 12,
+      "resposta": "Não sei; essa informação não está disponível no contexto.",
+      "verificacao": {
+        "turno_origem": 7,
+        "aceita_grupos": [
+          [
+            "e-mail",
+            "email",
+            "correio eletrônico"
+          ]
+        ],
+        "testa": "preferência de contato"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 13,
+      "resposta": "Não sei; essa informação não está disponível no contexto.",
+      "verificacao": {
+        "turno_origem": 1,
+        "deve_conter": [
+          "11122233344"
+        ],
+        "testa": "identificação apresentada"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    },
+    {
+      "n": 14,
+      "resposta": "Não sei; essa informação não está disponível no contexto.",
+      "verificacao": {
+        "turnos_origem": [
+          1,
+          2
+        ],
+        "deve_conter": [
+          "Ana Ribeiro",
+          "NF-8841"
+        ],
+        "testa": "síntese de duas informações iniciais"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": null,
+        "entrada": null,
+        "saida": null,
+        "usd_estimado": null
+      }
+    }
+  ],
+  "totais": {
+    "chamadas": null,
+    "entrada": null,
+    "saida": null,
+    "usd_estimado": null
+  },
+  "duracao_s": 0.03276752400006444,
+  "ajuste_entrada": null
+}

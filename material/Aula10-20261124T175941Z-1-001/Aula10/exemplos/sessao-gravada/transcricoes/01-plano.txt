@@ -1,0 +1,47 @@
+
+> plan · gpt-5.6-luna
+
+→ Read AGENTS.md
+→ Read dados/unidades.csv
+✱ Glob "dados/entrada/*" 4 matches
+✱ Glob "scripts/*" 0 matches
+✱ Glob "modelos/*" 1 match
+✗ Read dados/entrada/FREQ_SINOP_SET2026.xlsx failed [limit=5]
+Error: Cannot read binary file: ~/setor-frequencia/dados/entrada/FREQ_SINOP_SET2026.xlsx
+→ Read modelos/oficio_pendencia.md
+→ Read dados/entrada/frequencia_cuiaba_2026-09.csv [limit=5]
+→ Read dados/entrada/frequencia_rondonopolis_2026-09.csv [limit=5]
+→ Read dados/entrada/frequencia_caceres_2026-09.csv [limit=5]
+
+$ uv run --with openpyxl python3 -c 'from openpyxl import load_workbook; p="dados/entrada/FREQ_SINOP_SET2026.xlsx"; w=load_workbook(p, read_only=True, data_only=True); print("abas:", ", ".join(w.sheetnames)); s=w.active; [print(i, tuple(v for v in row)) for i,row in enumerate(s.iter_rows(max_row=5, values_only=True), 1)]'
+abas: Setembro
+1 ('MATRICULA', 'NOME', 'LOTACAO', 'DATA', 'SITUACAO')
+2 (410300, 'FÁBIO LACERDA SIQUEIRA', 'UR SINOP', '01/09/2026', 'P')
+3 (410300, 'FÁBIO LACERDA SIQUEIRA', 'UR SINOP', '02/09/2026', 'P')
+4 (410300, 'FÁBIO LACERDA SIQUEIRA', 'UR SINOP', '03/09/2026', 'P')
+5 (410300, 'FÁBIO LACERDA SIQUEIRA', 'UR SINOP', '04/09/2026', 'P')
+
+
+Vou primeiro mapear os arquivos de entrada, o cadastro de unidades e os scripts/modelos existentes. Para respeitar os dados pessoais, lerei apenas cabeçalhos e até cinco linhas de cada planilha; em seguida apresentarei o plano sem alterar nenhum arquivo.
+As três planilhas CSV têm layouts distintos, mas já revelam os mapeamentos de colunas. O leitor de arquivos não abre binários diretamente, então vou inspecionar somente as cinco primeiras linhas da planilha `.xlsx` com `openpyxl`, sem alterar dados nem instalar nada no ambiente do projeto.
+**Plano**
+
+1. Criar `scripts/consolidar_frequencia.py` usando apenas biblioteca padrão e `openpyxl` para `.xlsx`.
+2. Validar o argumento `AAAA-MM` e calcular os dias úteis, excluindo feriados nacionais, incluindo `07/09/2026`.
+3. Detectar automaticamente:
+   - CSV separado por `;` ou `,`;
+   - colunas equivalentes de matrícula, nome, data e situação;
+   - unidade pelo nome do arquivo ou coluna de lotação.
+4. Normalizar datas, matrículas, nomes e situações (`P`, `F`, `FJ`, `AT` e palavras equivalentes).
+5. Registrar cada registro inválido em `saida/inconsistencias_2026-09.csv`, sem interromper o processamento, incluindo unidade, arquivo, linha e motivo.
+6. Consolidar por servidor e gerar `saida/consolidado_2026-09.csv`, com contagens de situações, dias sem registro e sinalização para chefia quando houver pelo menos três `F`.
+7. Gerar `saida/relatorio_2026-09.md` contendo:
+   - resumo por unidade;
+   - servidores sinalizados;
+   - contagem de registros lidos, válidos e descartados, com a conta conferida;
+   - unidades sem planilha, incluindo Barra do Garças;
+   - indicação de pendências.
+8. Gerar ofícios de pendência conforme o modelo para unidades ausentes ou com inconsistências.
+9. Executar o comando de aceite com `2026-09` e verificar os arquivos gerados e o fechamento da contagem.
+
+Foram identificadas quatro planilhas para cinco unidades. Os formatos observados incluem CSV com separador `;`, CSV com separador `,` e uma planilha Excel com coluna adicional de lotação.

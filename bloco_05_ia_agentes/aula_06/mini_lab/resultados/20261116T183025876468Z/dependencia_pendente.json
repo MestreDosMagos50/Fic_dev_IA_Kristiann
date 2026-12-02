@@ -1,0 +1,11 @@
+{
+  "status": "bloqueado",
+  "motivo": "Agno ausente. Instale requirements.txt e repita a etapa.",
+  "etapas_nao_executadas": [
+    "atendimento",
+    "paralelismo",
+    "docstrings",
+    "verificacoes",
+    "minutas"
+  ]
+}

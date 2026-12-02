@@ -1,0 +1,6 @@
+Processamento concluído: 505 lidos, 502 válidos, 3 descartados.
+Ofícios gerados: 3
+saida/oficios/oficio_sinop.md
+saida/oficios/oficio_caceres.md
+saida/oficios/oficio_barra_do_garcas.md
+Verificação aprovada: 505 lidos, 502 válidos, 3 descartados, 24 servidores, 5 sinalizados, 21 dias úteis, 3 ofícios.

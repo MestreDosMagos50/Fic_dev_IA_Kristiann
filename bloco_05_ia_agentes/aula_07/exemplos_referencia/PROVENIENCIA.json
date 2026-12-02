@@ -1,0 +1,30 @@
+{
+  "origem": "material/aula07-20261117T175040Z-1-001/aula07/exemplos",
+  "arquivos": [
+    {
+      "arquivo": "exemplo01.py",
+      "sha256": "9c465a54248c9f966cf3d47189e2e79ecac628e0c0606d52873965f1292c7839"
+    },
+    {
+      "arquivo": "exemplo02.py",
+      "sha256": "721b7f6388fd3d95573a1bd7abf6d6823acc004be29ab89850a5df9b99bddf9c"
+    },
+    {
+      "arquivo": "exemplo03.py",
+      "sha256": "467280856acd66a70e82d6e277ea8df36fe5b9488ceff62512dd12d19276abb5"
+    },
+    {
+      "arquivo": "exemplo04.py",
+      "sha256": "e6b019bf01510f94fa2fa0f0dfa73629165194339bb37c282c28592feb37ef88"
+    },
+    {
+      "arquivo": "resultado_memoria.json",
+      "sha256": "348cf72323e831eafece55cb9670a44b61ac6a6079c13c76375b46d3d3622a8b"
+    },
+    {
+      "arquivo": "roteiro_atendimento.json",
+      "sha256": "c2a64731c843a5650c3a39d704d23a6e35e3ce8c0f2b0d09cda9f9ad3dc21d71"
+    }
+  ],
+  "nota": "Resultados do professor; não são medições desta solução."
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="lab-token" content="__LAB_TOKEN__">
+<meta name="description" content="Explore e entenda os resultados do Mini LAB de agentes com CrewAI.">
+<title>Laboratório de agentes · Aula 04</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23183430'/%3E%3Cpath d='M12 12h6v6h-6zm10 0h6v6h-6zm-5 11h6v6h-6z' fill='%23c6edb1'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<aside class="sidebar">
+  <a class="brand" href="#visao" aria-label="Início do Laboratório"><span class="brandmark">⌘</span><span>Laboratório<span class="brand-sub">DE AGENTES · AULA 04</span></span></a>
+  <div class="side-label">SEU EXPERIMENTO</div>
+  <nav aria-label="Navegação principal">
+    <a href="#visao" data-page="visao"><span class="nav-icon">◫</span>Visão geral</a>
+    <a href="#respostas" data-page="respostas"><span class="nav-icon">≋</span>Comparar respostas</a>
+    <a href="#fluxo" data-page="fluxo"><span class="nav-icon">◇</span>Como funciona</a>
+    <a href="#falha" data-page="falha"><span class="nav-icon">⊘</span>O teste do erro</a>
+    <a href="#executar" data-page="executar"><span class="nav-icon">▷</span>Executar minilab<span id="job-dot" class="job-dot" hidden></span></a>
+  </nav>
+  <div class="side-guide"><span class="guide-tag">COMECE POR AQUI</span><p>Novo nesse assunto?</p><span>Entenda os agentes, os tokens e o que as notas realmente dizem.</span><a href="#fluxo">Conhecer o experimento <span>↗</span></a></div>
+  <div class="side-bottom"><span class="live-dot"></span>Dados locais, resultados reais<span>FIC DEV IA · Bloco 05</span></div>
+</aside>
+<div class="workspace">
+<header class="topbar"><div class="breadcrumb">Bloco 05 <span>/</span> Introdução ao CrewAI</div><span class="local-badge"><span class="live-dot"></span>PAINEL LOCAL</span></header>
+<main id="conteudo" tabindex="-1">
+<div id="global-error" role="alert" hidden></div><div id="experiment-context" class="context-note" hidden></div>
+<section class="page" id="page-visao">
+  <div class="eyebrow">MENOS ACHISMO. MAIS MEDIÇÃO.</div>
+  <div class="page-heading"><div><h1>Três agentes fazem melhor?</h1><p class="lead">Uma pergunta, quatro configurações. Explore o que a equipe entregou<br class="desktop-break"> e quanto trabalho foi necessário para chegar lá.</p></div><a class="button primary" href="#executar"><span>＋</span> Nova execução</a></div>
+  <div class="toolbar"><div class="run-picker"><label for="run-select">Experimento</label><select id="run-select"></select></div><span id="run-state" class="badge"></span><a id="download-report" class="button quiet" href="#">Relatório ↓</a><button id="refresh" class="button quiet" type="button">↻ Atualizar dados</button></div>
+  <div class="metrics" id="metrics"></div>
+  <div class="dashboard-grid">
+    <article class="card chart-card"><div class="card-heading"><div><span class="eyebrow small">COMPARAÇÃO DAS CONFIGURAÇÕES</span><h2>Quanto cada caminho consumiu</h2></div><select id="round-filter" aria-label="Rodada da comparação"><option value="media">Média das rodadas</option><option value="1">Rodada 1</option><option value="2">Rodada 2</option></select></div>
+      <div class="segmented" aria-label="Métrica do gráfico"><button type="button" data-metric="tokens" class="active" aria-pressed="true">Tokens</button><button type="button" data-metric="custo" aria-pressed="false">Custo estimado</button><button type="button" data-metric="tempo" aria-pressed="false">Tempo</button></div>
+      <div id="chart" class="chart"></div><div class="chart-foot"><span class="tiny-square"></span><span id="chart-caption"></span></div>
+    </article>
+    <article class="takeaway" id="takeaway"></article>
+  </div>
+  <article class="card table-card"><div class="card-heading"><div><span class="eyebrow small">QUALIDADE × ESFORÇO</span><h2>Os resultados, lado a lado</h2></div><a id="download-csv" class="text-link" href="#">Baixar tabela CSV ↓</a></div><div class="table-scroll"><table><thead><tr><th>Configuração</th><th>Rubrica <span title="Critérios objetivos mencionados">/6</span></th><th>Fidelidade <span>/5</span></th><th>Utilidade <span>/5</span></th><th>Chamadas</th><th>Tokens</th><th>Tempo</th><th>US$ estimado</th></tr></thead><tbody id="comparison-table"></tbody></table></div><p class="table-note">O custo nesta tabela é da produção da resposta. A avaliação pelo juiz é contabilizada separadamente. US$ usa as tarifas de referência do curso.</p></article>
+  <div id="optional-section"></div><div class="explain-strip"><span class="explain-icon">i</span><p><strong>Uma nota alta não conta a história toda.</strong> A rubrica verifica se os assuntos aparecem no texto. O juiz avalia fidelidade e utilidade. Leia as respostas para entender o que realmente mudou.</p><a href="#respostas">Explorar respostas →</a></div>
+</section>
+<section class="page" id="page-respostas" hidden>
+  <div class="eyebrow">LEIA ANTES DE CONCLUIR</div><h1>O que a IA realmente escreveu</h1><p class="lead">Escolha duas configurações. Compare a recomendação e veja como o juiz avaliou cada resposta.</p>
+  <div class="comparison-controls"><label>Rodada<select id="response-round"><option value="1">Rodada 1</option><option value="2">Rodada 2</option></select></label><label>Resposta da esquerda<select id="compare-left"></select></label><label>Resposta da direita<select id="compare-right"></select></label></div>
+  <div class="response-grid" id="response-grid"></div>
+  <article class="card criteria-card"><span class="eyebrow small">A LISTA DE VERIFICAÇÃO</span><h2>Os seis critérios definidos antes de rodar</h2><p>Essas regras procuram termos e números. Elas medem cobertura e não garantem que a interpretação está correta.</p><div id="rubric-list"></div></article>
+</section>
+<section class="page" id="page-fluxo" hidden>
+  <div class="eyebrow">UM GUIA SEM COMPLICAÇÃO</div><h1>Entenda o que acontece</h1><p class="lead">Pense em uma equipe de trabalho: cada pessoa tem uma função e recebe o que a anterior produziu.</p>
+  <div class="flow-line"><div class="flow-node"><span>01</span><strong>O dossiê</strong><small>O caso que será analisado</small></div><b>→</b><div class="flow-node"><span>02</span><strong>Os agentes</strong><small>Análise e consolidação</small></div><b>→</b><div class="flow-node"><span>03</span><strong>A avaliação</strong><small>Rubrica e juiz automático</small></div><b>→</b><div class="flow-node"><span>04</span><strong>A comparação</strong><small>Qualidade, tempo e custo</small></div></div>
+  <div class="lesson-grid"><article class="card"><span class="lesson-number">01 / ENTRADA</span><h2>Todos começam com o mesmo caso</h2><p>O dossiê resume uma contratação de digitalização de documentos. Ele informa os valores, o volume e as pendências que a IA precisa respeitar.</p><details><summary>Ler o dossiê completo</summary><pre id="dossier"></pre></details></article>
+  <article class="card"><span class="lesson-number">02 / EQUIPE</span><h2>Três funções, um objetivo</h2><div class="agent-row"><span>T</span><div><strong>Analista técnico</strong><p>Examina digitalização, indexação e critérios de aceite.</p></div></div><div class="agent-row"><span>F</span><div><strong>Analista financeiro</strong><p>Separa valor de referência, contratação e economia.</p></div></div><div class="agent-row"><span>P</span><div><strong>Parecerista</strong><p>Consolida a minuta, confere datas e registra pendências.</p></div></div></article>
+  <article class="card"><span class="lesson-number">03 / AVALIAÇÃO</span><h2>Dois olhares sobre a resposta</h2><p><strong>A rubrica</strong> é uma lista de seis verificações feita por código. Pergunta, por exemplo: “o texto mencionou o valor correto?”.</p><p><strong>O juiz</strong> é outro modelo de IA. Ele recebe o dossiê e a resposta para dar notas de fidelidade e utilidade, de 1 a 5. É uma avaliação auxiliar, sujeita a variação.</p></article>
+  <article class="card"><span class="lesson-number">04 / REPETIÇÃO</span><h2>Por que fazer tudo duas vezes?</h2><p>A IA pode produzir respostas diferentes mesmo com as mesmas instruções. Repetir ajuda a perceber essa variação.</p><p>As duas rodadas geram novos textos e novas avaliações. Por isso, não isolam a variação do juiz sobre um texto fixo e não bastam para provar superioridade estatística.</p></article></div>
+  <article class="card glossary"><span class="eyebrow small">PEQUENO DICIONÁRIO</span><h2>Tradução dos termos do laboratório</h2><div class="glossary-grid"><div><strong>Agente</strong><p>Uma configuração de IA com papel, objetivo e instruções.</p></div><div><strong>Backstory</strong><p>História profissional que também orienta como o agente analisa.</p></div><div><strong>Contexto</strong><p>As informações e respostas anteriores recebidas na tarefa seguinte.</p></div><div><strong>Tokens</strong><p>Pedaços de texto processados pelo modelo, na entrada e na saída.</p></div><div><strong>Saída estruturada</strong><p>Resposta organizada em campos definidos e validada pelo Pydantic.</p></div><div><strong>Guardrail</strong><p>Regra em código que confere a resposta e pode pedir correção.</p></div><div><strong>Delegação</strong><p>Permissão para um agente consultar ou pedir trabalho a outro.</p></div><div><strong>Chamada</strong><p>Uma requisição enviada ao modelo. Três agentes podem fazer mais de três.</p></div></div></article>
+</section>
+<section class="page" id="page-falha" hidden>
+  <div class="eyebrow">QUANDO UM ERRO GANHA AUTORIDADE</div><h1>O número errado atravessou a equipe?</h1><p class="lead">Um valor é alterado de propósito na primeira tarefa. As seguintes recebem apenas as análises anteriores.</p><div id="failure-content"></div>
+</section>
+<section class="page" id="page-executar" hidden>
+  <div class="eyebrow">DO ENTENDIMENTO À PRÁTICA</div><h1>Rode o experimento por aqui</h1><p class="lead">Comece pelos testes locais. Depois, acompanhe o minilab com explicações sobre cada etapa.</p>
+  <div class="run-options"><article class="card"><span class="option-icon">✓</span><span class="eyebrow small">PASSO 1 · SEM CHAMAR A IA</span><h2>Conferir as barreiras</h2><p>Roda os nove testes locais: valor adulterado, campos trocados, dotação inventada e outras verificações.</p><button class="button secondary job-action" data-action="testes" type="button">Rodar testes locais <span>→</span></button><small>Não usa a chave nem consome créditos de API.</small></article>
+  <article class="card"><span class="option-icon warm">▷</span><span class="eyebrow small">PASSO 2 · COM CHAMADAS À IA</span><h2>Executar o minilab</h2><p>Compara as quatro configurações em duas rodadas e testa delegação, propagação do erro e guardrail.</p><label class="checkbox"><input id="include-challenge" type="checkbox"><span>Incluir desafio: um agente, três tarefas</span></label><button class="button primary job-action" data-action="minilab" type="button">Preparar nova execução <span>→</span></button><small>Usa a chave da aula 02. Gera uma nova pasta de resultados.</small></article></div>
+  <article class="card activity-card"><div class="card-heading"><div><span class="eyebrow small">ACOMPANHAMENTO</span><h2 id="activity-title">Pronto para começar</h2></div><span class="badge" id="activity-badge">Aguardando</span></div><div id="activity-explanation" class="activity-explanation">Os testes locais verificam o código. O minilab envia o dossiê aos modelos e mede as respostas. Escolha uma das ações acima.</div><div id="activity-progress" hidden><div class="progress-track"><div id="progress-fill"></div></div><span id="progress-label"></span></div><details id="log-details"><summary>Ver mensagens técnicas da execução</summary><pre id="activity-log">Nenhuma execução iniciada por este painel.</pre></details><div id="activity-result"></div></article>
+</section>
+<footer><span>Laboratório de agentes <b>·</b> Aula 04</span><span>Aprender a comparar também é aprender a escolher.</span></footer>
+</main>
+</div>
+<dialog id="run-dialog"><form method="dialog"><span class="eyebrow small">ANTES DE COMEÇAR</span><h2>Uma nova execução com IA</h2><p>O programa fará chamadas reais à OpenAI usando a chave configurada na aula 02. Isso pode consumir créditos e levar alguns minutos.</p><p id="run-estimate"></p><p>O painel apenas lê os resultados ao abrir. As chamadas começam ao clicar em “Iniciar agora”.</p><div class="dialog-actions"><button class="button quiet" value="cancel">Voltar</button><button class="button primary" id="confirm-run" type="button">Iniciar agora →</button></div></form></dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

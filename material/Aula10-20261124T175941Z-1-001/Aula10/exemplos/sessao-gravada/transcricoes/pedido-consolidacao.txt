@@ -1,0 +1,10 @@
+Preciso consolidar a frequência de setembro de 2026 (mês 2026-09) a partir das planilhas de dados/entrada. Crie o script scripts/consolidar_frequencia.py, seguindo o AGENTS.md. O script deve:
+
+1. Ler as planilhas das unidades, que chegam em formatos diferentes, e padronizar unidade, matrícula, nome, data e situação.
+2. Registrar as inconsistências em saida/inconsistencias_2026-09.csv, com unidade, arquivo, linha e motivo.
+3. Gerar saida/consolidado_2026-09.csv com uma linha por servidor: unidade, matrícula, nome, dias úteis do mês, P, F, FJ, AT, dias úteis sem registro e se deve ser sinalizado à chefia.
+4. Gerar saida/relatorio_2026-09.md com o resumo por unidade, os servidores sinalizados e as unidades de dados/unidades.csv que não enviaram planilha.
+
+Critérios de aceite: o script roda com "uv run --with openpyxl python3 scripts/consolidar_frequencia.py 2026-09" sem erro; a conta registros lidos = válidos + descartados fecha e aparece no relatório; unidades sem planilha aparecem como pendentes.
+
+Para conhecer o formato de cada planilha, use a ferramenta de leitura com limite de 5 linhas; todos os caminhos são relativos à pasta do projeto. Apresente o plano antes de qualquer alteração.

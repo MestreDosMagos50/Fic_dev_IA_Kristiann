@@ -1,0 +1,23 @@
+{
+  "status": "concluido",
+  "modelo": "gpt-5.6-luna",
+  "resposta": "Preciso de alguns dados para calcular: o valor principal em reais e a quantidade de meses de atraso.  \n\nTambém confirme se devo aplicar a multa de 2%, pois o cálculo simulado exige essa informação.",
+  "ferramentas": [],
+  "chamadas_modelo": 1,
+  "tokens_entrada": 538,
+  "tokens_saida": 45,
+  "entrada_por_chamada": [
+    538
+  ],
+  "custo_estimado_usd": 0.0001616,
+  "tarifa": "referência didática do PDF da aula 06",
+  "segundos": 1.225,
+  "id": "Q08",
+  "pergunta": "Calcule aquele débito com o atraso de sempre.",
+  "avaliacao": {
+    "avaliavel": true,
+    "trechos_esperados": true,
+    "ferramentas_esperadas": true,
+    "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+  }
+}

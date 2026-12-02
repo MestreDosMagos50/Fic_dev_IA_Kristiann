@@ -1,0 +1,88 @@
+{
+  "verdade": {
+    "total_manifestacoes": 70,
+    "manifestacoes_em_marco": 12,
+    "por_orgao": {
+      "Secretaria de Saúde": 14,
+      "DETRAN": 10,
+      "Secretaria de Educação": 10,
+      "Secretaria de Fazenda": 10,
+      "SEMA": 6,
+      "Secretaria de Infraestrutura": 8,
+      "Secretaria de Assistência Social": 6,
+      "Secretaria de Segurança": 6
+    },
+    "por_sentimento": {
+      "positivo": 18,
+      "negativo": 28,
+      "neutro": 15,
+      "misto": 9
+    },
+    "percentual_negativas": 40.0
+  },
+  "execucoes": [
+    {
+      "total_manifestacoes": 70,
+      "manifestacoes_em_marco": 12,
+      "por_orgao": {
+        "Secretaria de Saúde": 14,
+        "DETRAN": 10,
+        "Secretaria de Educação": 10,
+        "Secretaria de Fazenda": 10,
+        "SEMA": 6,
+        "Secretaria de Infraestrutura": 8,
+        "Secretaria de Assistência Social": 6,
+        "Secretaria de Segurança": 6
+      },
+      "por_sentimento": {
+        "positivo": 18,
+        "negativo": 28,
+        "neutro": 15,
+        "misto": 9
+      },
+      "percentual_negativas": 40.0
+    },
+    {
+      "total_manifestacoes": 70,
+      "manifestacoes_em_marco": 12,
+      "por_orgao": {
+        "Secretaria de Saúde": 14,
+        "DETRAN": 10,
+        "Secretaria de Educação": 10,
+        "Secretaria de Fazenda": 10,
+        "SEMA": 6,
+        "Secretaria de Infraestrutura": 8,
+        "Secretaria de Assistência Social": 6,
+        "Secretaria de Segurança": 6
+      },
+      "por_sentimento": {
+        "positivo": 18,
+        "negativo": 27,
+        "neutro": 15,
+        "misto": 10
+      },
+      "percentual_negativas": 38.6
+    },
+    {
+      "total_manifestacoes": 70,
+      "manifestacoes_em_marco": 12,
+      "por_orgao": {
+        "Secretaria de Saúde": 14,
+        "DETRAN": 10,
+        "Secretaria de Educação": 10,
+        "Secretaria de Fazenda": 10,
+        "SEMA": 6,
+        "Secretaria de Infraestrutura": 8,
+        "Secretaria de Assistência Social": 6,
+        "Secretaria de Segurança": 6
+      },
+      "por_sentimento": {
+        "positivo": 18,
+        "negativo": 25,
+        "neutro": 15,
+        "misto": 12
+      },
+      "percentual_negativas": 35.7
+    }
+  ]
+}

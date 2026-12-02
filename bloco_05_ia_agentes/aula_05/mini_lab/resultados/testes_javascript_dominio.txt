@@ -1,0 +1,7 @@
+regra usa prioridade, com revisão para metadados insuficientes
+conteúdo do relato é escapado na interface
+prévia restritiva mantém pendência, incorpora ajuste e aprova só depois
+caminho não mostra arquivamento enquanto a revisão está pendente
+prévia salva não é modificada quando um parecer cria nova versão
+
+OK

@@ -1,0 +1,32 @@
+{
+  "status": "concluido",
+  "modelo": "gpt-5.6-luna",
+  "resposta": "Segundo o **MAN-COMPRAS-01 (manual fictício, versão didática)**, a complementação de documentação deve ser feita em até **15 dias úteis após a última movimentação**.  \n\nEssa orientação é apenas do manual didático de treinamento e não representa legislação.",
+  "ferramentas": [
+    {
+      "nome": "consultar_manual_setor",
+      "argumentos": {
+        "assunto": "complementação de documentação"
+      },
+      "resultado": "{\"fonte\": \"MAN-COMPRAS-01 (manual fictício, versão didática)\", \"natureza\": \"dados fictícios para treinamento\", \"regra\": \"No exercício, a complementação usa 15 dias úteis após a última movimentação.\", \"dias\": 15, \"uteis\": true}"
+    }
+  ],
+  "chamadas_modelo": 2,
+  "tokens_entrada": 1191,
+  "tokens_saida": 85,
+  "entrada_por_chamada": [
+    543,
+    648
+  ],
+  "custo_estimado_usd": 0.0003402,
+  "tarifa": "referência didática do PDF da aula 06",
+  "segundos": 2.791,
+  "id": "Q06",
+  "pergunta": "Qual é a orientação do manual didático do setor para complementação de documentação?",
+  "avaliacao": {
+    "avaliavel": true,
+    "trechos_esperados": true,
+    "ferramentas_esperadas": true,
+    "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+  }
+}

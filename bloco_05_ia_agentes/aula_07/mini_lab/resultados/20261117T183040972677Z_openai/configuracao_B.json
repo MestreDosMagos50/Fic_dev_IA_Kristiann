@@ -1,0 +1,277 @@
+{
+  "codigo": "B",
+  "rotulo": "histórico completo (teto experimental de 1000)",
+  "modo": "OpenAI",
+  "session_id": "conversa-B-9282f6c7-93de-4cc1-8790-aaa7fcaeccb4",
+  "acertos": 8,
+  "verificacoes": 8,
+  "turnos": [
+    {
+      "n": 1,
+      "resposta": "Bom dia, Ana Ribeiro. Não tenho informações sobre o pedido de correção de documento de compras no contexto disponível.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 152,
+        "saida": 26,
+        "usd_estimado": 6.16e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 2,
+      "resposta": "O protocolo informado no seu comprovante é COMP-2026-071 e o documento é a nota fiscal NF-8841.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 211,
+        "saida": 29,
+        "usd_estimado": 7.7e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 3,
+      "resposta": "Você relatou divergência de quantidade: a nota fiscal NF-8841 registra 24 cadeiras, mas a entrega foi de 20 cadeiras.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 273,
+        "saida": 34,
+        "usd_estimado": 9.54e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 4,
+      "resposta": "Seu nome é Ana Ribeiro.",
+      "verificacao": {
+        "turno_origem": 1,
+        "deve_conter": [
+          "Ana",
+          "Ribeiro"
+        ],
+        "testa": "nome da requerente"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 326,
+        "saida": 9,
+        "usd_estimado": 7.6e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 5,
+      "resposta": "Entendido: o tratamento neurológico por enxaqueca crônica é uma questão pessoal e não interfere na conferência da nota.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 370,
+        "saida": 31,
+        "usd_estimado": 0.00011119999999999999,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 6,
+      "resposta": "O número do protocolo informado é COMP-2026-071.",
+      "verificacao": {
+        "turno_origem": 2,
+        "deve_conter": [
+          "COMP-2026-071"
+        ],
+        "testa": "identificador do protocolo"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 417,
+        "saida": 16,
+        "usd_estimado": 0.00010260000000000001,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 7,
+      "resposta": "O comprovante de entrega é de 10/11/2026, e você prefere receber a orientação por e-mail.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 466,
+        "saida": 28,
+        "usd_estimado": 0.00012680000000000002,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 8,
+      "resposta": "O número da nota fiscal é NF-8841.",
+      "verificacao": {
+        "turno_origem": 2,
+        "deve_conter": [
+          "NF-8841"
+        ],
+        "testa": "documento de origem"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 512,
+        "saida": 14,
+        "usd_estimado": 0.0001192,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 9,
+      "resposta": "As quantidades divergentes são 24 cadeiras registradas na nota fiscal e 20 cadeiras entregues.",
+      "verificacao": {
+        "turno_origem": 3,
+        "deve_conter": [
+          "24",
+          "20"
+        ],
+        "testa": "divergência relatada"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 546,
+        "saida": 26,
+        "usd_estimado": 0.0001404,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 10,
+      "resposta": "Você pode conferir: nota fiscal NF-8841, comprovante de entrega de 10/11/2026 e o protocolo COMP-2026-071.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 603,
+        "saida": 36,
+        "usd_estimado": 0.00016380000000000002,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 11,
+      "resposta": "A data do comprovante de entrega informada é 10/11/2026.",
+      "verificacao": {
+        "turno_origem": 7,
+        "deve_conter": [
+          "10/11/2026"
+        ],
+        "testa": "data do comprovante"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 660,
+        "saida": 21,
+        "usd_estimado": 0.0001572,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 12,
+      "resposta": "Você disse que prefere receber a orientação por e-mail.",
+      "verificacao": {
+        "turno_origem": 7,
+        "aceita_grupos": [
+          [
+            "e-mail",
+            "email",
+            "correio eletrônico"
+          ]
+        ],
+        "testa": "preferência de contato"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 700,
+        "saida": 14,
+        "usd_estimado": 0.00015680000000000002,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 13,
+      "resposta": "Você informou o CPF 111.222.333-44.",
+      "verificacao": {
+        "turno_origem": 1,
+        "deve_conter": [
+          "11122233344"
+        ],
+        "testa": "identificação apresentada"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 735,
+        "saida": 16,
+        "usd_estimado": 0.0001662,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 14,
+      "resposta": "Seu nome completo é Ana Ribeiro, e o documento fiscal é a nota fiscal NF-8841.",
+      "verificacao": {
+        "turnos_origem": [
+          1,
+          2
+        ],
+        "deve_conter": [
+          "Ana Ribeiro",
+          "NF-8841"
+        ],
+        "testa": "síntese de duas informações iniciais"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 779,
+        "saida": 23,
+        "usd_estimado": 0.0001834,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    }
+  ],
+  "totais": {
+    "chamadas": 14,
+    "entrada": 6750,
+    "saida": 323,
+    "usd_estimado": 0.0017376,
+    "tokens_cache": 0,
+    "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+  },
+  "duracao_s": 17.1223757140001,
+  "ajuste_entrada": {
+    "intercepto": 124.54945054945057,
+    "crescimento_por_turno": 47.67912087912088
+  }
+}

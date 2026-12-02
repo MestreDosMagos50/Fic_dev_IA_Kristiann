@@ -1,0 +1,74 @@
+{
+  "triagem_ouvidoria": [
+    {
+      "name": "protocolo",
+      "type": "string"
+    },
+    {
+      "name": "mensagem_id",
+      "type": "string"
+    },
+    {
+      "name": "remetente",
+      "type": "string"
+    },
+    {
+      "name": "assunto",
+      "type": "string"
+    },
+    {
+      "name": "tipo",
+      "type": "string"
+    },
+    {
+      "name": "prioridade",
+      "type": "string"
+    },
+    {
+      "name": "unidade",
+      "type": "string"
+    },
+    {
+      "name": "resumo",
+      "type": "string"
+    },
+    {
+      "name": "dado_sensivel",
+      "type": "boolean"
+    },
+    {
+      "name": "resposta_padrao",
+      "type": "string"
+    },
+    {
+      "name": "recebido_em",
+      "type": "dateTime"
+    },
+    {
+      "name": "sigilo_denuncia",
+      "type": "boolean"
+    }
+  ],
+  "triagem_falhas": [
+    {
+      "name": "workflow",
+      "type": "string"
+    },
+    {
+      "name": "no",
+      "type": "string"
+    },
+    {
+      "name": "erro",
+      "type": "string"
+    },
+    {
+      "name": "execucao",
+      "type": "string"
+    },
+    {
+      "name": "ocorrido_em",
+      "type": "dateTime"
+    }
+  ]
+}

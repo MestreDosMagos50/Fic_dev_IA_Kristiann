@@ -1,0 +1,14 @@
+APRESENTAÇÃO DO MINI LAB AULA 03
+
+17 slides seguindo o roteiro da aula, com o intuito no primeiro slide.
+
+Arquivos:
+minilab_aula03.pptx — editável, com notas de fala.
+minilab_aula03.pdf — para projetar e compartilhar.
+roteiro_apresentacao.txt — explicação de como a solução trata cada ponto.
+dados_utilizados.json — registros usados nos números apresentados.
+visao_geral.png — visão de todos os slides.
+versao_anterior/ — cópia da apresentação anterior.
+
+A apresentação distingue três configurações do minilab das quatro configurações da aula, invoke com auditoria de stream, e sinalização humana de um fluxo de aprovação ainda não implementado.
+As regras administrativas são fictícias.

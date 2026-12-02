@@ -1,0 +1,1311 @@
+{
+  "status": "concluido",
+  "modelo": "text-embedding-3-small",
+  "dimensoes": 1536,
+  "medido_em_utc": "2026-10-21T18:50:41.950537+00:00",
+  "colecao": "normas_73ddbabdae9954b8f146e619",
+  "ambiente": {
+    "python": "3.14.4",
+    "sistema": "Linux-7.0.0-38-generic-x86_64-desconhecido-with-glibc2.43",
+    "cpu": "x86_64",
+    "cpus_logicas": 8,
+    "pacotes": {
+      "openai": "2.54.0",
+      "chromadb": "1.5.9",
+      "sentence-transformers": "5.7.0",
+      "torch": "2.14.1+cpu",
+      "numpy": "2.5.4"
+    }
+  },
+  "tempos_s": {
+    "preparacao": 0.9488488189999771,
+    "embeddings_acervo": 3.367684227000609,
+    "indexacao": 0.0223819579996416,
+    "consultas_semanticas": 5.963701809999293,
+    "total_semantico": 9.353767994999544
+  },
+  "tokens_api_semanticos": 780,
+  "tokens_api_com_q09": 788,
+  "metricas": {
+    "quantidade": 8,
+    "acertos_top1": 8,
+    "acerto_top1": 1.0,
+    "mrr": 1.0
+  },
+  "consultas": [
+    {
+      "id": "Q01",
+      "texto": "Posso atuar remotamente pela semana inteira?",
+      "esperado": "N01",
+      "posicao": 1,
+      "tempo_s": 0.8474686709996604,
+      "ranking": [
+        {
+          "id": "N01",
+          "similaridade": 0.6154458522796631,
+          "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "101",
+            "assunto": "pessoal",
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N02",
+          "similaridade": 0.6043517589569092,
+          "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "102",
+            "assunto": "pessoal",
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N04",
+          "similaridade": 0.4765171408653259,
+          "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+          "metadados": {
+            "numero": "104",
+            "assunto": "pessoal",
+            "tipo": "portaria",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N03",
+          "similaridade": 0.4442552924156189,
+          "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+          "metadados": {
+            "ano": 2026,
+            "assunto": "pessoal",
+            "numero": "103",
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N11",
+          "similaridade": 0.3921370506286621,
+          "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+          "metadados": {
+            "numero": "303",
+            "ano": 2026,
+            "tipo": "instrucao_normativa",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N08",
+          "similaridade": 0.36286771297454834,
+          "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "204",
+            "tipo": "resolucao",
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N07",
+          "similaridade": 0.3547790050506592,
+          "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+          "metadados": {
+            "assunto": "tecnologia",
+            "ano": 2026,
+            "numero": "203",
+            "tipo": "resolucao"
+          }
+        },
+        {
+          "id": "N06",
+          "similaridade": 0.3295987844467163,
+          "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+          "metadados": {
+            "tipo": "resolucao",
+            "assunto": "tecnologia",
+            "numero": "202",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N05",
+          "similaridade": 0.3048921823501587,
+          "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+          "metadados": {
+            "tipo": "resolucao",
+            "assunto": "tecnologia",
+            "ano": 2026,
+            "numero": "201"
+          }
+        },
+        {
+          "id": "N12",
+          "similaridade": 0.2791600823402405,
+          "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "401",
+            "assunto": "transparencia",
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N10",
+          "similaridade": 0.24410665035247803,
+          "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+          "metadados": {
+            "ano": 2026,
+            "assunto": "compras",
+            "tipo": "instrucao_normativa",
+            "numero": "302"
+          }
+        },
+        {
+          "id": "N09",
+          "similaridade": 0.234200119972229,
+          "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "numero": "301",
+            "assunto": "compras",
+            "ano": 2026
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "texto": "Pretendo trabalhar remotamente somente duas jornadas; qual modalidade?",
+      "esperado": "N02",
+      "posicao": 1,
+      "tempo_s": 0.5065067089999502,
+      "ranking": [
+        {
+          "id": "N02",
+          "similaridade": 0.6278219819068909,
+          "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "numero": "102",
+            "ano": 2026,
+            "assunto": "pessoal",
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N01",
+          "similaridade": 0.615614116191864,
+          "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "tipo": "portaria",
+            "numero": "101",
+            "ano": 2026,
+            "assunto": "pessoal"
+          }
+        },
+        {
+          "id": "N04",
+          "similaridade": 0.5259509682655334,
+          "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+          "metadados": {
+            "numero": "104",
+            "assunto": "pessoal",
+            "ano": 2026,
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N03",
+          "similaridade": 0.4753389358520508,
+          "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+          "metadados": {
+            "tipo": "portaria",
+            "ano": 2026,
+            "assunto": "pessoal",
+            "numero": "103"
+          }
+        },
+        {
+          "id": "N11",
+          "similaridade": 0.39064228534698486,
+          "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "ano": 2026,
+            "assunto": "compras",
+            "numero": "303"
+          }
+        },
+        {
+          "id": "N08",
+          "similaridade": 0.3858208656311035,
+          "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+          "metadados": {
+            "tipo": "resolucao",
+            "ano": 2026,
+            "assunto": "tecnologia",
+            "numero": "204"
+          }
+        },
+        {
+          "id": "N12",
+          "similaridade": 0.3188133239746094,
+          "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+          "metadados": {
+            "numero": "401",
+            "assunto": "transparencia",
+            "tipo": "portaria",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N05",
+          "similaridade": 0.3127793073654175,
+          "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+          "metadados": {
+            "numero": "201",
+            "ano": 2026,
+            "assunto": "tecnologia",
+            "tipo": "resolucao"
+          }
+        },
+        {
+          "id": "N07",
+          "similaridade": 0.3064720630645752,
+          "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+          "metadados": {
+            "numero": "203",
+            "assunto": "tecnologia",
+            "tipo": "resolucao",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N06",
+          "similaridade": 0.30424928665161133,
+          "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "resolucao",
+            "numero": "202",
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N09",
+          "similaridade": 0.2724747657775879,
+          "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "assunto": "compras",
+            "ano": 2026,
+            "numero": "301"
+          }
+        },
+        {
+          "id": "N10",
+          "similaridade": 0.2572667598724365,
+          "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "instrucao_normativa",
+            "assunto": "compras",
+            "numero": "302"
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "texto": "Posso dividir meu descanso remunerado?",
+      "esperado": "N03",
+      "posicao": 1,
+      "tempo_s": 1.0248705080002765,
+      "ranking": [
+        {
+          "id": "N03",
+          "similaridade": 0.555556058883667,
+          "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+          "metadados": {
+            "numero": "103",
+            "tipo": "portaria",
+            "ano": 2026,
+            "assunto": "pessoal"
+          }
+        },
+        {
+          "id": "N02",
+          "similaridade": 0.4962220788002014,
+          "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "numero": "102",
+            "assunto": "pessoal",
+            "tipo": "portaria",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N01",
+          "similaridade": 0.4866664409637451,
+          "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "101",
+            "tipo": "portaria",
+            "assunto": "pessoal"
+          }
+        },
+        {
+          "id": "N04",
+          "similaridade": 0.48300492763519287,
+          "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+          "metadados": {
+            "assunto": "pessoal",
+            "tipo": "portaria",
+            "ano": 2026,
+            "numero": "104"
+          }
+        },
+        {
+          "id": "N11",
+          "similaridade": 0.3775408864021301,
+          "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+          "metadados": {
+            "numero": "303",
+            "ano": 2026,
+            "tipo": "instrucao_normativa",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N10",
+          "similaridade": 0.3016667366027832,
+          "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+          "metadados": {
+            "numero": "302",
+            "ano": 2026,
+            "tipo": "instrucao_normativa",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N05",
+          "similaridade": 0.29374098777770996,
+          "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+          "metadados": {
+            "tipo": "resolucao",
+            "ano": 2026,
+            "numero": "201",
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N08",
+          "similaridade": 0.28931164741516113,
+          "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+          "metadados": {
+            "numero": "204",
+            "tipo": "resolucao",
+            "ano": 2026,
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N07",
+          "similaridade": 0.2659977674484253,
+          "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+          "metadados": {
+            "assunto": "tecnologia",
+            "ano": 2026,
+            "tipo": "resolucao",
+            "numero": "203"
+          }
+        },
+        {
+          "id": "N06",
+          "similaridade": 0.2577154040336609,
+          "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+          "metadados": {
+            "tipo": "resolucao",
+            "ano": 2026,
+            "numero": "202",
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N12",
+          "similaridade": 0.25495606660842896,
+          "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+          "metadados": {
+            "assunto": "transparencia",
+            "ano": 2026,
+            "tipo": "portaria",
+            "numero": "401"
+          }
+        },
+        {
+          "id": "N09",
+          "similaridade": 0.2406889796257019,
+          "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "numero": "301",
+            "assunto": "compras",
+            "ano": 2026
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "texto": "Viajarei oficialmente; receberei ajuda financeira?",
+      "esperado": "N04",
+      "posicao": 1,
+      "tempo_s": 1.0226952109997,
+      "ranking": [
+        {
+          "id": "N04",
+          "similaridade": 0.48975110054016113,
+          "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+          "metadados": {
+            "numero": "104",
+            "ano": 2026,
+            "assunto": "pessoal",
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N10",
+          "similaridade": 0.3733137249946594,
+          "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "ano": 2026,
+            "numero": "302",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N03",
+          "similaridade": 0.3732264041900635,
+          "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "103",
+            "assunto": "pessoal",
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N01",
+          "similaridade": 0.33980607986450195,
+          "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "assunto": "pessoal",
+            "tipo": "portaria",
+            "numero": "101",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N12",
+          "similaridade": 0.3260829448699951,
+          "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "portaria",
+            "assunto": "transparencia",
+            "numero": "401"
+          }
+        },
+        {
+          "id": "N02",
+          "similaridade": 0.32511425018310547,
+          "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "tipo": "portaria",
+            "ano": 2026,
+            "numero": "102",
+            "assunto": "pessoal"
+          }
+        },
+        {
+          "id": "N09",
+          "similaridade": 0.3084929585456848,
+          "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+          "metadados": {
+            "numero": "301",
+            "tipo": "instrucao_normativa",
+            "assunto": "compras",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N11",
+          "similaridade": 0.3023805618286133,
+          "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "ano": 2026,
+            "numero": "303",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N08",
+          "similaridade": 0.2677278518676758,
+          "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+          "metadados": {
+            "assunto": "tecnologia",
+            "ano": 2026,
+            "numero": "204",
+            "tipo": "resolucao"
+          }
+        },
+        {
+          "id": "N05",
+          "similaridade": 0.25497543811798096,
+          "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+          "metadados": {
+            "numero": "201",
+            "ano": 2026,
+            "assunto": "tecnologia",
+            "tipo": "resolucao"
+          }
+        },
+        {
+          "id": "N06",
+          "similaridade": 0.2440478801727295,
+          "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+          "metadados": {
+            "assunto": "tecnologia",
+            "numero": "202",
+            "ano": 2026,
+            "tipo": "resolucao"
+          }
+        },
+        {
+          "id": "N07",
+          "similaridade": 0.2416214942932129,
+          "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "resolucao",
+            "assunto": "tecnologia",
+            "numero": "203"
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "texto": "Login precisa confirmar identidade novamente?",
+      "esperado": "N05",
+      "posicao": 1,
+      "tempo_s": 0.9236686069998541,
+      "ranking": [
+        {
+          "id": "N05",
+          "similaridade": 0.5329757928848267,
+          "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+          "metadados": {
+            "numero": "201",
+            "assunto": "tecnologia",
+            "tipo": "resolucao",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N08",
+          "similaridade": 0.3548487424850464,
+          "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+          "metadados": {
+            "numero": "204",
+            "assunto": "tecnologia",
+            "tipo": "resolucao",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N06",
+          "similaridade": 0.3527694344520569,
+          "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+          "metadados": {
+            "assunto": "tecnologia",
+            "tipo": "resolucao",
+            "numero": "202",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N07",
+          "similaridade": 0.33761584758758545,
+          "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+          "metadados": {
+            "ano": 2026,
+            "assunto": "tecnologia",
+            "numero": "203",
+            "tipo": "resolucao"
+          }
+        },
+        {
+          "id": "N12",
+          "similaridade": 0.2652145028114319,
+          "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+          "metadados": {
+            "numero": "401",
+            "assunto": "transparencia",
+            "tipo": "portaria",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N10",
+          "similaridade": 0.26182490587234497,
+          "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+          "metadados": {
+            "numero": "302",
+            "ano": 2026,
+            "assunto": "compras",
+            "tipo": "instrucao_normativa"
+          }
+        },
+        {
+          "id": "N04",
+          "similaridade": 0.26153630018234253,
+          "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "portaria",
+            "assunto": "pessoal",
+            "numero": "104"
+          }
+        },
+        {
+          "id": "N01",
+          "similaridade": 0.2516845464706421,
+          "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "assunto": "pessoal",
+            "tipo": "portaria",
+            "ano": 2026,
+            "numero": "101"
+          }
+        },
+        {
+          "id": "N02",
+          "similaridade": 0.24421417713165283,
+          "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "tipo": "portaria",
+            "assunto": "pessoal",
+            "numero": "102",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N11",
+          "similaridade": 0.23204010725021362,
+          "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "ano": 2026,
+            "numero": "303",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N03",
+          "similaridade": 0.22632652521133423,
+          "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+          "metadados": {
+            "tipo": "portaria",
+            "numero": "103",
+            "assunto": "pessoal",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N09",
+          "similaridade": 0.19238245487213135,
+          "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+          "metadados": {
+            "assunto": "compras",
+            "numero": "301",
+            "ano": 2026,
+            "tipo": "instrucao_normativa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "texto": "Como recuperar arquivos perdidos numa pane?",
+      "esperado": "N06",
+      "posicao": 1,
+      "tempo_s": 0.47217505000025994,
+      "ranking": [
+        {
+          "id": "N06",
+          "similaridade": 0.3420427441596985,
+          "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+          "metadados": {
+            "assunto": "tecnologia",
+            "numero": "202",
+            "tipo": "resolucao",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N08",
+          "similaridade": 0.33316004276275635,
+          "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+          "metadados": {
+            "numero": "204",
+            "assunto": "tecnologia",
+            "ano": 2026,
+            "tipo": "resolucao"
+          }
+        },
+        {
+          "id": "N07",
+          "similaridade": 0.2737327814102173,
+          "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "resolucao",
+            "assunto": "tecnologia",
+            "numero": "203"
+          }
+        },
+        {
+          "id": "N12",
+          "similaridade": 0.24672412872314453,
+          "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+          "metadados": {
+            "numero": "401",
+            "assunto": "transparencia",
+            "ano": 2026,
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N02",
+          "similaridade": 0.23512643575668335,
+          "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "numero": "102",
+            "ano": 2026,
+            "tipo": "portaria",
+            "assunto": "pessoal"
+          }
+        },
+        {
+          "id": "N01",
+          "similaridade": 0.22702902555465698,
+          "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "portaria",
+            "numero": "101",
+            "assunto": "pessoal"
+          }
+        },
+        {
+          "id": "N03",
+          "similaridade": 0.21951258182525635,
+          "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+          "metadados": {
+            "numero": "103",
+            "tipo": "portaria",
+            "assunto": "pessoal",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N09",
+          "similaridade": 0.21632349491119385,
+          "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "numero": "301",
+            "assunto": "compras",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N05",
+          "similaridade": 0.210135817527771,
+          "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "resolucao",
+            "numero": "201",
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N04",
+          "similaridade": 0.18539762496948242,
+          "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+          "metadados": {
+            "numero": "104",
+            "tipo": "portaria",
+            "assunto": "pessoal",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N10",
+          "similaridade": 0.16475284099578857,
+          "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "302",
+            "assunto": "compras",
+            "tipo": "instrucao_normativa"
+          }
+        },
+        {
+          "id": "N11",
+          "similaridade": 0.15918290615081787,
+          "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "instrucao_normativa",
+            "assunto": "compras",
+            "numero": "303"
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "texto": "Quanto custa comprar suprimentos? Preciso estimar antecipadamente?",
+      "esperado": "N09",
+      "posicao": 1,
+      "tempo_s": 0.5425574009996126,
+      "ranking": [
+        {
+          "id": "N09",
+          "similaridade": 0.5344679355621338,
+          "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "301",
+            "tipo": "instrucao_normativa",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N10",
+          "similaridade": 0.4078941345214844,
+          "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+          "metadados": {
+            "tipo": "instrucao_normativa",
+            "numero": "302",
+            "ano": 2026,
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N11",
+          "similaridade": 0.30420804023742676,
+          "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+          "metadados": {
+            "ano": 2026,
+            "assunto": "compras",
+            "tipo": "instrucao_normativa",
+            "numero": "303"
+          }
+        },
+        {
+          "id": "N06",
+          "similaridade": 0.25664305686950684,
+          "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+          "metadados": {
+            "assunto": "tecnologia",
+            "tipo": "resolucao",
+            "numero": "202",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N12",
+          "similaridade": 0.23591625690460205,
+          "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+          "metadados": {
+            "numero": "401",
+            "assunto": "transparencia",
+            "ano": 2026,
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N08",
+          "similaridade": 0.2333141565322876,
+          "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+          "metadados": {
+            "tipo": "resolucao",
+            "numero": "204",
+            "ano": 2026,
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N03",
+          "similaridade": 0.22493141889572144,
+          "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+          "metadados": {
+            "tipo": "portaria",
+            "ano": 2026,
+            "assunto": "pessoal",
+            "numero": "103"
+          }
+        },
+        {
+          "id": "N02",
+          "similaridade": 0.22214460372924805,
+          "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "assunto": "pessoal",
+            "ano": 2026,
+            "numero": "102",
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N04",
+          "similaridade": 0.21594148874282837,
+          "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+          "metadados": {
+            "numero": "104",
+            "assunto": "pessoal",
+            "tipo": "portaria",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N07",
+          "similaridade": 0.21446633338928223,
+          "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "resolucao",
+            "numero": "203",
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N01",
+          "similaridade": 0.2120112180709839,
+          "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "assunto": "pessoal",
+            "numero": "101",
+            "ano": 2026,
+            "tipo": "portaria"
+          }
+        },
+        {
+          "id": "N05",
+          "similaridade": 0.1605265736579895,
+          "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+          "metadados": {
+            "numero": "201",
+            "tipo": "resolucao",
+            "assunto": "tecnologia",
+            "ano": 2026
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "texto": "Posso prolongar fornecimento vigente?",
+      "esperado": "N11",
+      "posicao": 1,
+      "tempo_s": 0.6237596529999792,
+      "ranking": [
+        {
+          "id": "N11",
+          "similaridade": 0.5665658116340637,
+          "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "303",
+            "assunto": "compras",
+            "tipo": "instrucao_normativa"
+          }
+        },
+        {
+          "id": "N03",
+          "similaridade": 0.38621437549591064,
+          "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "portaria",
+            "numero": "103",
+            "assunto": "pessoal"
+          }
+        },
+        {
+          "id": "N10",
+          "similaridade": 0.37671828269958496,
+          "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+          "metadados": {
+            "ano": 2026,
+            "tipo": "instrucao_normativa",
+            "numero": "302",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N01",
+          "similaridade": 0.3724020719528198,
+          "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "tipo": "portaria",
+            "numero": "101",
+            "ano": 2026,
+            "assunto": "pessoal"
+          }
+        },
+        {
+          "id": "N02",
+          "similaridade": 0.36519742012023926,
+          "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+          "metadados": {
+            "numero": "102",
+            "assunto": "pessoal",
+            "tipo": "portaria",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N07",
+          "similaridade": 0.3507513999938965,
+          "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "203",
+            "tipo": "resolucao",
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N09",
+          "similaridade": 0.33975887298583984,
+          "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+          "metadados": {
+            "numero": "301",
+            "ano": 2026,
+            "tipo": "instrucao_normativa",
+            "assunto": "compras"
+          }
+        },
+        {
+          "id": "N04",
+          "similaridade": 0.32617419958114624,
+          "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+          "metadados": {
+            "tipo": "portaria",
+            "assunto": "pessoal",
+            "numero": "104",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N06",
+          "similaridade": 0.3074777126312256,
+          "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+          "metadados": {
+            "numero": "202",
+            "tipo": "resolucao",
+            "assunto": "tecnologia",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N08",
+          "similaridade": 0.3041003346443176,
+          "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+          "metadados": {
+            "ano": 2026,
+            "numero": "204",
+            "tipo": "resolucao",
+            "assunto": "tecnologia"
+          }
+        },
+        {
+          "id": "N12",
+          "similaridade": 0.3016586899757385,
+          "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+          "metadados": {
+            "assunto": "transparencia",
+            "numero": "401",
+            "tipo": "portaria",
+            "ano": 2026
+          }
+        },
+        {
+          "id": "N05",
+          "similaridade": 0.24331766366958618,
+          "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+          "metadados": {
+            "numero": "201",
+            "ano": 2026,
+            "tipo": "resolucao",
+            "assunto": "tecnologia"
+          }
+        }
+      ]
+    }
+  ],
+  "consulta_numero": {
+    "id": "Q09",
+    "texto": "Resolução 204/2026",
+    "esperado": "N08",
+    "posicao": 3,
+    "tempo_s": 0.4215682039994135,
+    "ranking": [
+      {
+        "id": "N07",
+        "similaridade": 0.5573952198028564,
+        "texto": "Resolução nº 203/2026. Qualquer incidente envolvendo exposição indevida de informação deverá ser comunicado imediatamente à equipe de resposta, que registrará sua extensão e adotará medidas de contenção.",
+        "metadados": {
+          "tipo": "resolucao",
+          "ano": 2026,
+          "assunto": "tecnologia",
+          "numero": "203"
+        }
+      },
+      {
+        "id": "N05",
+        "similaridade": 0.5254887938499451,
+        "texto": "Resolução nº 201/2026. A autenticação nos sistemas corporativos exige senha individual e segundo fator de verificação; o compartilhamento das credenciais entre usuários constitui infração às regras de segurança.",
+        "metadados": {
+          "assunto": "tecnologia",
+          "ano": 2026,
+          "numero": "201",
+          "tipo": "resolucao"
+        }
+      },
+      {
+        "id": "N08",
+        "similaridade": 0.5167044997215271,
+        "texto": "Resolução nº 204/2026. Equipamentos portáteis institucionais deverão utilizar criptografia integral de disco e bloqueio automático após cinco minutos de inatividade, cabendo ao responsável comunicar extravio ou furto.",
+        "metadados": {
+          "ano": 2026,
+          "tipo": "resolucao",
+          "assunto": "tecnologia",
+          "numero": "204"
+        }
+      },
+      {
+        "id": "N06",
+        "similaridade": 0.5037754774093628,
+        "texto": "Resolução nº 202/2026. As cópias de segurança dos bancos de dados serão produzidas diariamente e mantidas em instalação distinta, com ensaios mensais de restauração e registro dos resultados pela equipe técnica.",
+        "metadados": {
+          "tipo": "resolucao",
+          "ano": 2026,
+          "numero": "202",
+          "assunto": "tecnologia"
+        }
+      },
+      {
+        "id": "N10",
+        "similaridade": 0.4904979467391968,
+        "texto": "Instrução Normativa nº 302/2026. O recebimento definitivo de materiais depende da conferência de quantidade, especificação e integridade pelo fiscal designado, que registrará divergências antes da autorização do pagamento.",
+        "metadados": {
+          "ano": 2026,
+          "tipo": "instrucao_normativa",
+          "numero": "302",
+          "assunto": "compras"
+        }
+      },
+      {
+        "id": "N12",
+        "similaridade": 0.4800105690956116,
+        "texto": "Portaria nº 401/2026. Os pedidos de acesso à informação recebidos pelo canal institucional serão encaminhados à unidade competente, que fornecerá resposta fundamentada, resguardando dados pessoais e documentos classificados.",
+        "metadados": {
+          "numero": "401",
+          "assunto": "transparencia",
+          "ano": 2026,
+          "tipo": "portaria"
+        }
+      },
+      {
+        "id": "N11",
+        "similaridade": 0.4608306884765625,
+        "texto": "Instrução Normativa nº 303/2026. A prorrogação contratual deverá ser solicitada pela unidade gestora antes do encerramento da vigência, acompanhada da avaliação do desempenho da contratada e da demonstração de vantagem administrativa.",
+        "metadados": {
+          "assunto": "compras",
+          "numero": "303",
+          "tipo": "instrucao_normativa",
+          "ano": 2026
+        }
+      },
+      {
+        "id": "N09",
+        "similaridade": 0.45901167392730713,
+        "texto": "Instrução Normativa nº 301/2026. A pesquisa de preços antecederá toda aquisição de bens e deverá reunir referências independentes, memória de cálculo e justificativa dos valores descartados, com documentação anexada ao processo.",
+        "metadados": {
+          "assunto": "compras",
+          "numero": "301",
+          "tipo": "instrucao_normativa",
+          "ano": 2026
+        }
+      },
+      {
+        "id": "N04",
+        "similaridade": 0.4557837247848511,
+        "texto": "Portaria nº 104/2026. A concessão de diárias fica condicionada ao deslocamento temporário do servidor para município diverso da sede, em missão institucional, com apresentação posterior dos comprovantes da viagem.",
+        "metadados": {
+          "numero": "104",
+          "ano": 2026,
+          "assunto": "pessoal",
+          "tipo": "portaria"
+        }
+      },
+      {
+        "id": "N03",
+        "similaridade": 0.4532212018966675,
+        "texto": "Portaria nº 103/2026. As férias anuais poderão ser parceladas em três períodos, mediante requerimento do servidor e aprovação da unidade responsável, preservada a continuidade das atividades administrativas.",
+        "metadados": {
+          "ano": 2026,
+          "assunto": "pessoal",
+          "tipo": "portaria",
+          "numero": "103"
+        }
+      },
+      {
+        "id": "N02",
+        "similaridade": 0.4379168748855591,
+        "texto": "Portaria nº 102/2026. O regime parcial de teletrabalho permite executar atividades fora das dependências institucionais durante até dois dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+        "metadados": {
+          "numero": "102",
+          "ano": 2026,
+          "assunto": "pessoal",
+          "tipo": "portaria"
+        }
+      },
+      {
+        "id": "N01",
+        "similaridade": 0.4355834722518921,
+        "texto": "Portaria nº 101/2026. O regime integral de teletrabalho permite executar atividades fora das dependências institucionais durante até cinco dias semanais, mediante autorização da chefia e cumprimento das metas pactuadas.",
+        "metadados": {
+          "ano": 2026,
+          "assunto": "pessoal",
+          "numero": "101",
+          "tipo": "portaria"
+        }
+      }
+    ],
+    "ids_filtro": [
+      "N08"
+    ],
+    "tempo_filtro_s": 0.0005230549995758338
+  },
+  "dados_sha256": "645cab3473537fee7e0b4cf21a735a21bae3439ae66254b7989ec49319751a5a"
+}

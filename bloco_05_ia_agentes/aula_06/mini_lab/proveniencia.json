@@ -1,0 +1,69 @@
+{
+  "origem": "material/Aula06-20261116T175609Z-1-001/Aula06/exemplos",
+  "autores_material": "Prof. Dr. Benevid Felix da Silva; Prof. Dr. Robson Gomes de Melo",
+  "setor_adotado": "compras e gestão documental",
+  "dados_solucao": "fictícios, adaptados; não são registros reais anonimizados",
+  "manual_solucao": "fictício, sem homologação institucional",
+  "arquivos_originais": [
+    {
+      "arquivo": "app_revisor.py",
+      "sha256": "605f6e9a2cf3db61e0504fa3084d6e873afea24095a651bf2615da41fbc5f452",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "consultas.json",
+      "sha256": "476deb3122fdfe54b4be09f8b10e0623caad18334672905d68f4319ac36d953b",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "exemplo01.py",
+      "sha256": "493f89b3840975fc19af76b7920cba8affd3f0e2ea3d086987eda69995b17504",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "exemplo02.py",
+      "sha256": "db29d56ce3926454db85484dd1b3fa54f8b4daf89812aa7586f3d8f7067f1029",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "exemplo03.py",
+      "sha256": "98f6b79a17f9bd0c339372ce114bfb648f232550a5c46c3203f9175ac180d048",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "exemplo04.py",
+      "sha256": "d564e26e850992b75c377ca3a7f6acb29e0d3f8e10ac782354f34b9fe1546896",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "exemplo05.py",
+      "sha256": "ee7f95bbb2e9036d2fabdef1ee8488fbd94ee9abeff764a3acc6c64e06dfa0b5",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "ferramentas_comuns.py",
+      "sha256": "b633f1d828ce6f19b97df27cdcfce11c5bb8299ea5593015da371bfeeb4a7b1a",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "minutas.json",
+      "sha256": "29c1d25fbf9c96bb2e6c24cb1bdf5a02ef2e722f81cb2b00914c084fa3d74f1a",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "resultado_frameworks.json",
+      "sha256": "cb50cefb929f3d5ed94639c1a03a89508866c389ff7472b516b51157f0cdfdbe",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "revisor.py",
+      "sha256": "fcd77a8d86bfd1d4625c2aea3fc07b6e308be86b53ef7be3f9f67192093177c1",
+      "copia_identica": true
+    },
+    {
+      "arquivo": "revisor_esqueleto.py",
+      "sha256": "c456c4521aee3fd8fed09d0c9d4683def4ced4dfb650720b1339dda908c2e9e4",
+      "copia_identica": true
+    }
+  ]
+}

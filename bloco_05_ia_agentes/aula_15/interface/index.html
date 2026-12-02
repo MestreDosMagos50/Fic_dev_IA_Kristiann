@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frequência regional · Aula 15</title><link rel="stylesheet" href="estilo.css"><script defer src="dados.js"></script><script defer src="painel.js"></script></head>
+<body><header><div class="topo"><a href="#fechamento" class="marca"><span class="icone" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Frequência regional</a><span class="curso">Bloco 05 <b>/</b> Aula 15</span></div></header>
+<main><div class="titulo"><div><p class="contexto">Gestão de pessoas <span>·</span> Mato Grosso</p><h1>Fechamento de setembro</h1></div><div class="competencia"><span>Competência</span><strong>Setembro de 2026</strong></div></div>
+<nav aria-label="Seções do painel"><a href="#fechamento">Fechamento</a><a href="#reprocessamento">Reprocessamento</a><a href="#fluxos">Fluxos no n8n</a></nav>
+<section id="fechamento" class="aba">
+<div class="selecao"><h2>Conferência do mês</h2><div class="alternar" role="group" aria-label="Etapa do fechamento"><button data-etapa="inicial" aria-pressed="true">Primeiro fechamento</button><button data-etapa="final" aria-pressed="false">Após a chegada</button></div></div>
+<div id="indicadores" class="indicadores" aria-live="polite"></div>
+<div class="colunas"><section class="cartao unidades"><div class="sectiontop"><h3>Unidades regionais</h3><span id="entregas"></span></div>
+<p class="ajuda">Selecione uma unidade para conferir a planilha e o lembrete.</p>
+<div class="overflow"><table><thead><tr><th>Unidade</th><th>Planilha</th><th class="num">Válidos</th><th class="num">Faltas¹</th></tr></thead><tbody id="unidades"></tbody></table></div>
+<p class="nota">¹ Faltas injustificadas. A partir de três no mês, o servidor é sinalizado à chefia.</p></section>
+<section class="cartao pend"><div class="sectiontop"><h3>Pendências</h3><span id="n-abertas"></span></div><ul id="pendencias"></ul></section></div>
+<section class="cartao resumo"><div><p class="contexto">Relatório mensal</p><h3>Resumo para a chefia</h3></div><div><p id="resumo"></p><a id="relatorio" href="../resultados/relatorio-inicial.md">Abrir relatório completo (.md)</a></div></section></section>
+<section id="reprocessamento" class="aba" hidden><div class="selecao"><h2>O que muda ao repetir o fechamento?</h2></div>
+<section class="cartao"><div class="sectiontop"><h3>Linhas no histórico</h3><span>6 execuções</span></div><div id="grafico" aria-hidden="true"></div>
+<p class="explicacao">Com <b>Insert</b>, a segunda execução copiou novamente os 24 servidores. Com <b>Upsert</b>, o n8n localizou cada linha pelo mês e pela matrícula. A planilha atrasada acrescentou seis servidores de Barra do Garças.</p></section>
+<section class="cartao espaco"><h3>Conferência por execução</h3><div class="overflow"><table><thead><tr><th>Execução</th><th>Operação</th><th class="num">Histórico</th><th class="num">Pendências</th><th class="num">Resolvidas</th><th class="num">Duração</th></tr></thead><tbody id="rodadas"></tbody></table></div><p class="nota">Após o segundo Insert, o histórico de teste foi esvaziado. Nas rodadas 4 a 6, a comparação de matrículas confirmou a preservação dos IDs anteriores. O resumo local consumiu zero tokens em todas as rodadas.</p></section></section>
+<section id="fluxos" class="aba" hidden><div class="selecao"><h2>Rotinas no n8n</h2></div><div class="fluxos" id="lista-fluxos"></div>
+<div class="colunas"><section class="cartao"><h3>Teste da agenda e do backup</h3><div id="agenda"></div></section>
+<section class="cartao como"><h3>Abrir o editor local</h3><p>Na pasta da Aula 15, inicie a instância com o comando abaixo e mantenha o terminal aberto.</p><code>./iniciar-n8n.sh</code><p>No primeiro acesso, crie a conta local. Os três fluxos e as Data tables ficam no projeto pessoal.</p></section></div></section>
+</main><dialog id="detalhe" aria-labelledby="det-titulo"><div class="modal-top"><p class="contexto">Detalhe da unidade</p><button id="fechar" aria-label="Fechar detalhes">Fechar</button></div><h2 id="det-titulo"></h2><div id="det-corpo"></div></dialog>
+<footer><span>Coordenadoria de Gestão de Pessoas</span><span>Dados fictícios da Aula 15 · Horário de Cuiabá</span></footer></body></html>

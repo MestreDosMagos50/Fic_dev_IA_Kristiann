@@ -1,0 +1,12 @@
+{
+  "origem": "Minutas redigidas localmente por Codex nesta tarefa, sem execução concluída da equipe OpenCode.",
+  "prazos": "Calculados pela ferramenta Python do projeto.",
+  "parecer_subagentes": "PENDENTE",
+  "arquivos": {
+    "mini_lab/minutas/PED-2026-0141.md": "2145baf187f72d5965bcb6ef325f4b936c407c43cea2924766d0cf859c777dad",
+    "mini_lab/minutas/PED-2026-0143.md": "f536485fe12a75bc450d82707f8215c8e4e179a9f4f85a2cdebd4c56c06c29a0",
+    "mini_lab/minutas/PED-2026-0142.md": "8ee8b1127b262ffbfebe9fd3a753a2bda342b41602183f98fe66faaf439a15f2",
+    "mini_lab/minutas/PED-2026-0144.md": "76ff98534b0f59ec7b5d759105cf2dbaea417dc3690dbea7aadf71cd19e09921",
+    "mini_lab/relatorios/quadro-semanal.md": "24c39f7ba7e3357894a47cebd8b5d6f465ae53443a5983f340041e2985571cfa"
+  }
+}

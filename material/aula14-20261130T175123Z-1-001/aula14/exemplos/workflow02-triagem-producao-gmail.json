@@ -1,0 +1,903 @@
+{
+  "name": "Aula 14 - Triagem da Ouvidoria (produção com Gmail)",
+  "nodes": [
+    {
+      "id": "19c78dca-c06b-44b2-ab26-97d9b07aeef6",
+      "name": "Novo e-mail na Ouvidoria",
+      "type": "n8n-nodes-base.gmailTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "simple": false,
+        "filters": {
+          "labelIds": [
+            "INBOX"
+          ],
+          "readStatus": "unread"
+        },
+        "options": {},
+        "maxResults": 10
+      }
+    },
+    {
+      "id": "3c88bc3c-cd38-4606-9013-d6537a985d92",
+      "name": "E-mail recebido",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "ef081c60-43d1-4dd5-9486-731784b2e413",
+              "name": "id",
+              "value": "={{ $json.id }}",
+              "type": "string"
+            },
+            {
+              "id": "4f7018fe-4bc5-45c9-9e78-71ce855cc3c5",
+              "name": "thread_id",
+              "value": "={{ $json.threadId }}",
+              "type": "string"
+            },
+            {
+              "id": "ff37525f-8f90-4bd3-9532-3489f6a87581",
+              "name": "nome",
+              "value": "={{ $json.from.value[0].name || $json.from.value[0].address }}",
+              "type": "string"
+            },
+            {
+              "id": "d593fc2e-eed3-438a-a024-d632da561cd0",
+              "name": "remetente",
+              "value": "={{ $json.from.value[0].address }}",
+              "type": "string"
+            },
+            {
+              "id": "3d02d4b8-be96-40fe-9d26-172c6d8384f5",
+              "name": "assunto",
+              "value": "={{ $json.subject }}",
+              "type": "string"
+            },
+            {
+              "id": "9b56e3a7-bfe5-46ec-a77c-f819d092f471",
+              "name": "corpo",
+              "value": "={{ ($json.text || '').slice(0, 4000) }}",
+              "type": "string"
+            },
+            {
+              "id": "119e72e6-8fd6-4d13-9c44-18c43968b747",
+              "name": "recebido_em",
+              "value": "={{ $json.date }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "a17e815d-07df-4192-b170-c1a18b9b19a4",
+      "name": "Classificar e-mail",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2.3,
+      "position": [
+        460,
+        0
+      ],
+      "parameters": {
+        "resource": "text",
+        "operation": "response",
+        "modelId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "gpt-5.6-luna"
+        },
+        "responses": {
+          "values": [
+            {
+              "type": "text",
+              "role": "system",
+              "content": "Você faz a triagem dos e-mails recebidos pela Ouvidoria da Secretaria de Estado de Saúde de Mato Grosso (SES-MT). Para o e-mail recebido, preencha os campos do formato pedido:\n\n- tipo: o tipo da manifestação, conforme a Lei nº 13.460/2017: RECLAMACAO, DENUNCIA, SOLICITACAO, SUGESTAO ou ELOGIO. Use OUTRO quando a mensagem não for uma manifestação, como propaganda ou comunicado.\n- prioridade: URGENTE quando houver risco atual à vida ou à saúde de pessoas, como espera por leito ou transferência, falta de medicamento de uso contínuo, surto ou contaminação; NORMAL para as demais manifestações, que exigem resposta no prazo regular; INFORMATIVO para mensagens que não exigem providência, como elogios, agradecimentos, comunicados e propaganda.\n- unidade: a área que deve tratar o assunto: REGULACAO, ASSISTENCIA_FARMACEUTICA, VIGILANCIA_SANITARIA, ATENCAO_HOSPITALAR, GESTAO_DE_PESSOAS ou OUVIDORIA.\n- resumo: uma frase que descreva o pedido, sem nomes, CPF, telefone ou endereço.\n- dado_sensivel: true se o e-mail contiver dado de saúde de pessoa identificável, como diagnóstico, doença, tratamento ou exame; false nos demais casos.\n- justificativa: uma frase que explique a prioridade atribuída.\n\nNão acrescente fatos que o e-mail não contém."
+            },
+            {
+              "type": "text",
+              "role": "user",
+              "content": "=Remetente: {{ $json.nome }} <{{ $json.remetente }}>\nAssunto: {{ $json.assunto }}\n\n{{ $json.corpo }}"
+            }
+          ]
+        },
+        "simplify": true,
+        "options": {
+          "store": false,
+          "reasoning": {
+            "reasoningOptions": {
+              "effort": "low",
+              "summary": "none"
+            }
+          },
+          "textFormat": {
+            "textOptions": {
+              "type": "json_schema",
+              "name": "triagem_ouvidoria",
+              "schema": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"tipo\": {\n      \"type\": \"string\",\n      \"enum\": [\n        \"RECLAMACAO\",\n        \"DENUNCIA\",\n        \"SOLICITACAO\",\n        \"SUGESTAO\",\n        \"ELOGIO\",\n        \"OUTRO\"\n      ]\n    },\n    \"prioridade\": {\n      \"type\": \"string\",\n      \"enum\": [\n        \"URGENTE\",\n        \"NORMAL\",\n        \"INFORMATIVO\"\n      ]\n    },\n    \"unidade\": {\n      \"type\": \"string\",\n      \"enum\": [\n        \"REGULACAO\",\n        \"ASSISTENCIA_FARMACEUTICA\",\n        \"VIGILANCIA_SANITARIA\",\n        \"ATENCAO_HOSPITALAR\",\n        \"GESTAO_DE_PESSOAS\",\n        \"OUVIDORIA\"\n      ]\n    },\n    \"resumo\": {\n      \"type\": \"string\"\n    },\n    \"dado_sensivel\": {\n      \"type\": \"boolean\"\n    },\n    \"justificativa\": {\n      \"type\": \"string\"\n    }\n  },\n  \"required\": [\n    \"tipo\",\n    \"prioridade\",\n    \"unidade\",\n    \"resumo\",\n    \"dado_sensivel\",\n    \"justificativa\"\n  ],\n  \"additionalProperties\": false\n}",
+              "strict": true
+            }
+          }
+        }
+      },
+      "credentials": {
+        "openAiApi": {
+          "name": "OpenAI (curso)"
+        }
+      }
+    },
+    {
+      "id": "eec59146-8316-48f9-b081-4a14195e4c61",
+      "name": "Reunir classificação",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        720,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "744b59e5-6af6-4fac-bce5-b2960b6cb0c6",
+              "name": "mensagem_id",
+              "value": "={{ $('E-mail recebido').item.json.id }}",
+              "type": "string"
+            },
+            {
+              "id": "923951ee-e0d8-4a2d-9e64-c35622c3113a",
+              "name": "thread_id",
+              "value": "={{ $('E-mail recebido').item.json.thread_id }}",
+              "type": "string"
+            },
+            {
+              "id": "98498398-b996-4339-be2e-cd83f5d4e88a",
+              "name": "remetente",
+              "value": "={{ $('E-mail recebido').item.json.remetente }}",
+              "type": "string"
+            },
+            {
+              "id": "1fbf3a73-c11c-4447-bda5-5ceb9555697d",
+              "name": "assunto",
+              "value": "={{ $('E-mail recebido').item.json.assunto }}",
+              "type": "string"
+            },
+            {
+              "id": "054a8e91-caf1-4b74-9a22-5ae00860a6ea",
+              "name": "recebido_em",
+              "value": "={{ $('E-mail recebido').item.json.recebido_em }}",
+              "type": "string"
+            },
+            {
+              "id": "46e33145-b2c9-4eaa-8acb-a0e24205eb34",
+              "name": "protocolo",
+              "value": "=OUV-{{ DateTime.fromISO($('E-mail recebido').item.json.recebido_em).toFormat('yyyyMMdd') }}-{{ $('E-mail recebido').item.json.id.replace(/[^a-zA-Z0-9]/g, '').slice(-6).toUpperCase() }}",
+              "type": "string"
+            },
+            {
+              "id": "ea20bdea-41c8-4887-aa48-0f3fbd28de96",
+              "name": "tipo",
+              "value": "={{ $json.output[0].content[0].text.tipo }}",
+              "type": "string"
+            },
+            {
+              "id": "c3acd8ab-cdc3-4c32-bf8b-b6d14f1f5052",
+              "name": "prioridade",
+              "value": "={{ $json.output[0].content[0].text.prioridade }}",
+              "type": "string"
+            },
+            {
+              "id": "ece575cb-929d-4407-a6f1-7bbedcaf6f4f",
+              "name": "unidade",
+              "value": "={{ $json.output[0].content[0].text.unidade }}",
+              "type": "string"
+            },
+            {
+              "id": "8614c5e1-152b-4dde-9dad-04643f375eb7",
+              "name": "resumo",
+              "value": "={{ $json.output[0].content[0].text.resumo }}",
+              "type": "string"
+            },
+            {
+              "id": "a3f8c3ff-7c0f-4adb-a838-f87470789c91",
+              "name": "dado_sensivel",
+              "value": "={{ $json.output[0].content[0].text.dado_sensivel }}",
+              "type": "boolean"
+            },
+            {
+              "id": "0dc5029e-9930-498c-b22c-1d24a515fbd0",
+              "name": "justificativa",
+              "value": "={{ $json.output[0].content[0].text.justificativa }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "63115fbc-e13e-4260-8970-f380da296075",
+      "name": "Rotear por prioridade",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        980,
+        0
+      ],
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "26066e89-4eea-48c5-a443-b624c55c71a0",
+                    "leftValue": "={{ $json.prioridade }}",
+                    "rightValue": "URGENTE",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "URGENTE"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "8220f7e3-6374-42f5-bd31-f9ffccc600b7",
+                    "leftValue": "={{ $json.prioridade }}",
+                    "rightValue": "NORMAL",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "NORMAL"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "e9254c39-50ca-476f-9e75-fc24daf446c9",
+                    "leftValue": "={{ $json.prioridade }}",
+                    "rightValue": "INFORMATIVO",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "INFORMATIVO"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra",
+          "renameFallbackOutput": "Revisão manual"
+        }
+      }
+    },
+    {
+      "id": "cab8d9cd-3378-4ab2-91f4-877a054b49d6",
+      "name": "Resposta urgente",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1260,
+        -300
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "7c590d5c-2557-4cb0-8d51-42000bc1f24d",
+              "name": "resposta_padrao",
+              "value": "=Prezado(a) {{ $('E-mail recebido').item.json.nome }},\n\nA Ouvidoria da SES-MT recebeu sua mensagem e a registrou sob o protocolo {{ $json.protocolo }}. Pela natureza do relato, a manifestação foi encaminhada com prioridade à área responsável, que fará contato pelo meio informado. Em situação de risco imediato, procure a unidade de saúde mais próxima ou ligue 192 (SAMU).\n\nAtenciosamente,\nOuvidoria Setorial da SES-MT",
+              "type": "string"
+            },
+            {
+              "id": "d4c0938c-a876-4f27-ba36-f73fc8ee4469",
+              "name": "prazo_resposta",
+              "value": "1 dia útil",
+              "type": "string"
+            },
+            {
+              "id": "c9171cc2-1975-4dff-b208-0be7cce139ee",
+              "name": "rotulo_gmail",
+              "value": "Label_ID_URGENTE",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "35a3e57b-8e16-44ef-b0f2-4aae70721e0c",
+      "name": "Resposta normal",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1260,
+        -100
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "b282aac8-c437-46cf-ba63-ab33d31208b6",
+              "name": "resposta_padrao",
+              "value": "=Prezado(a) {{ $('E-mail recebido').item.json.nome }},\n\nA Ouvidoria da SES-MT recebeu sua manifestação e a registrou sob o protocolo {{ $json.protocolo }}. Ela foi encaminhada à área responsável, e a resposta conclusiva será enviada no prazo de até 30 dias, prorrogável uma vez por igual período, conforme a Lei nº 13.460/2017.\n\nAtenciosamente,\nOuvidoria Setorial da SES-MT",
+              "type": "string"
+            },
+            {
+              "id": "786faffe-1952-4230-b5e6-864d47f922cf",
+              "name": "prazo_resposta",
+              "value": "30 dias",
+              "type": "string"
+            },
+            {
+              "id": "e7d04503-c7b1-414f-a589-0748447795fb",
+              "name": "rotulo_gmail",
+              "value": "Label_ID_NORMAL",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "80c711f8-f655-404b-809f-1472f25f7631",
+      "name": "Resposta informativa",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1260,
+        100
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "6ddddcbf-d9c4-43c1-8da0-16f7e4c9ce96",
+              "name": "resposta_padrao",
+              "value": "=Prezado(a) {{ $('E-mail recebido').item.json.nome }},\n\nA Ouvidoria da SES-MT agradece o contato e registrou sua mensagem sob o protocolo {{ $json.protocolo }}. Quando se tratar de elogio, ele será repassado à equipe mencionada.\n\nAtenciosamente,\nOuvidoria Setorial da SES-MT",
+              "type": "string"
+            },
+            {
+              "id": "b6726ea7-7efb-4b8f-95ef-15269dc02c20",
+              "name": "prazo_resposta",
+              "value": "sem prazo",
+              "type": "string"
+            },
+            {
+              "id": "a5827a79-8e64-462f-90b9-925eb936e7e8",
+              "name": "rotulo_gmail",
+              "value": "Label_ID_INFORMATIVO",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "53fe2233-9145-4585-97ac-0b14fdd2ba43",
+      "name": "Revisão manual",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1260,
+        300
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "cf401a06-496e-42e7-9bc3-1adb3746068d",
+              "name": "resposta_padrao",
+              "value": "",
+              "type": "string"
+            },
+            {
+              "id": "ddffed22-b7f4-42d2-901b-18309fac7378",
+              "name": "prazo_resposta",
+              "value": "a definir",
+              "type": "string"
+            },
+            {
+              "id": "21ad5204-0bdf-48d4-b358-8c46d0e52dda",
+              "name": "rotulo_gmail",
+              "value": "Label_ID_REVISAR",
+              "type": "string"
+            },
+            {
+              "id": "1c8c6622-3db9-45c4-b4e9-1b9f53915515",
+              "name": "prioridade",
+              "value": "REVISAR",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "5d4042cf-5d03-4fee-9c3c-e5ced0468a20",
+      "name": "Alerta de plantão",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1540,
+        -460
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "b86a7a38-da9c-499a-9b82-b3d7bb53958f",
+              "name": "alerta",
+              "value": "=Manifestação URGENTE registrada sob o protocolo {{ $json.protocolo }} e encaminhada à unidade {{ $json.unidade }}. Consulte o registro da triagem.",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "43dfceba-76d5-4c30-8062-0e52a3e0aab7",
+      "name": "Triagem concluída",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1360,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "82e3203c-59d4-460f-9f77-b1290ccb5c33",
+      "name": "Registrar na planilha",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1580,
+        0
+      ],
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "url",
+          "value": "https://docs.google.com/spreadsheets/d/ID_DA_PLANILHA/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Triagem"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "protocolo": "={{ $('Triagem concluída').item.json.protocolo }}",
+            "mensagem_id": "={{ $('Triagem concluída').item.json.mensagem_id }}",
+            "remetente": "={{ $('Triagem concluída').item.json.remetente }}",
+            "assunto": "={{ $('Triagem concluída').item.json.assunto }}",
+            "tipo": "={{ $('Triagem concluída').item.json.tipo }}",
+            "prioridade": "={{ $('Triagem concluída').item.json.prioridade }}",
+            "unidade": "={{ $('Triagem concluída').item.json.unidade }}",
+            "resumo": "={{ $('Triagem concluída').item.json.resumo }}",
+            "dado_sensivel": "={{ $('Triagem concluída').item.json.dado_sensivel }}",
+            "resposta_padrao": "={{ $('Triagem concluída').item.json.resposta_padrao }}",
+            "recebido_em": "={{ $('Triagem concluída').item.json.recebido_em }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "protocolo",
+              "displayName": "protocolo",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "mensagem_id",
+              "displayName": "mensagem_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "remetente",
+              "displayName": "remetente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "assunto",
+              "displayName": "assunto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "tipo",
+              "displayName": "tipo",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "prioridade",
+              "displayName": "prioridade",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "unidade",
+              "displayName": "unidade",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "resumo",
+              "displayName": "resumo",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "dado_sensivel",
+              "displayName": "dado_sensivel",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "resposta_padrao",
+              "displayName": "resposta_padrao",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "recebido_em",
+              "displayName": "recebido_em",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "68bbfaef-bda6-4209-9b79-b52b283c22cd",
+      "name": "Aplicar rótulo",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1800,
+        0
+      ],
+      "parameters": {
+        "operation": "addLabels",
+        "messageId": "={{ $('Triagem concluída').item.json.mensagem_id }}",
+        "labelIds": "={{ [$('Triagem concluída').item.json.rotulo_gmail] }}"
+      },
+      "webhookId": "bd411c0d-27d1-46b5-b534-2161ddbd0c9a"
+    },
+    {
+      "id": "b65ebf68-0664-4101-95fc-0441d69eab47",
+      "name": "Criar rascunho de resposta",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        2020,
+        0
+      ],
+      "parameters": {
+        "resource": "draft",
+        "operation": "create",
+        "subject": "=Re: {{ $('Triagem concluída').item.json.assunto }}",
+        "emailType": "text",
+        "message": "={{ $('Triagem concluída').item.json.resposta_padrao }}",
+        "options": {
+          "threadId": "={{ $('Triagem concluída').item.json.thread_id }}",
+          "sendTo": "={{ $('Triagem concluída').item.json.remetente }}"
+        }
+      },
+      "webhookId": "0290fcc2-f70c-4130-a304-c3d0d0afefd8"
+    },
+    {
+      "id": "29573969-d09e-49fd-9452-b83e6ca4fb22",
+      "name": "Avisar plantão",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1360,
+        -460
+      ],
+      "parameters": {
+        "sendTo": "plantao.ouvidoria@example.gov",
+        "subject": "=[URGENTE] Ouvidoria SES-MT - {{ $json.protocolo }}",
+        "emailType": "text",
+        "message": "={{ $json.alerta }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "webhookId": "f25738c2-4c2c-4939-9ee8-ab1f47702ee0"
+    }
+  ],
+  "connections": {
+    "E-mail recebido": {
+      "main": [
+        [
+          {
+            "node": "Classificar e-mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Classificar e-mail": {
+      "main": [
+        [
+          {
+            "node": "Reunir classificação",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reunir classificação": {
+      "main": [
+        [
+          {
+            "node": "Rotear por prioridade",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rotear por prioridade": {
+      "main": [
+        [
+          {
+            "node": "Resposta urgente",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Alerta de plantão",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Resposta normal",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Resposta informativa",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Revisão manual",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Resposta urgente": {
+      "main": [
+        [
+          {
+            "node": "Triagem concluída",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Resposta normal": {
+      "main": [
+        [
+          {
+            "node": "Triagem concluída",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Resposta informativa": {
+      "main": [
+        [
+          {
+            "node": "Triagem concluída",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Revisão manual": {
+      "main": [
+        [
+          {
+            "node": "Triagem concluída",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Novo e-mail na Ouvidoria": {
+      "main": [
+        [
+          {
+            "node": "E-mail recebido",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Alerta de plantão": {
+      "main": [
+        [
+          {
+            "node": "Avisar plantão",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Triagem concluída": {
+      "main": [
+        [
+          {
+            "node": "Registrar na planilha",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registrar na planilha": {
+      "main": [
+        [
+          {
+            "node": "Aplicar rótulo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aplicar rótulo": {
+      "main": [
+        [
+          {
+            "node": "Criar rascunho de resposta",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "errorWorkflow": "",
+    "timezone": "America/Cuiaba",
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

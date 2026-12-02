@@ -1,0 +1,18 @@
+{
+  "modo": "openai",
+  "modelo_solicitado": "gpt-5.6-luna",
+  "status": "concluido",
+  "versoes": {
+    "agno": "3.0.9",
+    "sqlalchemy": "2.0.52",
+    "openai": "3.49.0",
+    "httpx": "0.28.1",
+    "python-dotenv": "1.2.4"
+  },
+  "tarifas": {
+    "entrada_usd_milhao": 0.2,
+    "saida_usd_milhao": 1.2,
+    "origem": "material da aula; não é cotação atual"
+  },
+  "dados": "Personagens e documentos inteiramente fictícios."
+}

@@ -1,0 +1,6 @@
+codigo,unidade,responsavel,email,delimitador,codificacao
+cuiaba,Unidade Regional de Cuiabá,Marta Ferraz Lacerda,ur.cuiaba@exemplo.org,;,utf-8
+rondonopolis,Unidade Regional de Rondonópolis,Gilberto Nogueira Duarte,ur.rondonopolis@exemplo.org,",",utf-8
+sinop,Unidade Regional de Sinop,Helena Pacheco Rezende,ur.sinop@exemplo.org,,
+caceres,Unidade Regional de Cáceres,Otávio Siqueira Macedo,ur.caceres@exemplo.org,;,latin1
+barra_do_garcas,Unidade Regional de Barra do Garças,Lúcia Xavier Esteves,ur.barradogarcas@exemplo.org,;,utf-8

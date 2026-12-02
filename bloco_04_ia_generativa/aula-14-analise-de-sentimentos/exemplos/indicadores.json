@@ -1,0 +1,210 @@
+{
+  "ficha_tecnica": {
+    "n_total": 60,
+    "periodo": "2026-01-05 a 2026-06-05",
+    "origem": "corpus sintético do curso (manifestacoes_sinteticas.csv)",
+    "tipo_de_levantamento": "censo do período",
+    "modelo_classificador": [
+      "gpt-5.6-luna"
+    ],
+    "classificado_em": [
+      "2026-08-28T01:14:36+00:00"
+    ],
+    "casos_limitrofes": 10,
+    "percentual_limitrofes": 16.7,
+    "qualidade_do_classificador": {
+      "n_conferido": 60,
+      "acuracia_sentimento_percentual": 100.0,
+      "acuracia_tipo_percentual": 100.0,
+      "discordancias_de_sentimento": []
+    }
+  },
+  "por_sentimento": {
+    "negativo": {
+      "n": 24,
+      "percentual": 40.0
+    },
+    "positivo": {
+      "n": 16,
+      "percentual": 26.7
+    },
+    "neutro": {
+      "n": 13,
+      "percentual": 21.7
+    },
+    "misto": {
+      "n": 7,
+      "percentual": 11.7
+    }
+  },
+  "por_tipo": {
+    "reclamacao": {
+      "n": 27,
+      "percentual": 45.0
+    },
+    "elogio": {
+      "n": 16,
+      "percentual": 26.7
+    },
+    "duvida": {
+      "n": 7,
+      "percentual": 11.7
+    },
+    "sugestao": {
+      "n": 6,
+      "percentual": 10.0
+    },
+    "denuncia": {
+      "n": 4,
+      "percentual": 6.7
+    }
+  },
+  "por_tema": {
+    "informacao_e_transparencia": {
+      "n": 11,
+      "percentual": 18.3
+    },
+    "sistema_e_tecnologia": {
+      "n": 10,
+      "percentual": 16.7
+    },
+    "disponibilidade_de_servico": {
+      "n": 10,
+      "percentual": 16.7
+    },
+    "prazo_e_demora": {
+      "n": 9,
+      "percentual": 15.0
+    },
+    "atendimento": {
+      "n": 8,
+      "percentual": 13.3
+    },
+    "infraestrutura": {
+      "n": 8,
+      "percentual": 13.3
+    },
+    "conduta_de_servidor": {
+      "n": 2,
+      "percentual": 3.3
+    },
+    "outro": {
+      "n": 2,
+      "percentual": 3.3
+    }
+  },
+  "por_canal": {
+    "portal": {
+      "n": 29,
+      "percentual": 48.3
+    },
+    "telefone": {
+      "n": 8,
+      "percentual": 13.3
+    },
+    "presencial": {
+      "n": 8,
+      "percentual": 13.3
+    },
+    "email": {
+      "n": 8,
+      "percentual": 13.3
+    },
+    "aplicativo": {
+      "n": 7,
+      "percentual": 11.7
+    }
+  },
+  "por_urgencia": {
+    "baixa": {
+      "n": 49,
+      "percentual": 81.7
+    },
+    "media": {
+      "n": 7,
+      "percentual": 11.7
+    },
+    "alta": {
+      "n": 4,
+      "percentual": 6.7
+    }
+  },
+  "por_orgao": {
+    "Secretaria de Saúde": {
+      "n": 13,
+      "negativas": 8,
+      "percentual_negativas": 61.5
+    },
+    "Secretaria de Educação": {
+      "n": 9,
+      "negativas": 3,
+      "percentual_negativas": 33.3
+    },
+    "DETRAN": {
+      "n": 8,
+      "negativas": 3,
+      "percentual_negativas": 37.5
+    },
+    "Secretaria de Fazenda": {
+      "n": 8,
+      "negativas": 3,
+      "percentual_negativas": 37.5
+    },
+    "Secretaria de Infraestrutura": {
+      "n": 7,
+      "negativas": 3,
+      "percentual_negativas": 42.9
+    },
+    "SEMA": {
+      "n": 5,
+      "negativas": 1,
+      "percentual_negativas": 20.0
+    },
+    "Secretaria de Assistência Social": {
+      "n": 5,
+      "negativas": 1,
+      "percentual_negativas": 20.0
+    },
+    "Secretaria de Segurança": {
+      "n": 5,
+      "negativas": 2,
+      "percentual_negativas": 40.0
+    }
+  },
+  "serie_mensal": {
+    "2026-01": {
+      "n": 13,
+      "negativas": 6,
+      "percentual_negativas": 46.2
+    },
+    "2026-02": {
+      "n": 12,
+      "negativas": 4,
+      "percentual_negativas": 33.3
+    },
+    "2026-03": {
+      "n": 12,
+      "negativas": 5,
+      "percentual_negativas": 41.7
+    },
+    "2026-04": {
+      "n": 12,
+      "negativas": 5,
+      "percentual_negativas": 41.7
+    },
+    "2026-05": {
+      "n": 8,
+      "negativas": 2,
+      "percentual_negativas": 25.0
+    },
+    "2026-06": {
+      "n": 3,
+      "negativas": 2,
+      "percentual_negativas": 66.7
+    }
+  },
+  "requerem_resposta": {
+    "n": 31,
+    "percentual": 51.7
+  }
+}

@@ -1,0 +1,19 @@
+
+> build · gpt-5.6-luna
+
+# Todos
+[•] Criar o script de consolidação com leitura e normalização dos formatos
+[ ] Executar o comando de aceite para 2026-09
+[ ] Verificar arquivos gerados e fechamento da contagem
+
+$ ls
+AGENTS.md
+dados
+modelos
+opencode.json
+
+! permission requested: bash (mkdir scripts); auto-rejecting
+✗ mkdir scripts failed
+Error: The user rejected permission to use this specific tool call.
+
+Vou implementar o consolidado sem gerar ofícios, mantendo os arquivos de `dados/` intactos. O script tratará os três formatos observados, validará registros sem interromper o lote e produzirá os dois CSVs e o relatório Markdown exigidos.

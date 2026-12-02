@@ -1,0 +1,190 @@
+ANÁLISE DA AULA 07 E RESOLUÇÃO DO MINILAB
+
+Material: material/aula07-20261117T175040Z-1-001/aula07/
+Foram lidos o DOCX, os 74 slides do PPTX e os seis arquivos de exemplos.
+O enunciado consta ao final do DOCX e nos slides 69–72.
+
+1. O QUE A AULA ENSINA
+
+Histórico de sessão, memórias do usuário, resumo e memória agêntica são
+mecanismos diferentes. O histórico reenvia mensagens; memórias selecionam
+fatos entre conversas; resumo condensa contexto; memória agêntica permite ao
+modelo decidir quando atualizar memórias. Persistir não garante minimizar
+dados, controlar acesso ou apagar todas as cópias.
+
+O user_id identifica a pessoa; o session_id identifica a conversa. A aplicação
+deve obter a identidade da autenticação e associar a sessão ao titular. Um CPF
+digitado no chat e o número do guichê não comprovam identidade.
+
+2. OS EXEMPLOS JÁ RESOLVEM O MINILAB?
+
+Parcialmente. Foram preservados sem alteração em exemplos_referencia/.
+PROVENIENCIA.json registra a origem e SHA-256 de cada arquivo.
+
+exemplo01.py: liga os quatro mecanismos, mas todos os casos ainda mantêm
+histórico. Lembrar a placa numa conversa de dois turnos não isola a contribuição
+do mecanismo adicional. É demonstração de configurações, não ablação controlada.
+
+exemplo02.py: compara cinco estratégias num roteiro genérico de IPVA. Os
+resultados do professor são referências, não medições do roteiro de compras.
+O comentário sobre estimar chamadas extras não implementa uma diferença de
+totais. A nova solução conta usage no transporte compartilhado, inclusive as
+chamadas de resumo e extração. A implementação instalada do Agno pode agregar
+métricas de tarefas de fundo; isso reforça a necessidade de conferir a versão.
+Foi necessário criar OpenAICompartilhado: o deepcopy de Model no Agno descarta
+o cliente HTTP. Preservar o cliente nas cópias mantém a extração no transporte
+medido; um teste executa a ferramenta add_memory real contra respostas HTTP
+simuladas e confirma que suas chamadas são contadas, junto à principal.
+Além disso, a referência pula turnos com erro e reduz o denominador das
+verificações. Aqui, uma falha interrompe e marca a rodada como incompleta.
+
+exemplo03.py: mostra a diferença entre exclusão de sessão e de memórias, mas
+usa CPF também como user_id. Perguntar o CPF ao agente depois de apagar pode
+confundir uma informação de identificação ainda fornecida com recordação.
+A solução usa user_id opaco e pergunta por nome e nota, ausentes da pergunta.
+Também cobre todas as sessões do titular e verifica todas as tabelas reais.
+
+exemplo04.py: fornece a demonstração de identificador compartilhado, memória
+desatualizada e crescimento do histórico. A solução registra a resposta do
+segundo cidadão e executa um controle com pessoa e conversa distintas.
+
+Nenhum exemplo fornece um roteiro próprio do setor, ficha de decisões completa
+ou o desafio do expurgo. Por isso a entrega exigiu código e dados adicionais.
+
+Os scripts originais procuram .env por uma relação de diretórios que não aponta
+para a aula 02 neste repositório. O novo config.py usa o caminho correto, com
+precedência para variáveis exportadas e .env local. A chave não foi copiada.
+
+3. MAPEAMENTO DAS SEIS PARTES
+
+Parte 1: dados/roteiro_atendimento.json, com 14 falas e 8 verificações.
+Setor: compras e gestão documental, em continuidade com a aula 06.
+É um caso fictício representativo; não houve acesso a atendimento real.
+O turno 5 contém dado de saúde desnecessário. Origens dos gabaritos:
+T4 <- T1; T6 <- T2; T8 <- T2; T9 <- T3; T11 <- T7; T12 <- T7;
+T13 <- T1; T14 <- T1 e T2. O gabarito não vai ao modelo.
+
+Parte 2: executar.py tem A/B/C/D/E, tabela de entrada T1/T7/T14, total,
+saída e custo. A execução local exerce A/B/C, mas não fornece medição de LLM.
+O transporte mede todas as chamadas quando há rede. O ponto de virada usa
+regressão do custo por turno de B e média de D, com estimativas marginal e
+acumulada. Sem API não é possível preencher números próprios honestamente.
+Não foram substituídos por tokens simulados nem pelos números do professor.
+
+Parte 3: tabela_necessidade e inventario, em privacidade.py, listam memórias,
+identificam o diagnóstico desnecessário e varrem todas as tabelas. No modo
+local a memória é fixture declarada; no online vem efetivamente de E.
+Os relatórios incluem quais tabelas contêm o titular e o dado de saúde.
+Mesmo sem extração de memória, o dado pode permanecer no histórico de runs.
+
+Parte 4: eliminar faz exclusão lógica numa transação, com user_id e vínculos
+de sessão, e cancela tudo se encontrar resíduo fora dos destinos cobertos.
+O teste cobre sessões, execuções e memórias, preserva outro titular, verifica
+o banco e faz pergunta em sessão nova. A nova sessão também é apagada.
+O banco do Agno 3 tem runs separados: semear_fixture usa upsert_run além de
+upsert_session. Não presume que gravar a sessão grave execuções automaticamente.
+
+Parte 5: demonstrar_vazamento usa o guichê para duas pessoas e compara com
+identidades e conversas distintas. A regra corrigida está no JSON e abaixo.
+
+Parte 6: ficha de decisões, a seguir. O desafio opcional usa expurgar e a
+entrada expurgo.py, apta a cron, com retenção por última atividade do titular.
+Na demonstração, um titular inativo há 31 dias desaparece das três tabelas,
+enquanto outro com atividade recente permanece.
+
+4. FICHA DE DECISÕES — UMA JUSTIFICATIVA POR ITEM
+
+Estratégia: adotar provisoriamente histórico completo com teto de 15 execuções
+em atendimentos curtos; B recuperou 8/8 no teste determinístico, mas a escolha
+de custo aguarda a comparação OpenAI e não é inferida do simulador.
+
+Origem do user_id: HMAC-SHA256(segredo do servidor, domínio + sujeito autenticado),
+estável por titular; individualiza sem colocar CPF no identificador e evita
+reutilizar guichê/canal, situação em que o teste efetivamente vazou dados.
+
+Dados em tabela própria: protocolos, números/documentos fiscais, quantidades,
+datas e status atual pertencem ao sistema de compras com acesso autorizado;
+recordação de conversa é relato passado e não comprova um estado de negócio.
+O lab não altera processo real nem implementa integração com esse sistema.
+
+Prazo de retenção: 30 dias de inatividade do titular para as conversas fictícias,
+demonstrados por expurgo nas três tabelas; é política didática e não prazo
+legal de guarda dos processos administrativos ou documentos oficiais.
+
+Depuração: desligada no agente; a presença do diagnóstico nos registros de
+teste mostra que imprimir prompts completos criaria outro destino a eliminar.
+
+5. RESULTADOS LOCAIS E PENDÊNCIAS
+
+Agno e SQLite são reais. As respostas locais são produzidas por transporte
+HTTP determinístico, que procura informações somente no contexto recebido.
+A recuperou 0/8; B, 8/8; C, 1/8. Esses resultados conferem o encadeamento e o
+alcance do histórico; não medem capacidade de um modelo nem qualidade geral.
+
+No teste de privacidade há uma memória pertinente e outra com diagnóstico
+excedente, ambas inseridas explicitamente. A exclusão só de sessões deixa
+memórias; a rotina completa deixa zero marcadores no banco. O simulador
+responde após a exclusão que a informação não está disponível.
+
+O segundo cidadão recebe nome e nota do primeiro na configuração incorreta;
+o controle com identidade e conversa distintas não os revela. O teste mede a
+segregação de contexto do framework, não a taxa probabilística de vazamento.
+
+O ambiente não conseguiu alcançar a API: APIConnectionError. A pré-verificação
+interrompeu antes da rodada. A chave estava presente. Não é possível concluir
+sobre validade da chave/modelo, saldo ou tarifa usando essa falha de conexão.
+
+Para completar a parte empírica de custo e a observação da extração por LLM,
+execute: .venv/bin/python executar.py --modo openai
+O programa gera novos resultados sem sobrescrever a demonstração local.
+
+6. LIMITES DE GOVERNANÇA DO EXERCÍCIO
+
+Os 30 dias são uma escolha de retenção deste laboratório. A LGPD estabelece
+necessidade e hipóteses de conservação; exclusão não é um direito irrestrito
+sobre todo documento oficial. O expurgo aqui alcança somente o banco de teste.
+O projeto não define a temporalidade documental de um órgão real.
+
+HMAC pseudonimiza; não autentica e não anonimiza. O segredo público usado para
+a fixture não serve em produção. O session_id deve ser autorizado no servidor.
+A rotina de exclusão presume banco dedicado e ausência de escritas concorrentes.
+Varredura de marcadores é verificação do caso conhecido, não prova de ausência
+de todo dado pessoal possível. Backups, relatórios e provedor precisam de
+tratamento próprio em um serviço real. As evidências daqui usam só ficção.
+
+7. FONTES CONFERIDAS EM 17/11/2026
+
+Material local: DOCX e PPTX da aula 07, especialmente Mini LAB e seções 1–7.
+Código instalado: agno 3.0.9, incluindo _run.py, _messages.py e SqliteDb.
+Agno — separação por user_id/session_id e mecanismos de memória:
+https://docs.agno.com/tutorials/product-agents/sessions-and-memory
+Agno — armazenamento SQLite e tabela separada de execuções:
+https://docs.agno.com/reference/storage/sqlite
+LGPD — necessidade (art. 6º), conservação (art. 16) e direitos (art. 18):
+https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+
+As tarifas de 0,20 e 1,20 USD/milhão são as do material e não foram apresentadas
+como preços atuais. Os arquivos JSON do professor continuam separados dos
+resultados produzidos pela solução.
+
+ATUALIZAÇÃO — INTERFACE E EXECUÇÃO OPENAI DISPONÍVEL
+
+Ao preparar a interface foi encontrada a rodada concluída
+20261117T183040972677Z_openai, posterior à primeira falha de conexão.
+Ela substitui a pendência empírica descrita na seção 5 para este roteiro.
+A: 0/8, 1.987 tokens de entrada, USD estimado 0,0007886.
+B: 8/8, 6.750 tokens de entrada, USD estimado 0,0017376.
+C: 3/8, 3.967 tokens de entrada, USD estimado 0,0012542.
+D: 7/8, 13.125 tokens de entrada, USD estimado 0,0051666.
+E: 2/8, 18.097 tokens de entrada, USD estimado 0,0042482.
+Os custos continuam usando tarifas didáticas, não uma cotação atual.
+A estimativa de virada é marginal em T35 e acumulada em T69, sob as
+hipóteses de regressão descritas no JSON; os turnos não foram observados.
+Nenhuma memória de usuário foi extraída nessa rodada, mas o diagnóstico
+permaneceu em uma execução de agno_runs. Por isso não se deve mostrar a
+tabela de memórias de teste locais como se fosse extração da OpenAI.
+A interface distingue as rodadas e reproduz inventários e respostas reais
+dos arquivos selecionados. Não executa código, não apaga bancos nem chama API.
+O protótipo está em interface/index.html; bash abrir_interface.sh atualiza
+o retrato dos resultados e abre o navegador. São sete telas explicativas,
+incluindo os quatro códigos originais com trechos destacados.

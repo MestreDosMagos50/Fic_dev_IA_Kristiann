@@ -1,0 +1,21 @@
+== Bloco 1 — vocabulário da versão 0.x
+  langchain.agents.initialize_agent: AttributeError — module 'langchain.agents' has no attribute 'initialize_agent'
+  langchain.agents.AgentExecutor: AttributeError — module 'langchain.agents' has no attribute 'AgentExecutor'
+  langchain.agents.create_tool_calling_agent: AttributeError — module 'langchain.agents' has no attribute 'create_tool_calling_agent'
+  langchain.chains.LLMChain: ModuleNotFoundError — No module named 'langchain.chains'
+
+== Bloco 2 — o que de fato vai para a API
+  pedido no código : temperature=0.3, max_tokens=500
+  enviado à API    : {'model': 'gpt-5.6-luna', 'stream': False, 'max_completion_tokens': 500}
+  atributo temperature no objeto: None
+  >>> temperature foi DESCARTADO em silêncio; max_tokens foi traduzido para max_completion_tokens.
+
+(Blocos 3 e 4 exigem OPENAI_API_KEY no .env.)
+
+Pedido: temperature=0.2 em gpt-5.6-luna
+  m.temperature     = None
+  m._default_params = {'model': 'gpt-5.6-luna', 'stream': False}
+  chegou ao modelo? NÃO — descartado em silêncio
+
+Com a guarda de produção:
+  ConfiguracaoDescartada: Parâmetros pedidos e NÃO enviados a gpt-5.6-luna: {'temperature': 0.2}. Payload efetivo: {'model': 'gpt-5.6-luna', 'stream': False, 'max_completion_tokens': 500}

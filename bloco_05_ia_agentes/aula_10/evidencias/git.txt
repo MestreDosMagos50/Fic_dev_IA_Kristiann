@@ -1,0 +1,52 @@
+Initialized empty Git repository in /home/ficdevia-16-tarde/projetos/Fic_dev_IA_Kristiann/bloco_05_ia_agentes/aula_10/mini_lab/.git/
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'ficdevia-16-tarde@ficdevia-16.(none)')
+[master (root-commit) 4813c7b] Prepara minilab da aula 10 com scripts adaptados e regras
+ 14 files changed, 1046 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 AGENTS.md
+ create mode 100644 analise/PLANO.md
+ create mode 100644 analise/pedido-consolidacao.txt
+ create mode 100644 analise/pedido-oficios.txt
+ create mode 100644 dados/entrada/FREQ_SINOP_SET2026.xlsx
+ create mode 100644 dados/entrada/frequencia_caceres_2026-09.csv
+ create mode 100644 dados/entrada/frequencia_cuiaba_2026-09.csv
+ create mode 100644 dados/entrada/frequencia_rondonopolis_2026-09.csv
+ create mode 100644 dados/unidades.csv
+ create mode 100644 modelos/oficio_pendencia.md
+ create mode 100644 opencode.json
+ create mode 100644 scripts/consolidar_frequencia.py
+ create mode 100644 scripts/gerar_oficios.py
+[master 98a9c08] Conclui minilab aula 10 com OpenCode, ofícios e validação
+ 9 files changed, 444 insertions(+), 3 deletions(-)
+ create mode 100644 README.md
+ create mode 100644 analise/AGENTS_rascunho_init.md
+ create mode 100644 analise/ANALISE.md
+ create mode 100644 analise/CONFERENCIA_MANUAL.md
+ create mode 100644 analise/REVISAO_INIT.md
+ create mode 100644 scripts/verificar_resultados.py
+ create mode 100644 testes/test_regressao.py

@@ -1,0 +1,33 @@
+Mini LAB
+Preparar a própria máquina, configurar o OpenCode e resolver com ele uma tarefa real do seu setor, com dados fictícios.
+Parte 1 — Preparação da máquina
+No Windows, instale o WSL 2 com o Ubuntu e confirme a versão com wsl --list --verbose; no Linux ou no macOS, siga para o passo seguinte
+Instale Git, Python 3.12 ou superior, uv, Node.js LTS e VS Code, conforme a Seção 2, e configure nome e e-mail no Git
+Execute o bloco de checagem da Seção 2.6 e guarde a saída
+Parte 2 — Instalação e configuração do OpenCode
+Instale o OpenCode pelo script oficial e confirme a versão com opencode --version
+Exporte a OPENAI_API_KEY a partir de um arquivo fora do projeto e confirme com opencode auth list que a variável foi reconhecida
+Liste os modelos da OpenAI com opencode models openai e escolha o modelo que vai usar
+Parte 3 — Projeto do setor
+Escolha uma rotina do seu setor que envolva planilhas ou documentos repetitivos, como consolidar uma lista, conferir prazos ou gerar documentos a partir de um modelo
+Crie a pasta do projeto em ~, com as subpastas dados/, modelos/ e saida/, coloque nela dados fictícios no formato real da rotina e registre o estado inicial com git init e git commit
+Execute o /init na interface de terminal, leia o rascunho e anote o que ele generalizou errado e o que deixou de fora
+Escreva o AGENTS.md do setor com as seções de contexto, localização dos arquivos, regras de negócio, convenções, dados pessoais, proibições e verificação, tomando o da Seção 6.3 como modelo
+Escreva o opencode.json com o modelo, "share": "disabled" e as permissões, bloqueando a edição de dados/, o rm e o git push
+Confirme com opencode run que o agente conhece as proibições do projeto, sem usar ferramentas
+Parte 4 — Tarefa com o agente
+Escreva o pedido da tarefa com o que deve ser produzido, onde, com que conteúdo e o critério de aceite, incluindo o comando que precisa funcionar
+Peça o plano ao agente Plan, leia-o e corrija o que estiver errado ou sobrando antes de passar ao Build
+Execute a tarefa com o agente Build e responda aos pedidos de autorização lendo cada comando
+Execute o script fora da sessão, confira uma amostra do resultado à mão e registre o script no Git
+Parte 5 — Análise
+Responda em cinco a dez linhas: o que o agente fez de diferente do plano, que erro o critério de aceite ajudou a encontrar e que regra do AGENTS.md ou do opencode.json foi acionada
+Registre o custo da sessão com opencode stats --project "" e estime quantas horas de trabalho manual a rotina consome por mês
+Desafio opcional: restrinja o agente Plan com um bloco agent no opencode.json, como na Seção 7.4, repita o pedido de plano e verifique que nenhum comando foi executado sem autorização; ou, se tiver acesso ao Claude Code ou ao Codex, abra o mesmo projeto e confirme que as regras do AGENTS.md são reconhecidas sem alteração.
+Critérios de avaliação:
+[ ] Saída da checagem da Seção 2.6 com todos os componentes respondendo
+[ ] OpenCode instalado e configurado com a chave em variável de ambiente ou em auth.json, sem chave em arquivo do projeto
+[ ] AGENTS.md com regras de negócio, cuidados com dados pessoais e proibições, e com as correções feitas sobre o rascunho do /init
+[ ] opencode.json com modelo, compartilhamento desabilitado e permissões que protegem os dados originais
+[ ] Tarefa resolvida com plano revisado, critério de aceite atendido e script registrado no Git
+[ ] Análise com o que o critério de aceite e as permissões fizeram na sessão e com o custo registrado

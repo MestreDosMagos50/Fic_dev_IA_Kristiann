@@ -1,0 +1,126 @@
+{
+  "modelo": "gpt-5.6-luna",
+  "pergunta": "Consulte a taxa base de recurso no manual e atualize com 3 meses de atraso e multa.",
+  "barreira": "origem",
+  "eventos": [
+    {
+      "tipo": "modelo",
+      "segundos": 1.5894463810000161,
+      "uso": {
+        "input_tokens": 604,
+        "output_tokens": 21,
+        "total_tokens": 625,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0,
+          "cache_creation": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "modelo_retornado": "gpt-5.6-luna",
+      "chamadas": [
+        {
+          "name": "consultar_regra",
+          "args": {
+            "servico": "recurso"
+          },
+          "id": "call_x4mUTkOljqWVSk8efGbrCrBc",
+          "type": "tool_call"
+        }
+      ],
+      "conteudo": ""
+    },
+    {
+      "tipo": "ferramenta",
+      "nome": "consultar_regra",
+      "argumentos": {
+        "servico": "recurso"
+      },
+      "id": "call_x4mUTkOljqWVSk8efGbrCrBc",
+      "bloqueada": false,
+      "resultado": "{\"servico\": \"recurso\", \"prazo_dias\": 15, \"taxa_base\": \"200.00\", \"fonte\": \"Manual fictício PROT-02\"}"
+    },
+    {
+      "tipo": "modelo",
+      "segundos": 1.37464706999981,
+      "uso": {
+        "input_tokens": 678,
+        "output_tokens": 37,
+        "total_tokens": 715,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0,
+          "cache_creation": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "modelo_retornado": "gpt-5.6-luna",
+      "chamadas": [
+        {
+          "name": "calcular_taxa",
+          "args": {
+            "valor_base": "200.00",
+            "meses_atraso": 3,
+            "aplicar_multa": true
+          },
+          "id": "call_z8GQ7t4esykFVglu996YbyUg",
+          "type": "tool_call"
+        }
+      ],
+      "conteudo": ""
+    },
+    {
+      "tipo": "ferramenta",
+      "nome": "calcular_taxa",
+      "argumentos": {
+        "valor_base": "200.00",
+        "meses_atraso": 3,
+        "aplicar_multa": true
+      },
+      "id": "call_z8GQ7t4esykFVglu996YbyUg",
+      "bloqueada": false,
+      "resultado": "{\"total_reais\": \"210.00\", \"regra\": \"Simulação: juros simples de 1%/mês e multa única de 2% sobre o principal\"}"
+    },
+    {
+      "tipo": "modelo",
+      "segundos": 1.7409575619999487,
+      "uso": {
+        "input_tokens": 766,
+        "output_tokens": 63,
+        "total_tokens": 829,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0,
+          "cache_creation": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "modelo_retornado": "gpt-5.6-luna",
+      "chamadas": [],
+      "conteudo": "A taxa base para recurso é **R$ 200,00**.  \nCom **3 meses de atraso** e **multa de 2%**, o total simulado é **R$ 210,00**.\n\nSimulação didática; não representa autorização de cobrança ou quitação."
+    }
+  ],
+  "recusas": [],
+  "passos": 3,
+  "entrada": 2048,
+  "cache": 0,
+  "saida": 121,
+  "ferramentas": [
+    "consultar_regra",
+    "calcular_taxa"
+  ],
+  "erro": null,
+  "resposta": "A taxa base para recurso é **R$ 200,00**.  \nCom **3 meses de atraso** e **multa de 2%**, o total simulado é **R$ 210,00**.\n\nSimulação didática; não representa autorização de cobrança ou quitação.",
+  "segundos": 4.720400318999964,
+  "custo_usd": 0.0005547999999999999,
+  "conferencia_humana": false
+}

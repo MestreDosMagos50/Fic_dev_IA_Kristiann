@@ -1,0 +1,3 @@
+Destino: openai (gpt-4.1-mini)
+Campos corretos: 60/60 | entrada 6138 | saída 464 | latência média 1.08 s
+Linhas alteradas para trocar de provedor: 1 (a construção do modelo)

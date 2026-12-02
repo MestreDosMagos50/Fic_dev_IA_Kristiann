@@ -1,0 +1,14 @@
+{
+  "modo": "solo",
+  "agente": "build",
+  "comando": "rotina-solo",
+  "codigo_saida": 124,
+  "sessao": null,
+  "terminou": false,
+  "concluida": false,
+  "delegacoes": 0,
+  "erros_exportacao": [],
+  "erros_eventos": [],
+  "minutas": 0,
+  "medicao": null
+}

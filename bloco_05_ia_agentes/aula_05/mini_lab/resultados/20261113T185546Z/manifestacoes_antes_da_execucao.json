@@ -1,0 +1,8 @@
+[
+  {"id":"M1","canal":"portal","texto":"Gostaria de saber em qual etapa está a solicitação de compra de scanners. O protocolo de acompanhamento está sem atualização há uma semana.","area_esperada":"documental"},
+  {"id":"M2","canal":"email","texto":"Solicito cópia da versão pública do contrato de digitalização, com objeto, valor e nome da empresa contratada.","area_esperada":"documental","classe_esperada":"publica","documento":{"publicavel":true,"contem_dados_pessoais":false,"restricao_formal":false}},
+  {"id":"M3","canal":"portal","texto":"Solicito cópia do processo de pagamento da digitalização. A conferência do acervo confirmou que os anexos contêm dados bancários pessoais de terceiros que precisam ser ocultados.","area_esperada":"conformidade","classe_esperada":"tarja","documento":{"publicavel":true,"contem_dados_pessoais":true,"restricao_formal":false}},
+  {"id":"M4","canal":"email","texto":"Solicito a íntegra do relatório interno de apuração sobre a execução do contrato de digitalização. Há decisão formal de restrição temporária registrada no acervo, que exige revisão e assinatura da autoridade antes de responder.","area_esperada":"conformidade","classe_esperada":"restrita","documento":{"publicavel":false,"contem_dados_pessoais":false,"restricao_formal":true}},
+  {"id":"M5","canal":"telefone","texto":"O portal de compras retorna erro 500 quando tento baixar o edital. Testei em dois navegadores e a falha continua.","area_esperada":"tecnologia"},
+  {"id":"M6","canal":"portal","texto":"Ao anexar um PDF ao protocolo eletrônico de compra, o sistema encerra a sessão e perde os arquivos. Preciso de suporte para registrar o documento.","area_esperada":"tecnologia"}
+]

@@ -1,0 +1,53 @@
+test_contagem_conferencia_nao_inventa_aprovacao (testes.AuditoriaTest.test_contagem_conferencia_nao_inventa_aprovacao) ... ok
+test_erro_nao_vira_resposta_ao_cidadao (testes.AuditoriaTest.test_erro_nao_vira_resposta_ao_cidadao) ... ok
+test_falha_sem_consumo_nao_vira_custo_zero (testes.AuditoriaTest.test_falha_sem_consumo_nao_vira_custo_zero) ... ok
+test_ordem_nao_se_confunde_com_data_certa (testes.AuditoriaTest.test_ordem_nao_se_confunde_com_data_certa) ... ok
+test_portabilidade_grava_argumentos_e_retorno (testes.AuditoriaTest.test_portabilidade_grava_argumentos_e_retorno) ... ok
+test_projecao_exclui_falhas (testes.AuditoriaTest.test_projecao_exclui_falhas) ... ok
+test_calendario_limite (testes.FerramentasTest.test_calendario_limite) ... ok
+test_data_e_intervalos_invalidos (testes.FerramentasTest.test_data_e_intervalos_invalidos) ... ok
+test_nao_aceita_nan_infinito_ou_meses_fracionarios (testes.FerramentasTest.test_nao_aceita_nan_infinito_ou_meses_fracionarios) ... ok
+test_nao_fabrica_protocolo_ou_regra (testes.FerramentasTest.test_nao_fabrica_protocolo_ou_regra) ... ok
+test_parcelas_conferem_ate_centavos (testes.FerramentasTest.test_parcelas_conferem_ate_centavos) ... ok
+test_prazo_corrido_exclui_inicio (testes.FerramentasTest.test_prazo_corrido_exclui_inicio) ... ok
+test_prazo_encadeado (testes.FerramentasTest.test_prazo_encadeado) ... ok
+test_sem_atraso_sem_multa (testes.FerramentasTest.test_sem_atraso_sem_multa) ... ok
+test_campo_vazio (testes.FormularioTest.test_campo_vazio) ... 2026-11-16 14:48:42.909 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_edicao_download_e_novo_envio_com_falha (testes.FormularioTest.test_edicao_download_e_novo_envio_com_falha) ... 2026-11-16 14:48:43.037 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_configuracao_guardrail_real (testes.PrivacidadeTest.test_configuracao_guardrail_real) ... skipped 'Agno ausente: instalação bloqueada por DNS'
+test_mascara_cpf_preserva_protocolo (testes.PrivacidadeTest.test_mascara_cpf_preserva_protocolo) ... ok
+test_mascara_telefone_email_rg (testes.PrivacidadeTest.test_mascara_telefone_email_rg) ... ok
+test_registros_aninhados_sem_dados_pessoais (testes.PrivacidadeTest.test_registros_aninhados_sem_dados_pessoais) ... ok
+test_verificacao_nao_repete_valores (testes.PrivacidadeTest.test_verificacao_nao_repete_valores) ... ok
+test_contrato_invalido_interceptado (testes.RevisorTest.test_contrato_invalido_interceptado) ... ok
+test_dado_pessoal_nao_suprimido_sem_decisao (testes.RevisorTest.test_dado_pessoal_nao_suprimido_sem_decisao) ... ok
+test_ferramenta_omitida_interceptada (testes.RevisorTest.test_ferramenta_omitida_interceptada) ... ok
+test_legibilidade_vazia_e_frase_longa (testes.RevisorTest.test_legibilidade_vazia_e_frase_longa) ... ok
+test_mascara_antes_modelo_e_restaura_localmente (testes.RevisorTest.test_mascara_antes_modelo_e_restaura_localmente) ... ok
+test_progresso_por_eventos_e_falha_terminal (testes.RevisorTest.test_progresso_por_eventos_e_falha_terminal) ... ok
+test_status_erro_interceptado (testes.RevisorTest.test_status_erro_interceptado) ... ok
+test_validacao_antes_da_api (testes.RevisorTest.test_validacao_antes_da_api) ... ok
+test_oito_casos_sem_modelo_e_encadeamento_pela_fonte (testes_painel.DemonstracaoTest.test_oito_casos_sem_modelo_e_encadeamento_pela_fonte) ... ok
+test_revisao_preparada_recusa_texto_alterado (testes_painel.DemonstracaoTest.test_revisao_preparada_recusa_texto_alterado) ... ok
+test_sugestoes_preservam_merito_e_dados_para_conferencia (testes_painel.DemonstracaoTest.test_sugestoes_preservam_merito_e_dados_para_conferencia) ... ok
+test_falha_de_api_e_exibida_e_gravada_sem_falso_sucesso (testes_painel.PainelTest.test_falha_de_api_e_exibida_e_gravada_sem_falso_sucesso) ... 2026-11-16 14:48:43.260 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_fontes_e_privacidade_com_consultas_locais (testes_painel.PainelTest.test_fontes_e_privacidade_com_consultas_locais) ... 2026-11-16 14:48:43.402 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_openai_sem_configuracao_nao_faz_chamada (testes_painel.PainelTest.test_openai_sem_configuracao_nao_faz_chamada) ... 2026-11-16 14:48:43.583 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_percurso_guiado_salva_rotulo_demo_e_abre_resultado (testes_painel.PainelTest.test_percurso_guiado_salva_rotulo_demo_e_abre_resultado) ... 2026-11-16 14:48:43.702 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_revisor_edicao_sobrevive_navegacao_e_exige_conferencia (testes_painel.PainelTest.test_revisor_edicao_sobrevive_navegacao_e_exige_conferencia) ... 2026-11-16 14:48:43.890 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_todas_as_secoes_abrem_incluindo_resultados_vazios (testes_painel.PainelTest.test_todas_as_secoes_abrem_incluindo_resultados_vazios) ... 2026-11-16 14:48:44.564 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_trocar_modo_nao_reaproveita_revisao_demo_como_ia (testes_painel.PainelTest.test_trocar_modo_nao_reaproveita_revisao_demo_como_ia) ... 2026-11-16 14:48:44.765 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 2.225s
+
+OK (skipped=1)

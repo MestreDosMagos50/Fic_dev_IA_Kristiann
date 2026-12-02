@@ -1,0 +1,15 @@
+APRESENTAÇÃO DO MINI LAB AULA 03
+
+minilab_aula03.pptx — 14 slides editáveis, com notas do apresentador.
+minilab_aula03.pdf — 14 páginas para projetar e compartilhar.
+roteiro_apresentacao.txt — apoio à fala e demonstração ao vivo.
+dados_utilizados.json — cópia dos registros usados e hashes.
+gerar_slides.py — fonte, usa python-pptx e reportlab, sem API.
+
+Primeiro slide: intuito do minilab.
+Resultados: execução iniciada às 18:47 UTC em 11/11/2026.
+Nano: 9/12 respostas e 8/12 seleções corretas; luna e terra: 12/12 em ambas.
+As regras administrativas são fictícias.
+
+Abra o PDF para projetar ou o PPTX no PowerPoint/LibreOffice Impress.
+Ative o modo do apresentador para ler as notas do PPTX.

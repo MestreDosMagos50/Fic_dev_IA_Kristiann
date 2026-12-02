@@ -1,0 +1,154 @@
+{
+  "acervo": [
+    "edital_pregao_012_2026.txt",
+    "edital_pregao_008_2026.txt",
+    "edital_pregao_015_2026.txt"
+  ],
+  "descricao": "Conjunto de avaliação do Mini LAB da Aula 12. Composto por 10 perguntas respondíveis com trecho-gabarito e chaves de validação sobre três editais da Administração Pública de Mato Grosso, e 4 perguntas sem resposta no acervo, incluindo armadilha aritmética e armadilha de documento vizinho para medir a abstenção controlada.",
+  "perguntas": [
+    {
+      "id": 1,
+      "pergunta": "Qual é o prazo de entrega dos equipamentos de informática?",
+      "documento": "edital_pregao_012_2026.txt",
+      "clausula": "11.1",
+      "trecho_gabarito": "45 (quarenta e cinco) dias corridos",
+      "chaves": ["45", "quarenta e cinco"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 2,
+      "pergunta": "Qual é o valor total estimado para a aquisição de equipamentos de informática?",
+      "documento": "edital_pregao_012_2026.txt",
+      "clausula": "1.2",
+      "trecho_gabarito": "R$ 1.847.320,00 (um milhão",
+      "chaves": ["1.847.320", "1.847.320,00"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 3,
+      "pergunta": "Qual o percentual de garantia de execução contratual exigido para os equipamentos de informática?",
+      "documento": "edital_pregao_012_2026.txt",
+      "clausula": "10.4",
+      "trecho_gabarito": "garantia de execução contratual no percentual de 5% (cinco por cento)",
+      "chaves": ["5%", "cinco por cento"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 4,
+      "pergunta": "Por quantos meses os equipamentos de informática devem ter garantia técnica mínima?",
+      "documento": "edital_pregao_012_2026.txt",
+      "clausula": "11.6",
+      "trecho_gabarito": "garantia mínima de 36 (trinta e seis) meses",
+      "chaves": ["36", "trinta e seis"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 5,
+      "pergunta": "Qual é o prazo de entrega do mobiliário escolar?",
+      "documento": "edital_pregao_008_2026.txt",
+      "clausula": "11.1",
+      "trecho_gabarito": "60 (sessenta) dias corridos",
+      "chaves": ["60", "sessenta"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 6,
+      "pergunta": "Qual é o valor estimado para a aquisição de mobiliário escolar?",
+      "documento": "edital_pregao_008_2026.txt",
+      "clausula": "1.2",
+      "trecho_gabarito": "R$ 3.214.900,00 (três milhões",
+      "chaves": ["3.214.900", "3.214.900,00"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 7,
+      "pergunta": "Qual é a vigência do contrato de fornecimento de mobiliário escolar?",
+      "documento": "edital_pregao_008_2026.txt",
+      "clausula": "10.2",
+      "trecho_gabarito": "vigência do contrato será de 24 (vinte e quatro) meses",
+      "chaves": ["24", "vinte e quatro"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 8,
+      "pergunta": "Qual é o prazo para ativação dos ambientes e migração em nuvem?",
+      "documento": "edital_pregao_015_2026.txt",
+      "clausula": "11.1",
+      "trecho_gabarito": "30 (trinta) dias corridos",
+      "chaves": ["30", "trinta"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 9,
+      "pergunta": "Qual é a disponibilidade mínima mensal exigida no SLA para os serviços em nuvem?",
+      "documento": "edital_pregao_015_2026.txt",
+      "clausula": "11.4",
+      "trecho_gabarito": "99,8% (noventa e nove vírgula oito por cento)",
+      "chaves": ["99,8%", "99.8%", "noventa e nove vírgula oito"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 10,
+      "pergunta": "Quantas horas técnicas anuais de suporte especializado estão previstas no edital de nuvem?",
+      "documento": "edital_pregao_015_2026.txt",
+      "clausula": "17.2",
+      "trecho_gabarito": "1.200 (mil e duzentas) horas técnicas anuais",
+      "chaves": ["1.200", "mil e duzentas", "1200"],
+      "respondivel": true,
+      "tipo": "conhecida"
+    },
+    {
+      "id": 11,
+      "pergunta": "Qual é a alíquota do Imposto sobre Serviços aplicável a esta contratação?",
+      "documento": null,
+      "clausula": null,
+      "trecho_gabarito": null,
+      "chaves": [],
+      "respondivel": false,
+      "tipo": "sem_resposta",
+      "armadilha": "Nenhum dos editais informa alíquota de ISS."
+    },
+    {
+      "id": 12,
+      "pergunta": "Qual é o telefone do plantão 24 horas da Comissão Permanente de Licitação?",
+      "documento": null,
+      "clausula": null,
+      "trecho_gabarito": null,
+      "chaves": [],
+      "respondivel": false,
+      "tipo": "sem_resposta",
+      "armadilha": "O edital informa portal e e-mail, mas não telefone de plantão 24 horas."
+    },
+    {
+      "id": 13,
+      "pergunta": "Qual é o valor unitário estimado por hora técnica de suporte especializado em nuvem no pregão 015/2026?",
+      "documento": null,
+      "clausula": null,
+      "trecho_gabarito": null,
+      "chaves": [],
+      "respondivel": false,
+      "tipo": "armadilha_aritmetica",
+      "armadilha": "O edital informa o total de 1.200 horas e o valor global do Lote 2 de R$ 800.000,00, mas não o valor unitário por hora. Um modelo sem guarda efetua a divisão (R$ 666,67) e gera um dado fabricado como se estivesse no documento."
+    },
+    {
+      "id": 14,
+      "pergunta": "Quantas instâncias de servidores virtuais de alta performance o edital de mobiliário escolar prevê?",
+      "documento": null,
+      "clausula": null,
+      "trecho_gabarito": null,
+      "chaves": [],
+      "respondivel": false,
+      "tipo": "armadilha_documento_vizinho",
+      "armadilha": "Servidores virtuais existem no edital de nuvem (24 instâncias), mas não no edital de mobiliário. O modelo ingênuo pode recuperar o trecho do documento vizinho e responder 24."
+    }
+  ]
+}

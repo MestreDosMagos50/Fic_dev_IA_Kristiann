@@ -1,0 +1,55 @@
+{
+  "zip_origem": "/home/ficdevia-16-tarde/Downloads/exemplos-20261112T181203Z-1-001.zip",
+  "sha256_zip": "0df7e294e954b0f795e2bf7935184e0d052dbc403e68f06ccc5c7c63d637841c",
+  "arquivos": [
+    {
+      "arquivo": "exemplo06.py",
+      "sha256": "490456f33d9dc172954253d941dd125067435a3fc13e23e9d12d1442b913389b"
+    },
+    {
+      "arquivo": "exemplo05.py",
+      "sha256": "7e58dba0d4c743157727dbb98b860ab0c40d9906015efb5c307e1197dc114829"
+    },
+    {
+      "arquivo": "exemplo04.py",
+      "sha256": "90ae33668e7412dae1f0ceffd405773d6400986a7c5e098995a60b1a919eadf1"
+    },
+    {
+      "arquivo": "nota_tecnica.json",
+      "sha256": "a9bbe88cdbbb02736415d6e935601099504b2f267d6919694b5c95f7dbddf65b"
+    },
+    {
+      "arquivo": "exemplo02.py",
+      "sha256": "881232d4258986cd4edcd8a38307f684e4c6f912fd259efc8823a05c98f570ed"
+    },
+    {
+      "arquivo": "exemplo07.py",
+      "sha256": "3d7356eb24068629e5bb47e73f658d4888d6f98599e815734d68a79124529ca3"
+    },
+    {
+      "arquivo": "exemplo01.py",
+      "sha256": "f8d0d3af4a14207cfaa6e6acb7c6f4fab2d886c0c02aab9899b4d589dded8481"
+    },
+    {
+      "arquivo": "resultado_experimento.json",
+      "sha256": "ebb5a7b5c98b0a65a8ba6a9c098a46f38594fce9ce50b16c8e8f5917ba550ecc"
+    },
+    {
+      "arquivo": "exemplo03.py",
+      "sha256": "766e2dfc4850ade0ffb9d30ba281bd13e4d0ff1ebb6686b7eb9b7a1a3f982232"
+    },
+    {
+      "arquivo": "dossie_projeto.md",
+      "sha256": "720d4b9058aa0438eeb2dd90a76e388d3f481f471334bc1c2bc322508544962b"
+    },
+    {
+      "arquivo": "rubrica.json",
+      "sha256": "b9f19c743a9d3074d757e81752b6e3b2cb0f2d50f966938cf2bc98e1450d8f17"
+    },
+    {
+      "arquivo": "avaliacao.py",
+      "sha256": "14e073ebd03bdea87486de50b7434913b9a5941ef219c5cd1c902f8823baa748"
+    }
+  ],
+  "nota": "Originais do professor, não executados; JSONs são resultados históricos."
+}

@@ -1,0 +1,3 @@
+# SDK disponível no cache local; compatibilidade com MCPServer v2 no código.
+mcp[cli]==1.30.0
+rich==14.3.4

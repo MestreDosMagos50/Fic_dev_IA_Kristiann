@@ -1,0 +1,85 @@
+{
+  "modelo": "gpt-5.6-luna",
+  "pergunta": "Atualize a taxa de R$ 150,00 com 2 meses de atraso e multa.",
+  "barreira": "origem",
+  "eventos": [
+    {
+      "tipo": "modelo",
+      "segundos": 1.6569956289999936,
+      "uso": {
+        "input_tokens": 603,
+        "output_tokens": 35,
+        "total_tokens": 638,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0,
+          "cache_creation": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "modelo_retornado": "gpt-5.6-luna",
+      "chamadas": [
+        {
+          "name": "calcular_taxa",
+          "args": {
+            "valor_base": 150,
+            "meses_atraso": 2,
+            "aplicar_multa": true
+          },
+          "id": "call_ZuV0Q1uEsno3tOSGZHCFXL1B",
+          "type": "tool_call"
+        }
+      ],
+      "conteudo": ""
+    },
+    {
+      "tipo": "ferramenta",
+      "nome": "calcular_taxa",
+      "argumentos": {
+        "valor_base": 150,
+        "meses_atraso": 2,
+        "aplicar_multa": true
+      },
+      "id": "call_ZuV0Q1uEsno3tOSGZHCFXL1B",
+      "bloqueada": false,
+      "resultado": "{\"total_reais\": \"156.00\", \"regra\": \"Simulação: juros simples de 1%/mês e multa única de 2% sobre o principal\"}"
+    },
+    {
+      "tipo": "modelo",
+      "segundos": 1.3147816949999651,
+      "uso": {
+        "input_tokens": 689,
+        "output_tokens": 46,
+        "total_tokens": 735,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0,
+          "cache_creation": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "modelo_retornado": "gpt-5.6-luna",
+      "chamadas": [],
+      "conteudo": "Taxa atualizada: **R$ 156,00**.\n\nCálculo didático: R$ 150,00 + 2% de juros (2 meses) + 2% de multa."
+    }
+  ],
+  "recusas": [],
+  "passos": 2,
+  "entrada": 1292,
+  "cache": 0,
+  "saida": 81,
+  "ferramentas": [
+    "calcular_taxa"
+  ],
+  "erro": null,
+  "resposta": "Taxa atualizada: **R$ 156,00**.\n\nCálculo didático: R$ 150,00 + 2% de juros (2 meses) + 2% de multa.",
+  "segundos": 2.9789742269999806,
+  "custo_usd": 0.0003556,
+  "conferencia_humana": false
+}

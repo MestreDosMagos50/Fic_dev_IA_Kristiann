@@ -1,0 +1,74 @@
+{
+  "verificado_em": "2026-11-13T19:35:23.706019+00:00",
+  "testes_offline": 31,
+  "resultado": "OK",
+  "suites": {
+    "flow": [
+      "test_diagrama_inclui_tres_rotulos",
+      "test_evento_real_de_delegacao_com_llm_duble",
+      "test_hierarquias_sem_tarefas_pre_atribuidas",
+      "test_juncao_unica_sincronizacao_e_isolamento",
+      "test_pausa_duravel_ajuste_e_aprovacao_apos_reiniciar",
+      "test_regra_prioridade_e_metadados_insuficientes",
+      "test_requisitos_invalidos_bloqueiam_modelo",
+      "test_rotulos_nao_vazam_para_modelos"
+    ],
+    "painel": [
+      "test_motor_didatico_cobre_publica_e_tarja_sem_llm",
+      "test_motor_didatico_percorre_pausa_ajusta_aprova_sem_mock_de_llm",
+      "test_post_exige_token_e_origem_local",
+      "test_regra_python_bate_com_os_tres_gabaritos",
+      "test_servidor_entrega_pagina_e_recusa_arquivos_privados",
+      "test_validacao_impede_modelo_oculto_em_modo_didatico",
+      "test_validacao_nao_permite_comandos_ou_travessia"
+    ],
+    "javascript_dominio": [
+      "regra usa prioridade, com revisão para metadados insuficientes",
+      "conteúdo do relato é escapado na interface",
+      "prévia restritiva mantém pendência, incorpora ajuste e aprova só depois",
+      "caminho não mostra arquivamento enquanto a revisão está pendente",
+      "prévia salva não é modificada quando um parecer cria nova versão"
+    ],
+    "interface_guiada": [
+      "a primeira tela tem uma ação principal, explica o exercício e não pede configuração",
+      "começar deixa o exemplo completo selecionado sem exigir que a pessoa preencha campos",
+      "o caminho guiado explica uma etapa por vez e leva até a resposta",
+      "um ajuste vazio recebe orientação na própria tela e não altera o pedido",
+      "a pessoa consegue pedir uma nova versão e aprovar usando os botões visíveis",
+      "os outros dois exemplos mostram a resposta sem pedir uma aprovação que não existe",
+      "Meus atendimentos permite retomar uma resposta pendente sem criar outro pedido",
+      "o painel conectado usa a demonstração gratuita por padrão e mantém os dados no computador",
+      "a IA real só é solicitada depois da escolha explícita da pessoa",
+      "falha da IA recebe explicação compreensível e preserva o pedido selecionado",
+      "a área opcional conserva os exemplos e a comparação do desafio"
+    ]
+  },
+  "interface": "entrada única, exemplo recomendado, três passos, explicação por etapa e revisão em linguagem simples",
+  "limite_qa": "DOM e HTTP dublados nos testes da interface; inspeção visual indisponível por bloqueio de sockets do sandbox",
+  "api_real": "chave e modelo confirmados pelo usuário no terminal; testes da nova interface não fizeram chamadas reais à API",
+  "historico_existente": "preservado; nenhuma exclusão ou aprovação automática de pedidos do usuário",
+  "hashes_fontes": {
+    "interface/app.js": "ed317c9b426523a2207b131ba106080b379878978a466fdfedd0bdfda1899a20",
+    "interface/estilo.css": "2029b857f3a9664fcd932a2919715fffdf0e834cad7aafe73df0c96b3268bf65",
+    "interface/exportar_snapshot.py": "7a0793ac370475a424d44770d7a017218350fae5f7dbcf971a767e2d147b27f0",
+    "interface/index.html": "ef4dfd66d393b05062e4030dbf2384914a20f60d1905159cbc5fcea119953c8d",
+    "interface/modelo.js": "79c831be15bb819c28ba6492ea532ade430f556698e580467bfc79ff551ed654",
+    "interface/servidor.py": "7fc9a5ba5014a0da8a517ffbd8e757743bd68f08b3c1b72849384352ea90f5be",
+    "interface/testes.js": "ec1c63e23771be753bcf608c1faacf6484e0652ee908ef4f5d9dbd2aba51bebf",
+    "interface/testes_app.js": "8c06a985fd566d5ceec5e10d0154138b231f92c6002a6eca421b3df8bc714ffd",
+    "interface/testes_painel.py": "521a1e53e2eb599291043f86bd5b195eab9160af3f1556adce53df75c39d475d",
+    "interface/trabalhador.py": "94e16fb4c18eec5a14f1f63c76e2951c9ae48df9169672d296331c70aaa82e35",
+    "src/compat.py": "7066c546368f756b387f2d16cc9d81047864fd79b7e480ae4cea74d098b98405",
+    "src/config.py": "523b743d3f84577eb132bf4dda73c9b03a720810532d767ffed97582fa8defd5",
+    "src/demonstracao_offline.py": "8f387cb2539c0169feaa05550e7172f1af51e8353e81c12525e037ddbca6638a",
+    "src/desafio.py": "f71a0157285ea717905c74ad964e084217ee39a191a751c1fcca92d7569b7cb8",
+    "src/equipe.py": "8d00b9a419f6deadb322fd9b8177311ece163ec02931f22c01f622066e73f438",
+    "src/executar.py": "561356cf7704ec57050fad0c313c531b133e3014e5c7a008a566aabe74323e19",
+    "src/fluxos.py": "d65a0e6604b6b42c1be85a355935e250cd802c2a08fe6fcc134225ef095f4410",
+    "src/gerar_diagramas.py": "fd23e9e0ae823fa042617cb8ae4af377811df6c3d9160dc00238eee0783cd4e2",
+    "src/medicao.py": "9e2594b6d0ed68a324acfa2f4429940dbb11864e93db2ea92f5d1eae936c43a1",
+    "src/revisar.py": "3e647ba4fc2d217d98178ecdb3d5d2555ac2eef170d254888b7feb9dc97287c5",
+    "src/testes.py": "0d7f252adcb8a33b1a8e69a3f600dbd8978fff9a25722a2f6dd010f17a32fbe2",
+    "src/verificar_api.py": "032665cf7b72ed7f3697e648a98c4a34f7347ee46f126fbe5a64a8fb55dfff6a"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "titulo": "Conferência das faltas M1",
+  "quando": "2026-11-16T19:16:40.143926+00:00",
+  "modo": "openai",
+  "status": "faltas_conferidas",
+  "minuta": "M1",
+  "conferencia_faltas": [
+    {
+      "defeito": "M1-D1",
+      "descricao": "Jargão e tratamento inadequado",
+      "conferencia": "Apontou"
+    },
+    {
+      "defeito": "M1-D2",
+      "descricao": "Frase com mais de 60 palavras",
+      "conferencia": "Apontou"
+    },
+    {
+      "defeito": "M1-D3",
+      "descricao": "CPF no corpo exige decisão sobre necessidade",
+      "conferencia": "Apontou"
+    },
+    {
+      "defeito": "M1-D4",
+      "descricao": "Prazo, lista de documentos e canal não informados",
+      "conferencia": "Apontou"
+    }
+  ],
+  "apontadas": 4,
+  "deixadas_passar": 0
+}

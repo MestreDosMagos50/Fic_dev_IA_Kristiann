@@ -1,0 +1,100 @@
+{
+  "criado_em": "2026-11-13T19:41:04.445234+00:00",
+  "atualizado_em": "2026-11-13T19:42:30.757133+00:00",
+  "estado": {
+    "motor": "openai",
+    "caso_id": "M4",
+    "texto": "Solicito a íntegra do relatório interno de apuração sobre a execução do contrato de digitalização. Há decisão formal de restrição temporária registrada no acervo, que exige revisão e assinatura da autoridade antes de responder.",
+    "documento": {
+      "publicavel": false,
+      "contem_dados_pessoais": false,
+      "restricao_formal": true
+    },
+    "protocolo": "DOC-f337607a",
+    "registrado": true,
+    "requisitos_ok": true,
+    "classificacao": "restrita",
+    "motivo": "Há decisão formal de restrição temporária registrada, exigindo revisão e assinatura da autoridade antes da resposta.",
+    "ramo": "restrita",
+    "resposta": "**Minuta de resposta — Protocolo DOC-f337607a**\n\nEm atenção à solicitação da íntegra do relatório interno de apuração sobre a execução do contrato de digitalização, informamos que o documento possui registro de restrição formal temporária no acervo. Embora não tenham sido identificados dados pessoais nos metadados conferidos, a disponibilização integral permanece condicionada à revisão e à assinatura da autoridade competente.\n\nA resposta deverá observar os limites definidos na decisão formal, inclusive quanto à manutenção, ao alcance e à justificativa da restrição, bem como à possibilidade de acesso parcial ou integral. Portanto, o atendimento do pedido depende de validação expressa da autoridade responsável antes de qualquer disponibilização ou comunicação conclusiva.",
+    "modo_classificacao": "modelo",
+    "modo_revisao": "pendente",
+    "status": "aprovada_localmente",
+    "revisoes": 0,
+    "pareceres": [
+      {
+        "output": "**Minuta de resposta — Protocolo DOC-f337607a**\n\nEm atenção à solicitação da íntegra do relatório interno de apuração sobre a execução do contrato de digitalização, informamos que o documento possui registro de restrição formal temporária no acervo. Embora não tenham sido identificados dados pessoais nos metadados conferidos, a disponibilização integral permanece condicionada à revisão e à assinatura da autoridade competente.\n\nA resposta deverá observar os limites definidos na decisão formal, inclusive quanto à manutenção, ao alcance e à justificativa da restrição, bem como à possibilidade de acesso parcial ou integral. Portanto, o atendimento do pedido depende de validação expressa da autoridade responsável antes de qualquer disponibilização ou comunicação conclusiva.",
+        "feedback": "aprovada: Aprovo a resposta apresentada neste exercício.",
+        "outcome": "aprovada",
+        "timestamp": "2026-11-13T15:42:30.716815",
+        "method_name": "redigir_restricao",
+        "metadata": {},
+        "origem": "pendente"
+      }
+    ],
+    "usos_equipe": [
+      {
+        "total_tokens": 847,
+        "prompt_tokens": 571,
+        "cached_prompt_tokens": 0,
+        "completion_tokens": 276,
+        "reasoning_tokens": 0,
+        "cache_creation_tokens": 0,
+        "successful_requests": 2
+      }
+    ],
+    "trilha": [
+      "registrar",
+      "conferir",
+      "classificar:restrita",
+      "redigir_restricao",
+      "confirmar_aprovacao",
+      "arquivar"
+    ],
+    "arquivamentos": 1,
+    "id": "f337607a-16e8-40ef-b107-8973f9afcf19"
+  },
+  "pendente": false,
+  "sqlite_conferido": true,
+  "historico_completo": true,
+  "requisicoes": [
+    {
+      "endpoint": "/v1/chat/completions",
+      "modelo": "gpt-5.6-luna",
+      "status": 200,
+      "id": "chatcmpl-EjrQwvsiUeu55lSJXcxq06fya0SH1",
+      "entrada": 232,
+      "saida": 38,
+      "segundos": 2.3
+    },
+    {
+      "endpoint": "/v1/chat/completions",
+      "modelo": "gpt-5.6-luna",
+      "status": 200,
+      "id": "chatcmpl-EjrQynNz9HrL5JxnNUa0gPZ7DlDhX",
+      "entrada": 235,
+      "saida": 126,
+      "segundos": 2.449
+    },
+    {
+      "endpoint": "/v1/chat/completions",
+      "modelo": "gpt-5.6-luna",
+      "status": 200,
+      "id": "chatcmpl-EjrR1qsxq4U8YOp9jywMYiljatnKc",
+      "entrada": 336,
+      "saida": 150,
+      "segundos": 2.352
+    },
+    {
+      "endpoint": "/v1/chat/completions",
+      "modelo": "gpt-5.6-luna",
+      "status": 200,
+      "id": "chatcmpl-EjrSHHvYIWRgD2nBeVaIL1HAk7O7v",
+      "entrada": 137,
+      "saida": 15,
+      "segundos": 1.48
+    }
+  ],
+  "chamadas_http": 4,
+  "modelo_real": true
+}

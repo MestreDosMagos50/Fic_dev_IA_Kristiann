@@ -1,0 +1,52 @@
+{
+  "titulo": "Revisão de minuta",
+  "quando": "2026-11-16T19:15:46.145045+00:00",
+  "modo": "openai",
+  "ia_executada": true,
+  "status": "sugestao_para_conferencia",
+  "revisao": {
+    "texto_revisado": "Prezado(a) cidadão(ã),\n\nAssunto: andamento do requerimento de compra de material de expediente — protocolo 2026001234.\n\nInformamos que o requerimento está em fase de instrução junto ao setor de compras desta Secretaria. Ainda falta juntar documentação complementar, que será especificada pelo setor competente. Por isso, não é possível informar, neste momento, a data de conclusão do processo.\n\nO CPF ⟦CPF_1⟧ consta do processo. O servidor responsável deve avaliar a necessidade de manutenção desse dado no documento.\n\n[informar canal institucional para esclarecimento de dúvidas].\n\nAtenciosamente,\nSetor de compras e gestão documental",
+    "alteracoes": [
+      {
+        "trecho_original": "Prezado, em sede de análise exordial do pleito formulado por Vossa Senhoria, protocolo 2026001234, cumpre informar que o requerimento de compra de material de expediente encontra-se em fase de instrução processual junto ao setor de compras desta Secretaria, restando pendente a juntada de documentação complementar a ser oportunamente especificada pelo setor competente, razão pela qual, s.m.j., não há como precisar neste momento a data de conclusão do feito.",
+        "trecho_novo": "Prezado(a) cidadão(ã),\n\nAssunto: andamento do requerimento de compra de material de expediente — protocolo 2026001234.\n\nInformamos que o requerimento está em fase de instrução junto ao setor de compras desta Secretaria. Ainda falta juntar documentação complementar, que será especificada pelo setor competente. Por isso, não é possível informar, neste momento, a data de conclusão do processo.",
+        "motivo": "Substituição de jargão e abreviação não explicada; correção de concordância e divisão da frase longa; preservação do protocolo, da situação do requerimento e da ausência de previsão de conclusão."
+      },
+      {
+        "trecho_original": "O CPF ⟦CPF_1⟧ consta do processo.",
+        "trecho_novo": "O CPF ⟦CPF_1⟧ consta do processo. O servidor responsável deve avaliar a necessidade de manutenção desse dado no documento.",
+        "motivo": "Manutenção literal do marcador de dado pessoal e inclusão de aviso para decisão do servidor sobre sua necessidade."
+      },
+      {
+        "trecho_original": "Qualquer dúvida estamos à disposição.",
+        "trecho_novo": "[informar canal institucional para esclarecimento de dúvidas].",
+        "motivo": "O manual orienta informar canal institucional quando conhecido; como o canal não foi fornecido, a lacuna foi sinalizada sem invenção."
+      },
+      {
+        "trecho_original": "",
+        "trecho_novo": "Atenciosamente,\nSetor de compras e gestão documental",
+        "motivo": "Inclusão do fecho e da identificação do setor previstos no manual."
+      }
+    ],
+    "avisos": [
+      "A documentação complementar ainda não foi especificada; o setor competente deve informar quais documentos são necessários.",
+      "Não foi fornecido prazo de conclusão; o texto não cria prazo nem transforma a pendência em deferimento.",
+      "Não foi fornecido canal institucional para dúvidas; informar esse canal antes do envio.",
+      "O marcador de dado pessoal ⟦CPF_1⟧ foi preservado literalmente. O servidor deve decidir se sua manutenção é necessária."
+    ]
+  },
+  "medidas": {
+    "segundos": 10.098,
+    "chamadas_modelo": 3,
+    "tokens_entrada": 3264,
+    "tokens_saida": 994,
+    "custo_estimado_usd": 0.0018456,
+    "tarifa": "referência didática do PDF da aula 06",
+    "ferramentas": [
+      "consultar_manual_redacao",
+      "verificar_dados_pessoais",
+      "medir_legibilidade"
+    ]
+  },
+  "conferencia_humana": "pendente"
+}

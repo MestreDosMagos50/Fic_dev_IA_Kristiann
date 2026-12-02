@@ -1,0 +1,10 @@
+{
+  "verificado_em": "2026-11-17T18:47:22.665976+00:00",
+  "testes_javascript": 9,
+  "testes_python": 3,
+  "telas": 7,
+  "verificacao_visual": "pendente: Chrome bloqueado pelo sandbox; setsockopt: Operation not permitted",
+  "execucao_openai_incluida": "20261117T183040972677Z_openai",
+  "recursos_locais": "confirmados",
+  "servidor_ou_pacotes_extras": "desnecessarios"
+}

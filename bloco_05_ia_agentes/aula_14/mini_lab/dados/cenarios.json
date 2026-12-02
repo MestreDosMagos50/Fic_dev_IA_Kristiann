@@ -1,0 +1,58 @@
+{
+  "ses": {
+    "nome": "Ouvidoria SES-MT",
+    "emails": "emails-ouvidoria-ses.json",
+    "revisao_regra": "Medicamento vencido à venda",
+    "nomes_unidades": {
+      "REGULACAO": "Regulação",
+      "ASSISTENCIA_FARMACEUTICA": "Assistência Farmacêutica",
+      "VIGILANCIA_SANITARIA": "Vigilância Sanitária",
+      "ATENCAO_HOSPITALAR": "Atenção Hospitalar",
+      "GESTAO_DE_PESSOAS": "Gestão de Pessoas",
+      "OUVIDORIA": "Ouvidoria"
+    },
+    "avaliacao": [
+      ["msg-001","SOLICITACAO","URGENTE","REGULACAO",true,"Solicita transferência para UTI pediátrica.","A espera pela transferência e a piora relatada indicam risco atual."],
+      ["msg-002","RECLAMACAO","URGENTE","ASSISTENCIA_FARMACEUTICA",true,"Relata falta de medicamento de uso contínuo.","O estoque pessoal está prestes a acabar."],
+      ["msg-003","ELOGIO","INFORMATIVO","ATENCAO_HOSPITALAR",true,"Agradece pelo atendimento da maternidade.","A mensagem pode ser repassada à equipe."],
+      ["msg-004","DENUNCIA","NORMAL","VIGILANCIA_SANITARIA",false,"Pede fiscalização de medicamento vencido à venda.","A regra original exige sinal de dano atual ou contaminação. A regra revisada antecipa a fiscalização."],
+      ["msg-005","SUGESTAO","NORMAL","REGULACAO",false,"Sugere ampliar os canais e horários de agendamento.","A sugestão precisa de avaliação no fluxo regular."],
+      ["msg-006","SOLICITACAO","NORMAL","REGULACAO",true,"Pede atualização sobre auxílio para tratamento fora do domicílio.","A mensagem pede andamento de um processo."],
+      ["msg-007","RECLAMACAO","NORMAL","ATENCAO_HOSPITALAR",true,"Reclama do tempo de espera no pronto-socorro.","O atendimento já ocorreu e o relato informa que o paciente está bem."],
+      ["msg-008","OUTRO","INFORMATIVO","OUVIDORIA",false,"Apresenta oferta comercial de software.","A oferta comercial dispensa providência da Ouvidoria."],
+      ["msg-009","OUTRO","INFORMATIVO","OUVIDORIA",false,"Divulga uma capacitação para ouvidores.","O comunicado é apenas informativo."],
+      ["msg-010","DENUNCIA","NORMAL","GESTAO_DE_PESSOAS",false,"Denuncia assédio moral e solicita sigilo de identidade.","A conduta exige apuração com acesso restrito."],
+      ["msg-011","DENUNCIA","URGENTE","VIGILANCIA_SANITARIA",true,"Relata casos de adoecimento após consumo de água na creche.","Há suspeita de surto com exposição ainda possível."],
+      ["msg-012","ELOGIO","INFORMATIVO","ASSISTENCIA_FARMACEUTICA",true,"Informa que conseguiu retirar o medicamento e agradece.","O retorno resolve a pendência informada. A equipe pode vincular a conversa ao protocolo anterior."]
+    ]
+  },
+  "academico": {
+    "nome": "Secretaria acadêmica",
+    "emails": "emails-secretaria-academica.json",
+    "revisao_regra": "",
+    "nomes_unidades": {
+      "REGISTRO_ACADEMICO": "Registro Acadêmico",
+      "SUPORTE_TI": "Suporte de TI",
+      "ASSISTENCIA_ESTUDANTIL": "Assistência Estudantil",
+      "COORDENACAO_CURSO": "Coordenação de Curso",
+      "OUVIDORIA": "Ouvidoria"
+    },
+    "criterios": {
+      "URGENTE": "Prazo acadêmico ou de benefício de até 24 horas com bloqueio ou risco concreto de perda de direito, ou indisponibilidade coletiva que impede uma atividade em curso.",
+      "NORMAL": "Pedidos, reclamações, denúncias e sugestões com providência regular, incluindo mensagens que chamam algo de urgente sem informar prazo verificável.",
+      "INFORMATIVO": "Agradecimentos e comunicados que dispensam providência. Um agradecimento que também contém pedido deve seguir a prioridade do pedido."
+    },
+    "avaliacao": [
+      ["acad-001","SOLICITACAO","URGENTE","SUPORTE_TI",false,"Solicita desbloqueio do portal para concluir a matrícula.","O bloqueio impede a matrícula e o prazo termina hoje."],
+      ["acad-002","SOLICITACAO","NORMAL","REGISTRO_ACADEMICO",false,"Pede uma declaração de vínculo.","A mensagem informa prazo de duas semanas."],
+      ["acad-003","RECLAMACAO","URGENTE","SUPORTE_TI",false,"Relata indisponibilidade coletiva do portal durante avaliação.","Vários alunos estão impedidos de entregar uma atividade em curso."],
+      ["acad-004","SOLICITACAO","NORMAL","ASSISTENCIA_ESTUDANTIL",true,"Solicita adaptação do atendimento para estudante.","O pedido envolve informação de saúde e requer acesso restrito. Não há prazo imediato."],
+      ["acad-005","ELOGIO","INFORMATIVO","REGISTRO_ACADEMICO",false,"Agradece pelo atendimento e pela emissão do histórico.","O processo já foi concluído."],
+      ["acad-006","SUGESTAO","NORMAL","COORDENACAO_CURSO",false,"Sugere novo horário para monitoria.","A coordenação pode avaliar a mudança no fluxo regular."],
+      ["acad-007","SOLICITACAO","NORMAL","REGISTRO_ACADEMICO",false,"Pede correção de informação no histórico após agradecer.","O agradecimento vem acompanhado de uma solicitação de correção."],
+      ["acad-008","SOLICITACAO","NORMAL","ASSISTENCIA_ESTUDANTIL",false,"Pede informação sobre o auxílio estudantil.","A mensagem diz que é urgente, mas não informa prazo. A equipe deve confirmar quando vence."],
+      ["acad-009","DENUNCIA","NORMAL","OUVIDORIA",false,"Denuncia constrangimento e pede sigilo quanto à identidade.","O relato pede apuração e proteção da identidade."],
+      ["acad-010","OUTRO","INFORMATIVO","COORDENACAO_CURSO",false,"Divulga o calendário da semana acadêmica.","O comunicado dispensa resposta."]
+    ]
+  }
+}

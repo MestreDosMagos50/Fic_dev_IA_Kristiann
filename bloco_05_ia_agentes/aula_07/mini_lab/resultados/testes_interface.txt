@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: a abertura prefere uma rodada OpenAI concluída, não uma tentativa incompleta
+ok 1 - a abertura prefere uma rodada OpenAI concluída, não uma tentativa incompleta
+  ---
+  duration_ms: 2.11886
+  type: 'test'
+  ...
+# Subtest: todas as telas renderizam em todas as rodadas, inclusive a tentativa sem resultados
+ok 2 - todas as telas renderizam em todas as rodadas, inclusive a tentativa sem resultados
+  ---
+  duration_ms: 15.515964
+  type: 'test'
+  ...
+# Subtest: os quatro exemplos exibem o código original e seus marcadores existem
+ok 3 - os quatro exemplos exibem o código original e seus marcadores existem
+  ---
+  duration_ms: 4.11612
+  type: 'test'
+  ...
+# Subtest: todos os turnos e estratégias mostram a resposta registrada e o gabarito correto
+ok 4 - todos os turnos e estratégias mostram a resposta registrada e o gabarito correto
+  ---
+  duration_ms: 4.064849
+  type: 'test'
+  ...
+# Subtest: comparação usa os totais e a virada do JSON, sem arredondar um custo ausente para zero
+ok 5 - comparação usa os totais e a virada do JSON, sem arredondar um custo ausente para zero
+  ---
+  duration_ms: 0.796857
+  type: 'test'
+  ...
+# Subtest: ausência de memória na rodada real é distinta das memórias de teste locais
+ok 6 - ausência de memória na rodada real é distinta das memórias de teste locais
+  ---
+  duration_ms: 0.432365
+  type: 'test'
+  ...
+# Subtest: vazamento e expurgo mostram evidências dos arquivos selecionados
+ok 7 - vazamento e expurgo mostram evidências dos arquivos selecionados
+  ---
+  duration_ms: 0.279073
+  type: 'test'
+  ...
+# Subtest: conteúdo dos resultados não injeta HTML na interface
+ok 8 - conteúdo dos resultados não injeta HTML na interface
+  ---
+  duration_ms: 1.281153
+  type: 'test'
+  ...
+# Subtest: navegação e controles alteram as telas e a execução em análise
+ok 9 - navegação e controles alteram as telas e a execução em análise
+  ---
+  duration_ms: 8.469589
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 49.870755

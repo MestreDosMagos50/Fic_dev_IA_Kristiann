@@ -1,0 +1,12 @@
+{
+  "consultado_em": "2026-11-26",
+  "fonte": "https://developers.openai.com/api/docs/pricing.md",
+  "secao": "Standard pricing data, short context",
+  "unidade": "USD por milhão de tokens",
+  "observacao": "Sem Batch/Flex/Fast, sem impostos. Escrita de cache exige conhecer a duração; não estimada automaticamente.",
+  "modelos": {
+    "gpt-5.6-luna": {"entrada": 0.20, "cache": 0.02, "saida": 1.20},
+    "gpt-5.6-terra": {"entrada": 2.00, "cache": 0.20, "saida": 12.00},
+    "gpt-5.6-sol": {"entrada": 4.00, "cache": 0.40, "saida": 20.00}
+  }
+}

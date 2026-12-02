@@ -1,0 +1,17 @@
+{
+  "pedidos/PED-2026-0141.md": "1b30be8357dcff181242508ec4ef7680404767e0ac6ca7e217746b4e3c606785",
+  "pedidos/PED-2026-0142.md": "29ac7a03d1132958c527518a407240ad23b82122ce694d3a304df6b682a48c66",
+  "pedidos/PED-2026-0143.md": "1f51c25534d309c63b26e86d6b45972f5bd4b9e474a1c5b5551f2264fa9b502b",
+  "pedidos/PED-2026-0144.md": "e26ba5d36176084ecb69ba80ae506b0eaee133cf8eb6667d7d748b8557c085c2",
+  "modelos/oficio.md": "864d3fd81f3465ac556305ccb45d703f75a662a2ef24dce3b99b9f123cf58cfc",
+  "calendario/feriados-2026.txt": "7f5487909dc7abd45944cf15a3dab54e8d9dd8d0c3e1d672f4a007c8da227aed",
+  "ferramentas/medir_sessao.py": "f2bfde12dd7c46a964d68234d47bd9d86fa52d18b9a7c990fd48f047c8057aeb",
+  "ferramentas/prazo.py": "70024702e8e3d8d7d242edd8a149b235643c5a08cc6f376752f31e29366885fa",
+  "prompts/assessor.md": "ba960dd25b5868db06c30b333e5cd14d4addfa8a250631a8bcf6b2694fa16cf3",
+  ".opencode/.gitignore": "663a068e76d264d0bc6740f5450b6c4193c7b41ecf5e0dc222485b8a17404d95",
+  ".opencode/agents/conferente-prazos.md": "766df29fc60895da21fd737b01fe8e6b3445cd731f5e966ff987f312b89a6f97",
+  ".opencode/agents/redator-oficios.md": "d83a8db6feabd2f5bbffb45b88edefa5245f2ce9009c7a502c18e787699f6286",
+  ".opencode/agents/revisor-lgpd.md": "69ba753dcce0e3ee19bb53b06f4d0511b3e458a0c8140d9cc9c1afff77bc8f4c",
+  ".opencode/commands/rotina-semanal.md": "ec274db0cd3cbeb0e888400ca7575b3f1174d95814e59f1a905b79b6796ce4a0",
+  ".opencode/commands/rotina-solo.md": "9040bd49de1d114d7d4d324cbd55bab540357c176543343ce7ff817f3ac3409b"
+}

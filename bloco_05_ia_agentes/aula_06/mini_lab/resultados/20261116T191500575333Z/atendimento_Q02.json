@@ -1,0 +1,32 @@
+{
+  "status": "concluido",
+  "modelo": "gpt-5.6-luna",
+  "resposta": "O protocolo **2026001234** está **em análise no setor de compras**.\n\n**Fonte:** protocolo_local (base fictícia para treinamento).",
+  "ferramentas": [
+    {
+      "nome": "consultar_protocolo",
+      "argumentos": {
+        "numero": "2026001234"
+      },
+      "resultado": "{\"fonte\": \"protocolo_local\", \"natureza\": \"dados fictícios para treinamento\", \"numero\": \"2026001234\", \"assunto\": \"Compra de material de expediente\", \"situacao\": \"Em análise no setor de compras\", \"ultima_movimentacao\": \"2026-03-14\"}"
+    }
+  ],
+  "chamadas_modelo": 2,
+  "tokens_entrada": 1182,
+  "tokens_saida": 56,
+  "entrada_por_chamada": [
+    539,
+    643
+  ],
+  "custo_estimado_usd": 0.0003036,
+  "tarifa": "referência didática do PDF da aula 06",
+  "segundos": 2.585,
+  "id": "Q02",
+  "pergunta": "Em que setor está o protocolo 2026001234?",
+  "avaliacao": {
+    "avaliavel": true,
+    "trechos_esperados": true,
+    "ferramentas_esperadas": true,
+    "limite": "Triagem automática por trechos e fontes; não substitui conferência do conteúdo."
+  }
+}

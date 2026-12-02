@@ -1,0 +1,6 @@
+.env
+.venv/
+.bootstrap/
+__pycache__/
+*.log
+.cache/

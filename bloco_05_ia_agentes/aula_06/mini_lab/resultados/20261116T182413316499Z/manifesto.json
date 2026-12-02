@@ -1,0 +1,7 @@
+{
+  "etapa": "todas",
+  "modelo": "gpt-5.6-luna",
+  "dados": "fictícios; substituir pelos reais anonimizados para avaliação literal",
+  "env_anterior_existe": true,
+  "chave_copiada": false
+}

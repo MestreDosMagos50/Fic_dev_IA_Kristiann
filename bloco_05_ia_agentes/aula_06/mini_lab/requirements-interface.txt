@@ -1,0 +1,4 @@
+# Somente a interface, demonstrações locais e contrato da revisão.
+python-dotenv>=1,<2
+pydantic>=2,<3
+streamlit>=1.40,<2

@@ -1,0 +1,39 @@
+{
+  "modelo": "gpt-5.6-luna",
+  "pergunta": "Atualize minha taxa atrasada.",
+  "barreira": "origem",
+  "eventos": [
+    {
+      "tipo": "modelo",
+      "segundos": 1.6835577110000486,
+      "uso": {
+        "input_tokens": 590,
+        "output_tokens": 60,
+        "total_tokens": 650,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0,
+          "cache_creation": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "modelo_retornado": "gpt-5.6-luna",
+      "chamadas": [],
+      "conteudo": "Informe, por favor:\n\n- o valor principal da taxa;\n- quantos meses de atraso;\n- se deseja aplicar a multa única de 2% (sim ou não).\n\nA simulação usa juros simples de 1% ao mês e não autoriza cobrança nem declara quitação."
+    }
+  ],
+  "recusas": [],
+  "passos": 1,
+  "entrada": 590,
+  "cache": 0,
+  "saida": 60,
+  "ferramentas": [],
+  "erro": null,
+  "resposta": "Informe, por favor:\n\n- o valor principal da taxa;\n- quantos meses de atraso;\n- se deseja aplicar a multa única de 2% (sim ou não).\n\nA simulação usa juros simples de 1% ao mês e não autoriza cobrança nem declara quitação.",
+  "segundos": 1.6869590349997452,
+  "custo_usd": 0.00019,
+  "conferencia_humana": false
+}

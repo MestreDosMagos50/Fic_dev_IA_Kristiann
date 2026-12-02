@@ -1,0 +1,80 @@
+{
+  "titulo": "Revisão de minuta",
+  "quando": "2026-11-16T18:43:41.801473+00:00",
+  "modo": "demonstracao_local",
+  "ia_executada": false,
+  "status": "sugestao_para_conferencia",
+  "revisao": {
+    "texto_revisado": "Prezado(a) cidadão(ã),\n\nO pedido de compra de material de expediente, protocolo 2026001234, está em análise no setor de compras. É necessário entregar os seguintes documentos: [informar os documentos].\n\nO prazo para entrega é [informar o prazo]. A previsão de conclusão depende dessa documentação e deve ser confirmada pelo setor.\n\nO CPF ⟦CPF_1⟧ consta do processo.\n\nPara esclarecimentos, utilize [informar o canal institucional].\n\nAtenciosamente,\nSetor de Compras e Gestão Documental",
+    "alteracoes": [
+      {
+        "trecho_original": "em sede de análise exordial do pleito",
+        "trecho_novo": "pedido de compra de material de expediente",
+        "motivo": "Trocar jargão por linguagem direta."
+      },
+      {
+        "trecho_original": "restando pendente a juntada de documentação complementar a ser oportunamente especificada",
+        "trecho_novo": "É necessário entregar os seguintes documentos: [informar os documentos].",
+        "motivo": "Separar a frase longa e explicitar a lacuna sem inventar documentos."
+      },
+      {
+        "trecho_original": "Qualquer dúvida estamos à disposição.",
+        "trecho_novo": "Para esclarecimentos, utilize [informar o canal institucional].",
+        "motivo": "Indicar o canal que ainda precisa ser preenchido."
+      }
+    ],
+    "avisos": [
+      "Conferir se é necessário manter o CPF no corpo da resposta.",
+      "Informar quais documentos faltam.",
+      "Informar o prazo de entrega e confirmar a previsão de conclusão.",
+      "Preencher o canal institucional de contato."
+    ]
+  },
+  "medidas": {
+    "modo": "demonstracao_local",
+    "ia_executada": false,
+    "segundos": 0.0029,
+    "chamadas_modelo": 0,
+    "tokens_entrada": null,
+    "tokens_saida": null,
+    "custo_estimado_usd": null,
+    "ferramentas": [
+      "consultar_manual_redacao",
+      "verificar_dados_pessoais",
+      "medir_legibilidade"
+    ],
+    "checagens_locais": {
+      "consultar_manual_redacao": {
+        "fonte": "MAN-COMPRAS-RED-01, manual fictício da atividade",
+        "tipo": "resposta a e-mail do cidadão",
+        "regras": [
+          "Use 'Senhor(a)' ou 'Prezado(a) cidadão(ã)' quando não houver nome.",
+          "Apresente o assunto e a situação sem jargão; preserve números de protocolo.",
+          "Informe documentos necessários, próximo passo, prazo e canal institucional quando conhecidos.",
+          "Se houver negativa, indique o fundamento informado e como solicitar revisão. Se faltarem dados, sinalize a lacuna sem inventar normas ou prazos.",
+          "Feche com 'Atenciosamente' e a identificação do setor de compras e gestão documental."
+        ]
+      },
+      "verificar_dados_pessoais": {
+        "ocorrencias": {
+          "CPF": 1
+        },
+        "decisao": "Servidor confere necessidade de cada dado; não suprimir automaticamente.",
+        "limite": "Busca por padrões, sem garantia de anonimização completa."
+      },
+      "medir_legibilidade": {
+        "palavras": 79,
+        "frases": 3,
+        "media": 26.3,
+        "longas": [
+          {
+            "numero": 1,
+            "palavras": 68,
+            "trecho": "Prezado, em sede de análise exordial do pleito formulado por Vossa Senhoria, protocolo 2026001234, cumpre informar que o requerimento de compra de material de e"
+          }
+        ]
+      }
+    }
+  },
+  "conferencia_humana": "pendente"
+}

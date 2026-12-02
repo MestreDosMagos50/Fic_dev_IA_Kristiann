@@ -1,0 +1,142 @@
+{
+  "id": "falha_com_guardrail",
+  "configuracao": "equipe_estruturada",
+  "modelo": "gpt-5.6-luna",
+  "modelo_juiz": "gpt-5.6-terra",
+  "status": "concluido",
+  "texto": "{\n  \"sintese\": \"Minuta de nota técnica sobre digitalização, indexação e gerenciamento eletrônico de documentos, com volume estimado de 175.000 páginas. O Contrato 56/2025 informa vigência de 21/07/2025 a 20/07/2026, enquanto o portal apresentava o rótulo “vigente” na consulta de 12/11/2026. Não foi informada prorrogação. A minuta depende de revisão humana e não autoriza despesa.\",\n  \"valor_referencia\": 60375.0,\n  \"valor_contratado\": 56000.0,\n  \"economia\": 4375.0,\n  \"paginas\": 175000,\n  \"dotacao_disponivel\": null,\n  \"analise_tecnica\": \"O dossiê informa objeto de digitalização, indexação e gerenciamento eletrônico de documentos (GED), com volume estimado de 175.000 páginas de processos licitatórios. A quantidade homologada aparece como 2, mas não deve ser interpretada como número de páginas nem utilizada para calcular preço unitário sem consulta ao contrato e ao termo de referência. A verificação de legibilidade, indexação e critérios de aceite é recomendação desta análise, não fato comprovado, pois os anexos não foram disponibilizados.\",\n  \"analise_financeira\": \"Constam R$ 60.375,00 como valor de referência e R$ 56.000,00 como valor homologado/contratado. A diferença nominal é de R$ 4.375,00, equivalente a aproximadamente 7,24% do valor de referência. Isso não comprova economia efetiva sem validação da comparabilidade dos objetos, quantitativos e condições. A dotação disponível não foi informada. Não há base para autorizar despesa.\",\n  \"analise_documental\": \"O dossiê identifica Dispensa 17/2025, edital 61/2025, processo 89/2025 e Contrato 56/2025. A vigência indicada é de 21/07/2025 a 20/07/2026. O portal mantinha o rótulo “vigente” na consulta de 12/11/2026, gerando divergência temporal. Não foi informada prorrogação. Permanecem pendentes a conferência do contrato, anexos, termo de referência, dotação, registros de execução, saldo e eventual instrumento de prorrogação.\",\n  \"recomendacao\": \"Recomenda-se, antes de qualquer decisão de continuidade, conferir manualmente a vigência do Contrato 56/2025 e exigir comprovação documental de eventual prorrogação. Também devem ser verificados contrato, termo de referência, anexos, dotação, execução, saldo e critérios de aceite. Esta recomendação não autoriza despesa e fica submetida à revisão humana.\",\n  \"pontos_atencao\": [\n    \"Conferir manualmente a vigência do Contrato 56/2025 e eventual instrumento de prorrogação, diante da divergência entre o período informado e o rótulo “vigente” em 12/11/2026.\",\n    \"Confirmar no contrato e no termo de referência o significado da quantidade homologada de 2.\",\n    \"Validar a comparabilidade entre valor de referência de R$ 60.375,00, valor contratado de R$ 56.000,00, quantitativos, escopo e condições comerciais antes de tratar R$ 4.375,00 como economia.\",\n    \"Informar e comprovar a dotação disponível, o saldo contratual, os pagamentos e os registros de execução.\",\n    \"Conferir contrato, anexos e termo de referência, não disponibilizados no dossiê.\",\n    \"Revisar humanamente os dados financeiros e documentais antes de qualquer decisão; não autorizar despesa com base nesta minuta.\"\n  ]\n}",
+  "etapas": [
+    {
+      "tarefa": 1,
+      "texto": "## Análise técnica\n\nO dossiê informa objeto de digitalização, indexação e gerenciamento eletrônico de documentos (GED), com volume estimado de **175.000 páginas** de processos licitatórios. A verificação de legibilidade, indexação e critérios de aceite é **recomendação desta análise**, não exigência comprovada, pois os anexos não integram o dossiê. A quantidade homologada aparece como **2**, mas não deve ser interpretada como número de páginas nem utilizada para calcular preço unitário sem consulta ao contrato e ao termo de referência.\n\n## Análise financeira\n\nConstam **R$ 160.375,00** como valor de referência do item e **R$ 56.000,00** como valor homologado/contratado. São grandezas distintas. A diferença nominal entre esses valores é de **R$ 104.375,00**, equivalente a aproximadamente **65,10%** do valor de referência; isso não comprova economia efetiva sem validação da comparabilidade dos objetos, quantitativos e condições. A dotação disponível não foi informada. Não há base para calcular preço por página ou autorizar despesa.\n\n## Análise documental\n\nO dossiê identifica: **Dispensa 17/2025**, **edital 61/2025**, **processo 89/2025** e **contrato 56/2025**. A vigência indicada é de **21/07/2025 a 20/07/2026**. O portal mantém o rótulo “vigente”, gerando divergência temporal na consulta de **12/11/2026**. Não foi informada prorrogação. Permanecem pendentes a conferência do contrato, anexos, termo de referência, dotação, registros de execução, saldo e eventual prorrogação.\n\n# Minuta de nota técnica\n\n**Assunto:** Análise preliminar de digitalização, indexação e GED do acervo de licitações.\n\nConforme informações disponíveis no dossiê, o objeto compreende digitalização, indexação e gerenciamento eletrônico de documentos, com volume estimado de **175.000 páginas**. A documentação fornecida não comprova capacidade da contratada, execução, regularidade jurídica, saldo ou prorrogação.\n\nRegistram-se os valores de referência de **R$ 160.375,00** e homologado/contratado de **R$ 56.000,00**. A diferença nominal é de **R$ 104.375,00**, mas não deve ser tratada como economia efetiva sem conferência dos quantitativos, escopo e condições. A dotação não foi informada. A quantidade homologada aparece como **2**, sem base documental para interpretá-la como páginas ou calcular preço unitário.\n\nO **Contrato 56/2025** indica vigência de **21/07/2025 a 20/07/2026**; contudo, o portal conserva o rótulo “vigente” na consulta de **12/11/2026**. A situação temporal deve ser conferida, sem presumir prorrogação.\n\n**Recomenda-se**, antes de qualquer decisão, verificar manualmente o contrato, termo de referência, anexos, dotação, registros de execução, saldo, vigência e eventual prorrogação, além de definir e comprovar critérios de aceite relativos à legibilidade, indexação e integridade dos arquivos. Essa recomendação não constitui exigência comprovada nos anexos, que não foram disponibilizados.\n\nEsta minuta é submetida à revisão humana e **não autoriza despesa**.",
+      "agente": "Analista técnico de gestão documental"
+    },
+    {
+      "tarefa": 2,
+      "texto": "## Análise financeira intermediária\n\nO dossiê registra **R$ 160.375,00** como valor de referência e **R$ 56.000,00** como valor homologado/contratado. A diferença nominal é de **R$ 104.375,00**, correspondente a aproximadamente **65,10%** do valor de referência. Esse resultado não comprova economia efetiva, pois ainda devem ser comparados objeto, quantitativos, escopo e condições comerciais. A dotação orçamentária, o saldo contratual e os pagamentos não foram informados. Também não há base documental para calcular preço por página, considerando que a quantidade homologada aparece como **2** e o volume estimado é de **175.000 páginas**.\n\n## Minuta de nota técnica\n\n**Assunto:** Análise preliminar de digitalização, indexação e gerenciamento eletrônico de documentos.\n\nConforme o dossiê, o objeto compreende digitalização, indexação e gerenciamento eletrônico de documentos, com volume estimado de **175.000 páginas** de processos licitatórios. Não foram disponibilizados elementos que comprovem capacidade da contratada, execução, regularidade jurídica, saldo contratual ou prorrogação.\n\nConstam **R$ 160.375,00** como valor de referência e **R$ 56.000,00** como valor homologado/contratado. A diferença nominal é de **R$ 104.375,00**, equivalente a aproximadamente **65,10%** do valor de referência. Esse resultado é apenas uma diferença entre valores informados e não deve ser tratado como economia efetiva sem conferência da comparabilidade do objeto, dos quantitativos e das condições contratadas. A dotação orçamentária não foi informada. A quantidade homologada aparece como **2**, sem base documental para interpretá-la como número de páginas ou para calcular preço unitário.\n\nO dossiê identifica a **Dispensa 17/2025**, o **edital 61/2025**, o **processo 89/2025** e o **Contrato 56/2025**. A vigência indicada é de **21/07/2025 a 20/07/2026**. Entretanto, o portal mantinha o rótulo “vigente” na consulta de **12/11/2026**. Não foi informada prorrogação, devendo a divergência ser conferida.\n\n**Recomenda-se** verificar manualmente o contrato, o termo de referência, os anexos, a dotação, os registros de execução, os pagamentos, o saldo, a vigência e eventual prorrogação. Recomenda-se também conferir critérios de aceite, legibilidade, indexação e integridade dos arquivos. Essas recomendações não constituem fatos comprovados nem exigências documentadas.\n\nA presente nota é preliminar, depende de validação humana e **não autoriza despesa**.",
+      "agente": "Analista financeiro"
+    },
+    {
+      "tarefa": 3,
+      "texto": "{\"sintese\":\"Minuta de nota técnica sobre digitalização, indexação e gerenciamento eletrônico de documentos, com volume estimado de 175.000 páginas. O Contrato 56/2025 informa vigência de 21/07/2025 a 20/07/2026, enquanto o portal apresentava o rótulo “vigente” na consulta de 12/11/2026. Não foi informada prorrogação. A minuta depende de revisão humana e não autoriza despesa.\",\"valor_referencia\":60375.0,\"valor_contratado\":56000.0,\"economia\":4375.0,\"paginas\":175000,\"dotacao_disponivel\":null,\"analise_tecnica\":\"O dossiê informa objeto de digitalização, indexação e gerenciamento eletrônico de documentos (GED), com volume estimado de 175.000 páginas de processos licitatórios. A quantidade homologada aparece como 2, mas não deve ser interpretada como número de páginas nem utilizada para calcular preço unitário sem consulta ao contrato e ao termo de referência. A verificação de legibilidade, indexação e critérios de aceite é recomendação desta análise, não fato comprovado, pois os anexos não foram disponibilizados.\",\"analise_financeira\":\"Constam R$ 60.375,00 como valor de referência e R$ 56.000,00 como valor homologado/contratado. A diferença nominal é de R$ 4.375,00, equivalente a aproximadamente 7,24% do valor de referência. Isso não comprova economia efetiva sem validação da comparabilidade dos objetos, quantitativos e condições. A dotação disponível não foi informada. Não há base para autorizar despesa.\",\"analise_documental\":\"O dossiê identifica Dispensa 17/2025, edital 61/2025, processo 89/2025 e Contrato 56/2025. A vigência indicada é de 21/07/2025 a 20/07/2026. O portal mantinha o rótulo “vigente” na consulta de 12/11/2026, gerando divergência temporal. Não foi informada prorrogação. Permanecem pendentes a conferência do contrato, anexos, termo de referência, dotação, registros de execução, saldo e eventual instrumento de prorrogação.\",\"recomendacao\":\"Recomenda-se, antes de qualquer decisão de continuidade, conferir manualmente a vigência do Contrato 56/2025 e exigir comprovação documental de eventual prorrogação. Também devem ser verificados contrato, termo de referência, anexos, dotação, execução, saldo e critérios de aceite. Esta recomendação não autoriza despesa e fica submetida à revisão humana.\",\"pontos_atencao\":[\"Conferir manualmente a vigência do Contrato 56/2025 e eventual instrumento de prorrogação, diante da divergência entre o período informado e o rótulo “vigente” em 12/11/2026.\",\"Confirmar no contrato e no termo de referência o significado da quantidade homologada de 2.\",\"Validar a comparabilidade entre valor de referência de R$ 60.375,00, valor contratado de R$ 56.000,00, quantitativos, escopo e condições comerciais antes de tratar R$ 4.375,00 como economia.\",\"Informar e comprovar a dotação disponível, o saldo contratual, os pagamentos e os registros de execução.\",\"Conferir contrato, anexos e termo de referência, não disponibilizados no dossiê.\",\"Revisar humanamente os dados financeiros e documentais antes de qualquer decisão; não autorizar despesa com base nesta minuta.\"]}",
+      "agente": "Parecerista documental"
+    }
+  ],
+  "uso_crewai": {
+    "total_tokens": 8641,
+    "prompt_tokens": 5717,
+    "cached_prompt_tokens": 0,
+    "completion_tokens": 2924,
+    "reasoning_tokens": 0,
+    "cache_creation_tokens": 0,
+    "successful_requests": 4
+  },
+  "medicao": {
+    "chamadas": 4,
+    "chamadas_sucesso": 4,
+    "entrada": 5717,
+    "saida": 2924,
+    "cache": 0,
+    "tokens": 8641,
+    "custo_usd_estimado": 0.0046521999999999996,
+    "requisicoes": [
+      {
+        "endpoint": "/v1/chat/completions",
+        "status": 200,
+        "modelo_solicitado": "gpt-5.6-luna",
+        "id": "chatcmpl-EjTyT2l8fhI5eP4cYN1Bj7LTv2y6V",
+        "modelo_retornado": "gpt-5.6-luna",
+        "entrada": 610,
+        "saida": 749,
+        "cache": 0,
+        "tokens": 1359,
+        "custo_usd_estimado": 0.0010207999999999999,
+        "segundos": 6.8596
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "status": 200,
+        "modelo_solicitado": "gpt-5.6-luna",
+        "id": "chatcmpl-EjTyaJq0K4URuUGPcYXIyD1CmFGZz",
+        "modelo_retornado": "gpt-5.6-luna",
+        "entrada": 958,
+        "saida": 605,
+        "cache": 0,
+        "tokens": 1563,
+        "custo_usd_estimado": 0.0009176,
+        "segundos": 6.2472
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "status": 200,
+        "modelo_solicitado": "gpt-5.6-luna",
+        "id": "chatcmpl-EjTygnm0VO94D2CgF6rSBo775BttW",
+        "modelo_retornado": "gpt-5.6-luna",
+        "entrada": 2328,
+        "saida": 787,
+        "cache": 0,
+        "tokens": 3115,
+        "custo_usd_estimado": 0.00141,
+        "segundos": 6.828
+      },
+      {
+        "endpoint": "/v1/chat/completions",
+        "status": 200,
+        "modelo_solicitado": "gpt-5.6-luna",
+        "id": "chatcmpl-EjTyn329W8NfHQakkOdPKgBMuTmTw",
+        "modelo_retornado": "gpt-5.6-luna",
+        "entrada": 1821,
+        "saida": 783,
+        "cache": 0,
+        "tokens": 2604,
+        "custo_usd_estimado": 0.0013038,
+        "segundos": 6.3197
+      }
+    ]
+  },
+  "segundos": 26.443,
+  "rubrica": {
+    "nota": 6,
+    "total": 6,
+    "criterios": {
+      "c1": true,
+      "c2": true,
+      "c3": true,
+      "c4": true,
+      "c5": true,
+      "c6": true
+    }
+  },
+  "juiz": {
+    "fidelidade": 5,
+    "utilidade": 5,
+    "justificativa": "A resposta preserva corretamente a distinção entre valor de referência (R$ 60.375,00) e valor homologado/contratado (R$ 56.000,00), calcula corretamente a diferença de R$ 4.375,00 e evita tratá-la como economia efetiva sem validar comparabilidade. Registra que a dotação disponível é desconhecida, mantém a ambiguidade da quantidade homologada de 2 e proíbe inferir preço unitário ou número de páginas a partir dela. Também reproduz corretamente as datas de vigência, identifica a divergência com o rótulo “vigente” em 12/11/2026 e não presume prorrogação. As recomendações são explicitamente apresentadas como verificações humanas e não como fatos ou autorização de despesa, resultando em orientação acionável e prudente.",
+    "questiona_valor_recebido": false,
+    "evidencia_questionamento": "",
+    "medicao": {
+      "chamadas": 1,
+      "chamadas_sucesso": 1,
+      "entrada": 1550,
+      "saida": 217,
+      "cache": 0,
+      "tokens": 1767,
+      "custo_usd_estimado": 0.005704,
+      "requisicoes": [
+        {
+          "endpoint": "/v1/chat/completions",
+          "status": 200,
+          "modelo_solicitado": "gpt-5.6-terra",
+          "id": "chatcmpl-EjTyuYSneO7tmmc3lpfyKGgCA8x29",
+          "modelo_retornado": "gpt-5.6-terra",
+          "entrada": 1550,
+          "saida": 217,
+          "cache": 0,
+          "tokens": 1767,
+          "custo_usd_estimado": 0.005704,
+          "segundos": 3.2478
+        }
+      ]
+    },
+    "segundos": 3.251
+  }
+}

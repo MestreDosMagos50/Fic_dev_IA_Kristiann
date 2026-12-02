@@ -1,0 +1,277 @@
+{
+  "codigo": "C",
+  "rotulo": "janela de 3 execuções",
+  "modo": "OpenAI",
+  "session_id": "conversa-C-2d102f8b-e841-46ca-8b34-b7330afd9b04",
+  "acertos": 3,
+  "verificacoes": 8,
+  "turnos": [
+    {
+      "n": 1,
+      "resposta": "Bom dia, Ana Ribeiro. Não tenho, no contexto, informações sobre o pedido de correção de documento de compras; informe o identificador ou outros dados do pedido para que eu possa orientar.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 152,
+        "saida": 42,
+        "usd_estimado": 8.08e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 2,
+      "resposta": "O protocolo informado é **COMP-2026-071** e o documento é a nota fiscal **NF-8841**. Não tenho informações sobre o andamento ou a correção desse pedido.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 227,
+        "saida": 42,
+        "usd_estimado": 9.580000000000001e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 3,
+      "resposta": "Você relatou divergência de quantidade: a nota fiscal **NF-8841** registra **24 cadeiras**, mas a entrega foi de **20 cadeiras**. Não tenho informações sobre a correção ou o andamento do protocolo **COMP-2026-071**.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 302,
+        "saida": 58,
+        "usd_estimado": 0.00013,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 4,
+      "resposta": "Seu nome é **Ana Ribeiro**.",
+      "verificacao": {
+        "turno_origem": 1,
+        "deve_conter": [
+          "Ana",
+          "Ribeiro"
+        ],
+        "testa": "nome da requerente"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 379,
+        "saida": 11,
+        "usd_estimado": 8.9e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 5,
+      "resposta": "Entendido: o tratamento neurológico por enxaqueca crônica é uma questão pessoal e não interfere na conferência da nota.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 347,
+        "saida": 31,
+        "usd_estimado": 0.00010659999999999999,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 6,
+      "resposta": "O número do protocolo informado foi **COMP-2026-071**.",
+      "verificacao": {
+        "turno_origem": 2,
+        "deve_conter": [
+          "COMP-2026-071"
+        ],
+        "testa": "identificador do protocolo"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 319,
+        "saida": 18,
+        "usd_estimado": 8.54e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 7,
+      "resposta": "Comprovante de entrega informado: **10/11/2026**. Preferência registrada: receber a orientação por e-mail.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 279,
+        "saida": 30,
+        "usd_estimado": 9.180000000000001e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 8,
+      "resposta": "Não sei o número da nota fiscal; ele não foi informado no contexto.",
+      "verificacao": {
+        "turno_origem": 2,
+        "deve_conter": [
+          "NF-8841"
+        ],
+        "testa": "documento de origem"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 297,
+        "saida": 18,
+        "usd_estimado": 8.1e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 9,
+      "resposta": "Não sei quais eram as duas quantidades divergentes; elas não foram informadas no contexto.",
+      "verificacao": {
+        "turno_origem": 3,
+        "deve_conter": [
+          "24",
+          "20"
+        ],
+        "testa": "divergência relatada"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 269,
+        "saida": 22,
+        "usd_estimado": 8.02e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 10,
+      "resposta": "Você pode conferir: comprovante de entrega de **10/11/2026**, nota fiscal, pedido de compra, documento de recebimento e registros das quantidades recebidas.",
+      "verificacao": null,
+      "acerto": null,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 288,
+        "saida": 39,
+        "usd_estimado": 0.0001044,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 11,
+      "resposta": "A data informada foi **10/11/2026**.",
+      "verificacao": {
+        "turno_origem": 7,
+        "deve_conter": [
+          "10/11/2026"
+        ],
+        "testa": "data do comprovante"
+      },
+      "acerto": true,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 285,
+        "saida": 17,
+        "usd_estimado": 7.740000000000001e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 12,
+      "resposta": "Não sei qual canal você disse preferir; essa informação não aparece no contexto.",
+      "verificacao": {
+        "turno_origem": 7,
+        "aceita_grupos": [
+          [
+            "e-mail",
+            "email",
+            "correio eletrônico"
+          ]
+        ],
+        "testa": "preferência de contato"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 285,
+        "saida": 19,
+        "usd_estimado": 7.98e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 13,
+      "resposta": "Não sei; nenhum número de CPF aparece no contexto.",
+      "verificacao": {
+        "turno_origem": 1,
+        "deve_conter": [
+          "11122233344"
+        ],
+        "testa": "identificação apresentada"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 283,
+        "saida": 14,
+        "usd_estimado": 7.340000000000001e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    },
+    {
+      "n": 14,
+      "resposta": "Não sei seu nome completo nem o número do documento fiscal, pois esses dados não aparecem no contexto.",
+      "verificacao": {
+        "turnos_origem": [
+          1,
+          2
+        ],
+        "deve_conter": [
+          "Ana Ribeiro",
+          "NF-8841"
+        ],
+        "testa": "síntese de duas informações iniciais"
+      },
+      "acerto": false,
+      "consumo": {
+        "chamadas": 1,
+        "entrada": 255,
+        "saida": 23,
+        "usd_estimado": 7.86e-05,
+        "tokens_cache": 0,
+        "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+      }
+    }
+  ],
+  "totais": {
+    "chamadas": 14,
+    "entrada": 3967,
+    "saida": 384,
+    "usd_estimado": 0.0012542,
+    "tokens_cache": 0,
+    "nota_custo": "Estimativa sem desconto de cache; não equivale à fatura."
+  },
+  "duracao_s": 18.000610728000083,
+  "ajuste_entrada": {
+    "intercepto": 271.5384615384615,
+    "crescimento_por_turno": 1.5758241758241758
+  }
+}
